@@ -599,209 +599,17 @@
     },
     "pullRequest": [
         {
-            "number": 831,
-            "title": "Editor popovers wrap and fit the window; code boxes scroll sideways",
-            "url": "https://github.com/athasdev/athas/pull/831",
-            "state": "MERGED",
-            "changedFiles": 7,
-            "additions": 45,
-            "deletions": 23,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-11-28T06:59:36Z",
-            "mergedAt": "2026-11-28T13:52:20Z",
-            "closedAt": "2026-11-28T13:52:20Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 830,
-            "title": "Quick open: the hint row fits, without repeating the picker's keys",
-            "url": "https://github.com/athasdev/athas/pull/830",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 5,
-            "deletions": 16,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-28T06:40:01Z",
-            "mergedAt": "2026-11-28T10:22:22Z",
-            "closedAt": "2026-11-28T10:22:22Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 829,
-            "title": "Markdown preview: opening and closing a block leaves no blank lines behind",
-            "url": "https://github.com/athasdev/athas/pull/829",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 103,
-            "deletions": 17,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-11-28T06:34:33Z",
-            "mergedAt": "2026-11-28T13:30:27Z",
-            "closedAt": "2026-11-28T13:30:27Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 25703,
-            "title": "feat(agent-sandbox): enable the shell sandbox wherever the Claude Code CLI reports it",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/25703",
-            "state": "OPEN",
-            "changedFiles": 9,
-            "additions": 511,
-            "deletions": 48,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-11-28T05:56:38Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 25702,
-            "title": "docs(agent-sandbox): specify sandbox availability on Linux and WSL2",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/25702",
+            "number": 842,
+            "title": "Deleting a session deletes its saved transcript",
+            "url": "https://github.com/athasdev/athas/pull/842",
             "state": "OPEN",
             "changedFiles": 3,
-            "additions": 155,
+            "additions": 20,
             "deletions": 0,
             "totalCommentsCount": 0,
-            "createdAt": "2026-11-28T05:47:32Z",
+            "createdAt": "2026-11-29T17:20:43Z",
             "mergedAt": null,
             "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 25696,
-            "title": "feat(agent-sandbox): sandbox Cherry Support's Bash on macOS",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/25696",
-            "state": "OPEN",
-            "changedFiles": 40,
-            "additions": 981,
-            "deletions": 38,
-            "totalCommentsCount": 3,
-            "createdAt": "2026-11-28T05:37:38Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 25609,
-            "title": "docs(agent-sandbox): add failure-time escape guidance after the first AC8 run",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/25609",
-            "state": "OPEN",
-            "changedFiles": 3,
-            "additions": 34,
-            "deletions": 10,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-27T12:26:22Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 25595,
-            "title": "feat(agent-sandbox): sandbox Cherry Support's Bash on macOS",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/25595",
-            "state": "CLOSED",
-            "changedFiles": 35,
-            "additions": 900,
-            "deletions": 34,
-            "totalCommentsCount": 4,
-            "createdAt": "2026-11-27T09:06:49Z",
-            "mergedAt": null,
-            "closedAt": "2026-11-28T05:37:59Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 825,
-            "title": "Editor: words like the one at the caret light up only after you move it",
-            "url": "https://github.com/athasdev/athas/pull/825",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 11,
-            "deletions": 2,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-11-27T04:12:57Z",
-            "mergedAt": "2026-11-27T22:15:10Z",
-            "closedAt": "2026-11-27T22:15:10Z",
             "repository": {
                 "name": "athas",
                 "nameWithOwner": "athasdev/athas",
@@ -815,17 +623,209 @@
             }
         },
         {
-            "number": 824,
-            "title": "Tabs: the close button keeps clear of the title, and its hover shows on the tab in front",
-            "url": "https://github.com/athasdev/athas/pull/824",
-            "state": "MERGED",
+            "number": 841,
+            "title": "An agent is installed in one place, and the picker lists what can run",
+            "url": "https://github.com/athasdev/athas/pull/841",
+            "state": "OPEN",
+            "changedFiles": 20,
+            "additions": 458,
+            "deletions": 149,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T17:20:40Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 840,
+            "title": "New session is a button in the Sessions header, and More actions ends the row",
+            "url": "https://github.com/athasdev/athas/pull/840",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 18,
+            "deletions": 25,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T17:20:37Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 839,
+            "title": "Preview or Source for Markdown is one setting, not a choice per file",
+            "url": "https://github.com/athasdev/athas/pull/839",
+            "state": "OPEN",
+            "changedFiles": 5,
+            "additions": 39,
+            "deletions": 11,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T17:20:34Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 838,
+            "title": "Markdown front matter reads as a block of its own, not a rule and a heading",
+            "url": "https://github.com/athasdev/athas/pull/838",
+            "state": "OPEN",
             "changedFiles": 1,
-            "additions": 6,
-            "deletions": 4,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-11-27T04:12:54Z",
-            "mergedAt": "2026-11-27T22:15:28Z",
-            "closedAt": "2026-11-27T22:15:28Z",
+            "additions": 55,
+            "deletions": 1,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T17:20:30Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 837,
+            "title": "Syntax colours tell parameters, builtins, modules and control flow apart",
+            "url": "https://github.com/athasdev/athas/pull/837",
+            "state": "OPEN",
+            "changedFiles": 35,
+            "additions": 895,
+            "deletions": 170,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T15:29:03Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 836,
+            "title": "Quick open lists the files last in front, and nothing else until a query",
+            "url": "https://github.com/athasdev/athas/pull/836",
+            "state": "OPEN",
+            "changedFiles": 6,
+            "additions": 156,
+            "deletions": 20,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T15:02:55Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 835,
+            "title": "The Inbox keeps a notification unread until it is opened",
+            "url": "https://github.com/athasdev/athas/pull/835",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 72,
+            "deletions": 58,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T14:49:35Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 834,
+            "title": "Go-to-definition links underline only what has a definition, and a module path as a whole",
+            "url": "https://github.com/athasdev/athas/pull/834",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 95,
+            "deletions": 24,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T14:31:43Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 833,
+            "title": "Tabs of same-named files keep the file name, with the folders dimmed after it",
+            "url": "https://github.com/athasdev/athas/pull/833",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 44,
+            "deletions": 18,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-29T14:31:40Z",
+            "mergedAt": null,
+            "closedAt": null,
             "repository": {
                 "name": "athas",
                 "nameWithOwner": "athasdev/athas",
@@ -840,7 +840,7 @@
         }
     ],
     "contributions": {
-        "total": 1180,
+        "total": 1194,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2172,11 +2172,11 @@
             },
             {
                 "date": "2026-11-29",
-                "count": 0
+                "count": 7
             },
             {
                 "date": "2026-11-30",
-                "count": 0
+                "count": 7
             },
             {
                 "date": "2026-12-01",

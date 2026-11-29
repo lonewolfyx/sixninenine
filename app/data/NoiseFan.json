@@ -31,6 +31,54 @@
     },
     "pullRequest": [
         {
+            "number": 175,
+            "title": "fix: close the screenshot editor with `Command-W`",
+            "url": "https://github.com/ostapondo/Plonk/pull/175",
+            "state": "OPEN",
+            "changedFiles": 4,
+            "additions": 57,
+            "deletions": 1,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-28T23:49:29Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "Plonk",
+                "nameWithOwner": "ostapondo/Plonk",
+                "homepageUrl": "https://ostapondo.github.io/Plonk/",
+                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
+                "owner": {
+                    "login": "ostapondo",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
+                },
+                "url": "https://github.com/ostapondo/Plonk"
+            }
+        },
+        {
+            "number": 174,
+            "title": "feat: add mosaic to screenshot annotations",
+            "url": "https://github.com/ostapondo/Plonk/pull/174",
+            "state": "OPEN",
+            "changedFiles": 39,
+            "additions": 996,
+            "deletions": 211,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-11-28T23:33:58Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "Plonk",
+                "nameWithOwner": "ostapondo/Plonk",
+                "homepageUrl": "https://ostapondo.github.io/Plonk/",
+                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
+                "owner": {
+                    "login": "ostapondo",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
+                },
+                "url": "https://github.com/ostapondo/Plonk"
+            }
+        },
+        {
             "number": 173,
             "title": "feat: draw straight lines on screenshots",
             "url": "https://github.com/ostapondo/Plonk/pull/173",
@@ -58,14 +106,14 @@
             "number": 171,
             "title": "feat: constrain screenshot shapes while holding `Shift`",
             "url": "https://github.com/ostapondo/Plonk/pull/171",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 12,
-            "additions": 364,
-            "deletions": 51,
+            "additions": 382,
+            "deletions": 44,
             "totalCommentsCount": 1,
             "createdAt": "2026-11-28T12:58:10Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-11-29T02:23:24Z",
+            "closedAt": "2026-11-29T02:23:24Z",
             "repository": {
                 "name": "Plonk",
                 "nameWithOwner": "ostapondo/Plonk",
@@ -82,14 +130,14 @@
             "number": 170,
             "title": "fix: remove the `Quick Actions` animation and prevent capture ghosting",
             "url": "https://github.com/ostapondo/Plonk/pull/170",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 14,
             "additions": 316,
             "deletions": 66,
             "totalCommentsCount": 0,
             "createdAt": "2026-11-28T11:57:40Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-11-28T20:33:39Z",
+            "closedAt": "2026-11-28T20:33:39Z",
             "repository": {
                 "name": "Plonk",
                 "nameWithOwner": "ostapondo/Plonk",
@@ -221,58 +269,10 @@
                 },
                 "url": "https://github.com/ostapondo/Plonk"
             }
-        },
-        {
-            "number": 9,
-            "title": "feat: edit and lock screenshot selection dimensions",
-            "url": "https://github.com/NoiseFan/Plonk/pull/9",
-            "state": "CLOSED",
-            "changedFiles": 27,
-            "additions": 897,
-            "deletions": 108,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-20T16:27:39Z",
-            "mergedAt": null,
-            "closedAt": "2026-11-23T04:00:08Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "NoiseFan/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/Plonk"
-            }
-        },
-        {
-            "number": 145,
-            "title": "feat: annotate, adjust, copy, and save region screenshots in Quick Actions",
-            "url": "https://github.com/ostapondo/Plonk/pull/145",
-            "state": "MERGED",
-            "changedFiles": 47,
-            "additions": 1417,
-            "deletions": 60,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-11-20T11:31:36Z",
-            "mergedAt": "2026-11-22T12:08:04Z",
-            "closedAt": "2026-11-22T12:08:04Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
         }
     ],
     "contributions": {
-        "total": 838,
+        "total": 842,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1604,7 +1604,7 @@
             },
             {
                 "date": "2026-11-29",
-                "count": 3
+                "count": 7
             },
             {
                 "date": "2026-11-30",

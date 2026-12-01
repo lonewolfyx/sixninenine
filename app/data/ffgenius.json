@@ -319,6 +319,30 @@
     },
     "pullRequest": [
         {
+            "number": 6993,
+            "title": "fix(project-tree): open external files on double-click only",
+            "url": "https://github.com/l0ng-ai/openidea/pull/6993",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 25,
+            "deletions": 0,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-11-30T09:14:42Z",
+            "mergedAt": "2026-11-30T09:42:58Z",
+            "closedAt": "2026-11-30T09:42:58Z",
+            "repository": {
+                "name": "openidea",
+                "nameWithOwner": "l0ng-ai/openidea",
+                "homepageUrl": "https://openidea.sh",
+                "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+                "owner": {
+                    "login": "l0ng-ai",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/24760907?u=e3b20ae3fbdd1b369d53d06ed9c8de701e78b278&v=4"
+                },
+                "url": "https://github.com/l0ng-ai/openidea"
+            }
+        },
+        {
             "number": 5620,
             "title": "fix(editor): parse JSX in JavaScript files",
             "url": "https://github.com/l0ng-ai/openidea/pull/5620",
@@ -533,34 +557,10 @@
                 },
                 "url": "https://github.com/l0ng-ai/openidea"
             }
-        },
-        {
-            "number": 3040,
-            "title": "fix(vcs): position commit history above message input",
-            "url": "https://github.com/l0ng-ai/openidea/pull/3040",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 54,
-            "deletions": 10,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-11-13T02:24:12Z",
-            "mergedAt": "2026-11-13T02:54:04Z",
-            "closedAt": "2026-11-13T02:54:04Z",
-            "repository": {
-                "name": "openidea",
-                "nameWithOwner": "l0ng-ai/openidea",
-                "homepageUrl": "https://openidea.sh",
-                "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-                "owner": {
-                    "login": "l0ng-ai",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/24760907?u=e3b20ae3fbdd1b369d53d06ed9c8de701e78b278&v=4"
-                },
-                "url": "https://github.com/l0ng-ai/openidea"
-            }
         }
     ],
     "contributions": {
-        "total": 676,
+        "total": 681,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1896,7 +1896,7 @@
             },
             {
                 "date": "2026-11-30",
-                "count": 0
+                "count": 5
             },
             {
                 "date": "2026-12-01",

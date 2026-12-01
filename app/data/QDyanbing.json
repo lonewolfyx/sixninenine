@@ -301,17 +301,161 @@
     },
     "pullRequest": [
         {
+            "number": 60026,
+            "title": "fix: generate valid Tour selectors in static CSS",
+            "url": "https://github.com/ant-design/ant-design/pull/60026",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 6,
+            "deletions": 6,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-01T02:36:20Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60025,
+            "title": "feat(TreeSelect): allow customizing the virtual scrollbar thumb color",
+            "url": "https://github.com/ant-design/ant-design/pull/60025",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 39,
+            "deletions": 3,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-01T02:24:31Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60022,
+            "title": "feat(Tree): allow customizing the virtual scrollbar thumb color",
+            "url": "https://github.com/ant-design/ant-design/pull/60022",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 33,
+            "deletions": 2,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-01T01:42:21Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60021,
+            "title": "feat(Listy): allow customizing the virtual scrollbar thumb color",
+            "url": "https://github.com/ant-design/ant-design/pull/60021",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 36,
+            "deletions": 3,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-01T01:32:24Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60020,
+            "title": "site: rename contributors label to Document Contributors",
+            "url": "https://github.com/ant-design/ant-design/pull/60020",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 1,
+            "deletions": 1,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-01T00:44:09Z",
+            "mergedAt": "2026-12-01T01:33:05Z",
+            "closedAt": "2026-12-01T01:33:06Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 214,
+            "title": "fix: open the 3D large graph card on the live G6 example",
+            "url": "https://github.com/antvis/antvis.github.io/pull/214",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 1,
+            "deletions": 1,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-11-30T10:06:17Z",
+            "mergedAt": "2026-11-30T10:16:36Z",
+            "closedAt": "2026-11-30T10:16:36Z",
+            "repository": {
+                "name": "antvis.github.io",
+                "nameWithOwner": "antvis/antvis.github.io",
+                "homepageUrl": "https://antv.vision",
+                "description": "🔜 AntV: Turning data into a visual language for better thinking.",
+                "owner": {
+                    "login": "antvis",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/19199542?v=4"
+                },
+                "url": "https://github.com/antvis/antvis.github.io"
+            }
+        },
+        {
             "number": 60011,
             "title": "refactor(Modal): remove ineffective confirm context memoization",
             "url": "https://github.com/ant-design/ant-design/pull/60011",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 1,
             "additions": 9,
             "deletions": 11,
             "totalCommentsCount": 8,
             "createdAt": "2026-11-30T07:09:17Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-11-30T11:47:49Z",
+            "closedAt": "2026-11-30T11:47:49Z",
             "repository": {
                 "name": "ant-design",
                 "nameWithOwner": "ant-design/ant-design",
@@ -330,9 +474,9 @@
             "url": "https://github.com/ant-design/ant-design/pull/59999",
             "state": "OPEN",
             "changedFiles": 1,
-            "additions": 8,
-            "deletions": 2,
-            "totalCommentsCount": 9,
+            "additions": 6,
+            "deletions": 3,
+            "totalCommentsCount": 10,
             "createdAt": "2026-11-27T07:50:14Z",
             "mergedAt": null,
             "closedAt": null,
@@ -395,154 +539,10 @@
                 },
                 "url": "https://github.com/ant-design/ant-design"
             }
-        },
-        {
-            "number": 59963,
-            "title": "fix: keep Table headers aligned when scrolling horizontally",
-            "url": "https://github.com/ant-design/ant-design/pull/59963",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 8,
-            "deletions": 0,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-11-23T07:54:44Z",
-            "mergedAt": "2026-11-23T08:47:23Z",
-            "closedAt": "2026-11-23T08:47:23Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 59959,
-            "title": "feat(Splitter): support ConfigProvider destroyOnHidden",
-            "url": "https://github.com/ant-design/ant-design/pull/59959",
-            "state": "MERGED",
-            "changedFiles": 5,
-            "additions": 143,
-            "deletions": 4,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-11-23T01:36:05Z",
-            "mergedAt": "2026-11-24T03:32:56Z",
-            "closedAt": "2026-11-24T03:32:56Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 59958,
-            "title": "feat(Collapse): support ConfigProvider destroyOnHidden",
-            "url": "https://github.com/ant-design/ant-design/pull/59958",
-            "state": "MERGED",
-            "changedFiles": 5,
-            "additions": 157,
-            "deletions": 4,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-11-23T01:35:55Z",
-            "mergedAt": "2026-11-24T03:33:42Z",
-            "closedAt": "2026-11-24T03:33:42Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 59957,
-            "title": "feat(Tabs): support ConfigProvider destroyOnHidden",
-            "url": "https://github.com/ant-design/ant-design/pull/59957",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 275,
-            "deletions": 6,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-11-23T01:35:46Z",
-            "mergedAt": "2026-11-24T03:34:06Z",
-            "closedAt": "2026-11-24T03:34:06Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 59956,
-            "title": "feat(ColorPicker): support ConfigProvider destroyOnHidden",
-            "url": "https://github.com/ant-design/ant-design/pull/59956",
-            "state": "MERGED",
-            "changedFiles": 5,
-            "additions": 138,
-            "deletions": 4,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-11-23T01:35:36Z",
-            "mergedAt": "2026-11-24T03:34:47Z",
-            "closedAt": "2026-11-24T03:34:47Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 59955,
-            "title": "feat(Popconfirm): support ConfigProvider destroyOnHidden",
-            "url": "https://github.com/ant-design/ant-design/pull/59955",
-            "state": "MERGED",
-            "changedFiles": 5,
-            "additions": 144,
-            "deletions": 2,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-11-23T01:35:27Z",
-            "mergedAt": "2026-11-23T02:18:08Z",
-            "closedAt": "2026-11-23T02:18:08Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
         }
     ],
     "contributions": {
-        "total": 6018,
+        "total": 6039,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1878,11 +1878,11 @@
             },
             {
                 "date": "2026-11-30",
-                "count": 10
+                "count": 15
             },
             {
                 "date": "2026-12-01",
-                "count": 0
+                "count": 16
             },
             {
                 "date": "2026-12-02",

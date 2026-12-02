@@ -1104,6 +1104,54 @@
     },
     "pullRequest": [
         {
+            "number": 74,
+            "title": "ci(sync): bump patch version and tag release after data sync",
+            "url": "https://github.com/antdv-next/cli/pull/74",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 16,
+            "deletions": 0,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T14:33:30Z",
+            "mergedAt": "2026-12-01T14:33:45Z",
+            "closedAt": "2026-12-01T14:33:45Z",
+            "repository": {
+                "name": "cli",
+                "nameWithOwner": "antdv-next/cli",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "antdv-next",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/178967077?v=4"
+                },
+                "url": "https://github.com/antdv-next/cli"
+            }
+        },
+        {
+            "number": 73,
+            "title": "ci(release): use reusable npm-public workflow",
+            "url": "https://github.com/antdv-next/cli/pull/73",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 7,
+            "deletions": 8,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T14:01:09Z",
+            "mergedAt": "2026-12-01T14:01:33Z",
+            "closedAt": "2026-12-01T14:01:33Z",
+            "repository": {
+                "name": "cli",
+                "nameWithOwner": "antdv-next/cli",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "antdv-next",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/178967077?v=4"
+                },
+                "url": "https://github.com/antdv-next/cli"
+            }
+        },
+        {
             "number": 72,
             "title": "docs(readme): fix agents skill cli",
             "url": "https://github.com/antdv-next/cli/pull/72",
@@ -1294,58 +1342,10 @@
                 },
                 "url": "https://github.com/lonewolfyx-collective/pm"
             }
-        },
-        {
-            "number": 91,
-            "title": "fix(ni): automatically approve pending pnpm builds",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/91",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 62,
-            "deletions": 5,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-10-25T04:58:40Z",
-            "mergedAt": "2026-10-25T06:28:42Z",
-            "closedAt": "2026-10-25T06:28:42Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
-            }
-        },
-        {
-            "number": 90,
-            "title": "feat(init): add project initialization completion message",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/90",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 3,
-            "deletions": 0,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-10-24T15:10:52Z",
-            "mergedAt": "2026-10-24T15:12:05Z",
-            "closedAt": "2026-10-24T15:12:05Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
-            }
         }
     ],
     "contributions": {
-        "total": 14585,
+        "total": 14604,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2685,11 +2685,11 @@
             },
             {
                 "date": "2026-12-01",
-                "count": 1
+                "count": 19
             },
             {
                 "date": "2026-12-02",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2026-12-03",

@@ -599,15 +599,159 @@
     },
     "pullRequest": [
         {
-            "number": 26053,
-            "title": "docs(agent-sandbox): specify the Pi Durable shell sandbox on the MXC backend",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26053",
+            "number": 26168,
+            "title": "fix(backup): fsync restore staging without blocking the main process",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26168",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 25,
+            "deletions": 29,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T16:44:42Z",
+            "mergedAt": "2026-12-01T18:03:57Z",
+            "closedAt": "2026-12-01T18:03:58Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26166,
+            "title": "fix(channel-attachment): stop reading attachment bodies past the 100 MB cap",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26166",
+            "state": "MERGED",
+            "changedFiles": 7,
+            "additions": 122,
+            "deletions": 82,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T16:31:49Z",
+            "mergedAt": "2026-12-01T16:53:34Z",
+            "closedAt": "2026-12-01T16:53:34Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 853,
+            "title": "An editor card that scrolls shows its scrollbar",
+            "url": "https://github.com/athasdev/athas/pull/853",
             "state": "OPEN",
-            "changedFiles": 3,
-            "additions": 137,
+            "changedFiles": 2,
+            "additions": 26,
+            "deletions": 6,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T13:28:29Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 852,
+            "title": "The project menu closes the project",
+            "url": "https://github.com/athasdev/athas/pull/852",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 10,
             "deletions": 0,
             "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T02:28:10Z",
+            "createdAt": "2026-12-01T13:28:16Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 851,
+            "title": "A window's problems are its own project's",
+            "url": "https://github.com/athasdev/athas/pull/851",
+            "state": "OPEN",
+            "changedFiles": 9,
+            "additions": 65,
+            "deletions": 25,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T13:28:12Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 26142,
+            "title": "fix(nutstore): ignore stale directory listings in path selector",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26142",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 44,
+            "deletions": 0,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T13:28:07Z",
+            "mergedAt": "2026-12-01T20:26:58Z",
+            "closedAt": "2026-12-01T20:26:58Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26112,
+            "title": "fix(save-to-knowledge): show translated errors instead of raw English messages",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26112",
+            "state": "OPEN",
+            "changedFiles": 20,
+            "additions": 104,
+            "deletions": 31,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-01T10:20:06Z",
             "mergedAt": null,
             "closedAt": null,
             "repository": {
@@ -623,224 +767,80 @@
             }
         },
         {
-            "number": 842,
-            "title": "Deleting a session deletes its saved transcript",
-            "url": "https://github.com/athasdev/athas/pull/842",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 20,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T17:20:43Z",
-            "mergedAt": "2026-11-30T20:41:44Z",
-            "closedAt": "2026-11-30T20:41:44Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 841,
-            "title": "An agent is installed in one place, and the picker lists what can run",
-            "url": "https://github.com/athasdev/athas/pull/841",
-            "state": "MERGED",
-            "changedFiles": 20,
-            "additions": 458,
-            "deletions": 149,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T17:20:40Z",
-            "mergedAt": "2026-11-30T21:10:02Z",
-            "closedAt": "2026-11-30T21:10:02Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 840,
-            "title": "New session is a button in the Sessions header, and More actions ends the row",
-            "url": "https://github.com/athasdev/athas/pull/840",
+            "number": 26108,
+            "title": "fix(file-intake): accept uploads again after a service restart",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26108",
             "state": "MERGED",
             "changedFiles": 2,
-            "additions": 17,
-            "deletions": 24,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T17:20:37Z",
-            "mergedAt": "2026-11-30T21:10:33Z",
-            "closedAt": "2026-11-30T21:10:33Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 839,
-            "title": "Preview or Source for Markdown is one setting, not a choice per file",
-            "url": "https://github.com/athasdev/athas/pull/839",
-            "state": "MERGED",
-            "changedFiles": 5,
-            "additions": 39,
-            "deletions": 11,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T17:20:34Z",
-            "mergedAt": "2026-11-30T20:41:29Z",
-            "closedAt": "2026-11-30T20:41:29Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 838,
-            "title": "Markdown front matter reads as a block of its own, not a rule and a heading",
-            "url": "https://github.com/athasdev/athas/pull/838",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 55,
+            "additions": 24,
             "deletions": 1,
             "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T17:20:30Z",
-            "mergedAt": "2026-11-30T20:40:57Z",
-            "closedAt": "2026-11-30T20:40:58Z",
+            "createdAt": "2026-12-01T10:01:55Z",
+            "mergedAt": "2026-12-01T10:21:55Z",
+            "closedAt": "2026-12-01T10:21:56Z",
             "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
                 "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
                 },
-                "url": "https://github.com/athasdev/athas"
+                "url": "https://github.com/CherryHQ/cherry-studio"
             }
         },
         {
-            "number": 837,
-            "title": "Syntax colours tell parameters, builtins, modules and control flow apart",
-            "url": "https://github.com/athasdev/athas/pull/837",
-            "state": "MERGED",
-            "changedFiles": 35,
-            "additions": 895,
-            "deletions": 170,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T15:29:03Z",
-            "mergedAt": "2026-11-30T20:54:17Z",
-            "closedAt": "2026-11-30T20:54:17Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 836,
-            "title": "Quick open lists the files last in front, and nothing else until a query",
-            "url": "https://github.com/athasdev/athas/pull/836",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 156,
-            "deletions": 20,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T15:02:55Z",
-            "mergedAt": "2026-11-30T20:41:37Z",
-            "closedAt": "2026-11-30T20:41:37Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 835,
-            "title": "The Inbox keeps a notification unread until it is opened",
-            "url": "https://github.com/athasdev/athas/pull/835",
+            "number": 26106,
+            "title": "fix(process-runner): decode UTF-8 output split across chunks in executeCommand",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26106",
             "state": "MERGED",
             "changedFiles": 2,
-            "additions": 72,
-            "deletions": 58,
+            "additions": 21,
+            "deletions": 7,
             "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T14:49:35Z",
-            "mergedAt": "2026-11-30T20:41:14Z",
-            "closedAt": "2026-11-30T20:41:14Z",
+            "createdAt": "2026-12-01T09:53:50Z",
+            "mergedAt": "2026-12-01T09:58:23Z",
+            "closedAt": "2026-12-01T09:58:23Z",
             "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
                 "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
                 },
-                "url": "https://github.com/athasdev/athas"
+                "url": "https://github.com/CherryHQ/cherry-studio"
             }
         },
         {
-            "number": 834,
-            "title": "Go-to-definition links underline only what has a definition, and a module path as a whole",
-            "url": "https://github.com/athasdev/athas/pull/834",
+            "number": 26101,
+            "title": "fix(openclaw): bound gateway output and report crashes after startup",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26101",
             "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 95,
-            "deletions": 24,
+            "changedFiles": 5,
+            "additions": 195,
+            "deletions": 14,
             "totalCommentsCount": 0,
-            "createdAt": "2026-11-29T14:31:43Z",
-            "mergedAt": "2026-11-30T20:41:22Z",
-            "closedAt": "2026-11-30T20:41:22Z",
+            "createdAt": "2026-12-01T09:11:18Z",
+            "mergedAt": "2026-12-01T09:50:23Z",
+            "closedAt": "2026-12-01T09:50:23Z",
             "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
                 "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
                 },
-                "url": "https://github.com/athasdev/athas"
+                "url": "https://github.com/CherryHQ/cherry-studio"
             }
         }
     ],
     "contributions": {
-        "total": 1205,
+        "total": 1235,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2160,7 +2160,7 @@
             },
             {
                 "date": "2026-11-26",
-                "count": 19
+                "count": 18
             },
             {
                 "date": "2026-11-27",
@@ -2180,11 +2180,11 @@
             },
             {
                 "date": "2026-12-01",
-                "count": 10
+                "count": 36
             },
             {
                 "date": "2026-12-02",
-                "count": 0
+                "count": 5
             },
             {
                 "date": "2026-12-03",

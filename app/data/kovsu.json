@@ -599,17 +599,17 @@
     },
     "pullRequest": [
         {
-            "number": 26168,
-            "title": "fix(backup): fsync restore staging without blocking the main process",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26168",
+            "number": 26283,
+            "title": "perf(agent-session-message): index boot orphan lookup instead of scanning all messages",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26283",
             "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 25,
-            "deletions": 29,
+            "changedFiles": 6,
+            "additions": 7669,
+            "deletions": 9,
             "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T16:44:42Z",
-            "mergedAt": "2026-12-01T18:03:57Z",
-            "closedAt": "2026-12-01T18:03:58Z",
+            "createdAt": "2026-12-03T04:58:40Z",
+            "mergedAt": "2026-12-03T06:32:20Z",
+            "closedAt": "2026-12-03T06:32:20Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -623,113 +623,41 @@
             }
         },
         {
-            "number": 26166,
-            "title": "fix(channel-attachment): stop reading attachment bodies past the 100 MB cap",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26166",
+            "number": 26282,
+            "title": "fix(quick-assistant): release per-window disposables when windows close",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26282",
             "state": "MERGED",
-            "changedFiles": 7,
-            "additions": 122,
-            "deletions": 82,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T16:31:49Z",
-            "mergedAt": "2026-12-01T16:53:34Z",
-            "closedAt": "2026-12-01T16:53:34Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 853,
-            "title": "An editor card that scrolls shows its scrollbar",
-            "url": "https://github.com/athasdev/athas/pull/853",
-            "state": "OPEN",
             "changedFiles": 2,
-            "additions": 26,
+            "additions": 117,
             "deletions": 6,
             "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T13:28:29Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "createdAt": "2026-12-03T04:43:54Z",
+            "mergedAt": "2026-12-03T07:24:18Z",
+            "closedAt": "2026-12-03T07:24:18Z",
             "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
                 "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
                 },
-                "url": "https://github.com/athasdev/athas"
+                "url": "https://github.com/CherryHQ/cherry-studio"
             }
         },
         {
-            "number": 852,
-            "title": "The project menu closes the project",
-            "url": "https://github.com/athasdev/athas/pull/852",
-            "state": "OPEN",
-            "changedFiles": 1,
-            "additions": 10,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T13:28:16Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 851,
-            "title": "A window's problems are its own project's",
-            "url": "https://github.com/athasdev/athas/pull/851",
-            "state": "OPEN",
-            "changedFiles": 9,
-            "additions": 65,
-            "deletions": 25,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T13:28:12Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
-        },
-        {
-            "number": 26142,
-            "title": "fix(nutstore): ignore stale directory listings in path selector",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26142",
+            "number": 26280,
+            "title": "fix(settings): stop MCP description and channel log loads from dropping results",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26280",
             "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 44,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T13:28:07Z",
-            "mergedAt": "2026-12-01T20:26:58Z",
-            "closedAt": "2026-12-01T20:26:58Z",
+            "changedFiles": 4,
+            "additions": 144,
+            "deletions": 8,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-03T04:15:55Z",
+            "mergedAt": "2026-12-03T06:10:12Z",
+            "closedAt": "2026-12-03T06:10:12Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -743,89 +671,89 @@
             }
         },
         {
-            "number": 26112,
-            "title": "fix(save-to-knowledge): show translated errors instead of raw English messages",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26112",
-            "state": "OPEN",
-            "changedFiles": 20,
-            "additions": 104,
-            "deletions": 31,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T10:20:06Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 26108,
-            "title": "fix(file-intake): accept uploads again after a service restart",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26108",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 24,
-            "deletions": 1,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T10:01:55Z",
-            "mergedAt": "2026-12-01T10:21:55Z",
-            "closedAt": "2026-12-01T10:21:56Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 26106,
-            "title": "fix(process-runner): decode UTF-8 output split across chunks in executeCommand",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26106",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 21,
-            "deletions": 7,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T09:53:50Z",
-            "mergedAt": "2026-12-01T09:58:23Z",
-            "closedAt": "2026-12-01T09:58:23Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 26101,
-            "title": "fix(openclaw): bound gateway output and report crashes after startup",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26101",
+            "number": 4187,
+            "title": "fix: apply comment directives that follow regular comments in YAML and Markdown",
+            "url": "https://github.com/flint-fyi/flint/pull/4187",
             "state": "MERGED",
             "changedFiles": 5,
-            "additions": 195,
-            "deletions": 14,
+            "additions": 51,
+            "deletions": 2,
+            "totalCommentsCount": 6,
+            "createdAt": "2026-12-02T16:42:01Z",
+            "mergedAt": "2026-12-03T04:12:42Z",
+            "closedAt": "2026-12-03T04:12:42Z",
+            "repository": {
+                "name": "flint",
+                "nameWithOwner": "flint-fyi/flint",
+                "homepageUrl": "https://flint.fyi",
+                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
+                "owner": {
+                    "login": "flint-fyi",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
+                },
+                "url": "https://github.com/flint-fyi/flint"
+            }
+        },
+        {
+            "number": 862,
+            "title": "One git status, file watcher and document per file serve every view; Source Control shows untracked files and conflicts, and diffs act on unsaved text",
+            "url": "https://github.com/athasdev/athas/pull/862",
+            "state": "OPEN",
+            "changedFiles": 47,
+            "additions": 2865,
+            "deletions": 484,
             "totalCommentsCount": 0,
-            "createdAt": "2026-12-01T09:11:18Z",
-            "mergedAt": "2026-12-01T09:50:23Z",
-            "closedAt": "2026-12-01T09:50:23Z",
+            "createdAt": "2026-12-02T10:33:23Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 1,
+            "title": "Source Control lists every untracked file and shows conflicts, and one status read serves every view",
+            "url": "https://github.com/kovsu/athas/pull/1",
+            "state": "CLOSED",
+            "changedFiles": 25,
+            "additions": 1090,
+            "deletions": 163,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-02T10:32:43Z",
+            "mergedAt": null,
+            "closedAt": "2026-12-02T10:33:39Z",
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "kovsu/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, built with Tauri (Rust and React) with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "kovsu",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/82451257?u=b8e244185dafdb61a7bcaed5f36241dd1b75805b&v=4"
+                },
+                "url": "https://github.com/kovsu/athas"
+            }
+        },
+        {
+            "number": 26234,
+            "title": "fix(claude-code): resolve MCP tool policy by the SDK runtime name",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26234",
+            "state": "MERGED",
+            "changedFiles": 6,
+            "additions": 119,
+            "deletions": 29,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-02T10:26:36Z",
+            "mergedAt": "2026-12-02T12:16:26Z",
+            "closedAt": "2026-12-02T12:16:26Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -836,19 +764,91 @@
                     "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26233,
+            "title": "feat(mcp): allow MCP servers to share a display name",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26233",
+            "state": "MERGED",
+            "changedFiles": 34,
+            "additions": 92,
+            "deletions": 173,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-02T10:24:31Z",
+            "mergedAt": "2026-12-02T12:07:34Z",
+            "closedAt": "2026-12-02T12:07:34Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26194,
+            "title": "perf(deps): load @anthropic-ai/sdk from the copy pi-ai ships",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26194",
+            "state": "MERGED",
+            "changedFiles": 16,
+            "additions": 60,
+            "deletions": 45,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-02T05:36:58Z",
+            "mergedAt": "2026-12-02T06:36:24Z",
+            "closedAt": "2026-12-02T06:36:24Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 858,
+            "title": "A screen reader finds the buttons, menus, tabs, rows and fields",
+            "url": "https://github.com/athasdev/athas/pull/858",
+            "state": "OPEN",
+            "changedFiles": 23,
+            "additions": 1788,
+            "deletions": 7,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-02T05:27:50Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
             }
         }
     ],
     "contributions": {
-        "total": 1235,
+        "total": 1263,
         "contributions": [
             {
                 "date": "2026-01-01",
-                "count": 1
+                "count": 0
             },
             {
                 "date": "2026-01-02",
-                "count": 6
+                "count": 7
             },
             {
                 "date": "2026-01-03",
@@ -868,11 +868,11 @@
             },
             {
                 "date": "2026-01-07",
-                "count": 6
+                "count": 5
             },
             {
                 "date": "2026-01-08",
-                "count": 6
+                "count": 7
             },
             {
                 "date": "2026-01-09",
@@ -896,11 +896,11 @@
             },
             {
                 "date": "2026-01-14",
-                "count": 7
+                "count": 6
             },
             {
                 "date": "2026-01-15",
-                "count": 1
+                "count": 2
             },
             {
                 "date": "2026-01-16",
@@ -916,11 +916,11 @@
             },
             {
                 "date": "2026-01-19",
-                "count": 7
+                "count": 6
             },
             {
                 "date": "2026-01-20",
-                "count": 3
+                "count": 4
             },
             {
                 "date": "2026-01-21",
@@ -972,11 +972,11 @@
             },
             {
                 "date": "2026-02-02",
-                "count": 2
+                "count": 1
             },
             {
                 "date": "2026-02-03",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2026-02-04",
@@ -1092,11 +1092,11 @@
             },
             {
                 "date": "2026-03-04",
-                "count": 5
+                "count": 4
             },
             {
                 "date": "2026-03-05",
-                "count": 6
+                "count": 7
             },
             {
                 "date": "2026-03-06",
@@ -1104,19 +1104,19 @@
             },
             {
                 "date": "2026-03-07",
-                "count": 3
+                "count": 2
             },
             {
                 "date": "2026-03-08",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2026-03-09",
-                "count": 5
+                "count": 4
             },
             {
                 "date": "2026-03-10",
-                "count": 4
+                "count": 5
             },
             {
                 "date": "2026-03-11",
@@ -1192,19 +1192,19 @@
             },
             {
                 "date": "2026-03-29",
-                "count": 2
+                "count": 1
             },
             {
                 "date": "2026-03-30",
-                "count": 3
+                "count": 4
             },
             {
                 "date": "2026-03-31",
-                "count": 6
+                "count": 4
             },
             {
                 "date": "2026-04-01",
-                "count": 6
+                "count": 8
             },
             {
                 "date": "2026-04-02",
@@ -1252,11 +1252,11 @@
             },
             {
                 "date": "2026-04-13",
-                "count": 2
+                "count": 1
             },
             {
                 "date": "2026-04-14",
-                "count": 5
+                "count": 6
             },
             {
                 "date": "2026-04-15",
@@ -1276,11 +1276,11 @@
             },
             {
                 "date": "2026-04-19",
-                "count": 1
+                "count": 0
             },
             {
                 "date": "2026-04-20",
-                "count": 1
+                "count": 2
             },
             {
                 "date": "2026-04-21",
@@ -1340,11 +1340,11 @@
             },
             {
                 "date": "2026-05-05",
-                "count": 6
+                "count": 5
             },
             {
                 "date": "2026-05-06",
-                "count": 2
+                "count": 3
             },
             {
                 "date": "2026-05-07",
@@ -1396,11 +1396,11 @@
             },
             {
                 "date": "2026-05-19",
-                "count": 6
+                "count": 5
             },
             {
                 "date": "2026-05-20",
-                "count": 3
+                "count": 4
             },
             {
                 "date": "2026-05-21",
@@ -1472,7 +1472,7 @@
             },
             {
                 "date": "2026-06-07",
-                "count": 5
+                "count": 4
             },
             {
                 "date": "2026-06-08",
@@ -1480,7 +1480,7 @@
             },
             {
                 "date": "2026-06-09",
-                "count": 6
+                "count": 7
             },
             {
                 "date": "2026-06-10",
@@ -1528,7 +1528,7 @@
             },
             {
                 "date": "2026-06-21",
-                "count": 2
+                "count": 1
             },
             {
                 "date": "2026-06-22",
@@ -1536,7 +1536,7 @@
             },
             {
                 "date": "2026-06-23",
-                "count": 2
+                "count": 3
             },
             {
                 "date": "2026-06-24",
@@ -1552,11 +1552,11 @@
             },
             {
                 "date": "2026-06-27",
-                "count": 2
+                "count": 1
             },
             {
                 "date": "2026-06-28",
-                "count": 6
+                "count": 7
             },
             {
                 "date": "2026-06-29",
@@ -1568,11 +1568,11 @@
             },
             {
                 "date": "2026-07-01",
-                "count": 3
+                "count": 2
             },
             {
                 "date": "2026-07-02",
-                "count": 7
+                "count": 8
             },
             {
                 "date": "2026-07-03",
@@ -1596,11 +1596,11 @@
             },
             {
                 "date": "2026-07-08",
-                "count": 4
+                "count": 3
             },
             {
                 "date": "2026-07-09",
-                "count": 5
+                "count": 6
             },
             {
                 "date": "2026-07-10",
@@ -1620,11 +1620,11 @@
             },
             {
                 "date": "2026-07-14",
-                "count": 4
+                "count": 3
             },
             {
                 "date": "2026-07-15",
-                "count": 6
+                "count": 7
             },
             {
                 "date": "2026-07-16",
@@ -1732,11 +1732,11 @@
             },
             {
                 "date": "2026-08-11",
-                "count": 10
+                "count": 9
             },
             {
                 "date": "2026-08-12",
-                "count": 6
+                "count": 7
             },
             {
                 "date": "2026-08-13",
@@ -1784,11 +1784,11 @@
             },
             {
                 "date": "2026-08-24",
-                "count": 5
+                "count": 4
             },
             {
                 "date": "2026-08-25",
-                "count": 12
+                "count": 13
             },
             {
                 "date": "2026-08-26",
@@ -1812,11 +1812,11 @@
             },
             {
                 "date": "2026-08-31",
-                "count": 4
+                "count": 3
             },
             {
                 "date": "2026-09-01",
-                "count": 11
+                "count": 12
             },
             {
                 "date": "2026-09-02",
@@ -1844,11 +1844,11 @@
             },
             {
                 "date": "2026-09-08",
-                "count": 6
+                "count": 5
             },
             {
                 "date": "2026-09-09",
-                "count": 8
+                "count": 9
             },
             {
                 "date": "2026-09-10",
@@ -1868,11 +1868,11 @@
             },
             {
                 "date": "2026-09-14",
-                "count": 7
+                "count": 6
             },
             {
                 "date": "2026-09-15",
-                "count": 7
+                "count": 8
             },
             {
                 "date": "2026-09-16",
@@ -2124,11 +2124,11 @@
             },
             {
                 "date": "2026-11-17",
-                "count": 10
+                "count": 8
             },
             {
                 "date": "2026-11-18",
-                "count": 10
+                "count": 12
             },
             {
                 "date": "2026-11-19",
@@ -2176,19 +2176,19 @@
             },
             {
                 "date": "2026-11-30",
-                "count": 8
+                "count": 7
             },
             {
                 "date": "2026-12-01",
-                "count": 36
+                "count": 35
             },
             {
                 "date": "2026-12-02",
-                "count": 5
+                "count": 27
             },
             {
                 "date": "2026-12-03",
-                "count": 0
+                "count": 8
             },
             {
                 "date": "2026-12-04",

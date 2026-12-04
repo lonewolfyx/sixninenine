@@ -301,6 +301,30 @@
     },
     "pullRequest": [
         {
+            "number": 60051,
+            "title": "chore: merge master into feature",
+            "url": "https://github.com/ant-design/ant-design/pull/60051",
+            "state": "OPEN",
+            "changedFiles": 22,
+            "additions": 156,
+            "deletions": 44,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-04T07:42:13Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
             "number": 60046,
             "title": "refactor(Form): remove ineffective context memoization",
             "url": "https://github.com/ant-design/ant-design/pull/60046",
@@ -308,7 +332,7 @@
             "changedFiles": 1,
             "additions": 16,
             "deletions": 33,
-            "totalCommentsCount": 7,
+            "totalCommentsCount": 8,
             "createdAt": "2026-12-03T07:09:34Z",
             "mergedAt": null,
             "closedAt": null,
@@ -515,34 +539,10 @@
                 },
                 "url": "https://github.com/ant-design/ant-design"
             }
-        },
-        {
-            "number": 59999,
-            "title": "feat(Table): expose the scrollbar background token",
-            "url": "https://github.com/ant-design/ant-design/pull/59999",
-            "state": "OPEN",
-            "changedFiles": 1,
-            "additions": 6,
-            "deletions": 3,
-            "totalCommentsCount": 10,
-            "createdAt": "2026-11-27T07:50:14Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
         }
     ],
     "contributions": {
-        "total": 6069,
+        "total": 6083,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1890,11 +1890,11 @@
             },
             {
                 "date": "2026-12-03",
-                "count": 16
+                "count": 17
             },
             {
                 "date": "2026-12-04",
-                "count": 0
+                "count": 13
             },
             {
                 "date": "2026-12-05",

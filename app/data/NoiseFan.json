@@ -31,6 +31,30 @@
     },
     "pullRequest": [
         {
+            "number": 185,
+            "title": "feat: unify numeric input across Plonk settings",
+            "url": "https://github.com/ostapondo/Plonk/pull/185",
+            "state": "OPEN",
+            "changedFiles": 31,
+            "additions": 1389,
+            "deletions": 438,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-04T09:13:18Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "Plonk",
+                "nameWithOwner": "ostapondo/Plonk",
+                "homepageUrl": "https://ostapondo.github.io/Plonk/",
+                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
+                "owner": {
+                    "login": "ostapondo",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
+                },
+                "url": "https://github.com/ostapondo/Plonk"
+            }
+        },
+        {
             "number": 183,
             "title": "feat: highlight regions in screenshots",
             "url": "https://github.com/ostapondo/Plonk/pull/183",
@@ -245,34 +269,10 @@
                 },
                 "url": "https://github.com/ostapondo/Plonk"
             }
-        },
-        {
-            "number": 175,
-            "title": "fix: close the screenshot editor with `Command-W`",
-            "url": "https://github.com/ostapondo/Plonk/pull/175",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 25,
-            "deletions": 2,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-11-28T23:49:29Z",
-            "mergedAt": "2026-12-01T13:19:48Z",
-            "closedAt": "2026-12-01T13:19:48Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
         }
     ],
     "contributions": {
-        "total": 864,
+        "total": 867,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1620,11 +1620,11 @@
             },
             {
                 "date": "2026-12-03",
-                "count": 2
+                "count": 3
             },
             {
                 "date": "2026-12-04",
-                "count": 0
+                "count": 2
             },
             {
                 "date": "2026-12-05",

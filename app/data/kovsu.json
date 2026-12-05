@@ -6,7 +6,7 @@
         "url": "https://github.com/kovsu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/82451257?u=b8e244185dafdb61a7bcaed5f36241dd1b75805b&v=4",
         "pronouns": "",
-        "followers": 85,
+        "followers": 86,
         "following": 22
     },
     "languages": [
@@ -599,6 +599,126 @@
     },
     "pullRequest": [
         {
+            "number": 26534,
+            "title": "fix(command-resolver): route remaining PATH lookups through commandResolver",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26534",
+            "state": "OPEN",
+            "changedFiles": 12,
+            "additions": 71,
+            "deletions": 75,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-05T02:53:05Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26532,
+            "title": "fix(logger): name rotated log shards *.N.log and stop whole-file log reads",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26532",
+            "state": "OPEN",
+            "changedFiles": 14,
+            "additions": 153,
+            "deletions": 43,
+            "totalCommentsCount": 4,
+            "createdAt": "2026-12-05T02:37:46Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26530,
+            "title": "fix(acp): cancel in-flight MCP calls through the stdio shim",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26530",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 117,
+            "deletions": 60,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-05T02:09:22Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26529,
+            "title": "fix(lifecycle): reset per-run state when services restart",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26529",
+            "state": "MERGED",
+            "changedFiles": 10,
+            "additions": 93,
+            "deletions": 6,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-05T01:53:42Z",
+            "mergedAt": "2026-12-05T07:30:34Z",
+            "closedAt": "2026-12-05T07:30:34Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26528,
+            "title": "fix(local-agent): require auth for OpenCode and Kilo Web UI servers",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26528",
+            "state": "MERGED",
+            "changedFiles": 6,
+            "additions": 135,
+            "deletions": 27,
+            "totalCommentsCount": 3,
+            "createdAt": "2026-12-05T01:39:41Z",
+            "mergedAt": "2026-12-05T07:24:55Z",
+            "closedAt": "2026-12-05T07:24:55Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
             "number": 26436,
             "title": "chore(deps): bundle read-cmd-shim into main",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/26436",
@@ -717,130 +837,10 @@
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
             }
-        },
-        {
-            "number": 26392,
-            "title": "refactor(agent-composer): remove no-op delayed draft clears",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26392",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 2,
-            "deletions": 64,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-03T18:22:09Z",
-            "mergedAt": "2026-12-03T18:29:11Z",
-            "closedAt": "2026-12-03T18:29:11Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 26390,
-            "title": "fix(agent-runtime): cap ACP and filesystem MCP file read sizes",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26390",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 63,
-            "deletions": 2,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-03T17:46:37Z",
-            "mergedAt": "2026-12-03T18:46:36Z",
-            "closedAt": "2026-12-03T18:46:37Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 26387,
-            "title": "fix(agent-runtime): resolve ACP host file paths against the session workspace",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26387",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 97,
-            "deletions": 6,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-03T17:11:33Z",
-            "mergedAt": "2026-12-03T17:16:04Z",
-            "closedAt": "2026-12-03T17:16:04Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 4196,
-            "title": "fix(flint): register ts-patch as module hooks in the bin",
-            "url": "https://github.com/flint-fyi/flint/pull/4196",
-            "state": "OPEN",
-            "changedFiles": 10,
-            "additions": 49,
-            "deletions": 9,
-            "totalCommentsCount": 9,
-            "createdAt": "2026-12-03T10:50:42Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
-        },
-        {
-            "number": 4193,
-            "title": "feat(cli): add --lsp option as the language server entry point",
-            "url": "https://github.com/flint-fyi/flint/pull/4193",
-            "state": "OPEN",
-            "changedFiles": 15,
-            "additions": 168,
-            "deletions": 31,
-            "totalCommentsCount": 12,
-            "createdAt": "2026-12-03T10:01:06Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
         }
     ],
     "contributions": {
-        "total": 1283,
+        "total": 1290,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2196,7 +2196,7 @@
             },
             {
                 "date": "2026-12-05",
-                "count": 0
+                "count": 7
             },
             {
                 "date": "2026-12-06",

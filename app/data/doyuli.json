@@ -13,23 +13,23 @@
         {
             "name": "Go",
             "color": "#00ADD8",
-            "size": 1852926,
+            "size": 1860632,
             "repoCount": 1,
-            "progress": "51.84"
+            "progress": "51.95"
         },
         {
             "name": "TypeScript",
             "color": "#3178c6",
             "size": 1007987,
             "repoCount": 9,
-            "progress": "28.20"
+            "progress": "28.14"
         },
         {
             "name": "Vue",
             "color": "#41b883",
             "size": 612216,
             "repoCount": 7,
-            "progress": "17.13"
+            "progress": "17.09"
         },
         {
             "name": "CSS",
@@ -87,17 +87,41 @@
     },
     "pullRequest": [
         {
+            "number": 109,
+            "title": "style(icons): refresh app and Windows tray icons",
+            "url": "https://github.com/doyuli/sotto/pull/109",
+            "state": "MERGED",
+            "changedFiles": 8,
+            "additions": 29,
+            "deletions": 11,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-06T07:32:01Z",
+            "mergedAt": "2026-12-06T07:51:20Z",
+            "closedAt": "2026-12-06T07:51:20Z",
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
+        {
             "number": 108,
             "title": "fix: stop speech playback from bubbles and history",
             "url": "https://github.com/doyuli/sotto/pull/108",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 17,
             "additions": 486,
             "deletions": 235,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-05T15:47:36Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-06T02:42:23Z",
+            "closedAt": "2026-12-06T02:42:24Z",
             "repository": {
                 "name": "sotto",
                 "nameWithOwner": "doyuli/sotto",
@@ -301,34 +325,10 @@
                 },
                 "url": "https://github.com/doyuli/sotto"
             }
-        },
-        {
-            "number": 96,
-            "title": "feat(dictionary): show pronunciation recordings and bilingual examples",
-            "url": "https://github.com/doyuli/sotto/pull/96",
-            "state": "MERGED",
-            "changedFiles": 22,
-            "additions": 733,
-            "deletions": 156,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-02T07:27:33Z",
-            "mergedAt": "2026-12-02T13:13:00Z",
-            "closedAt": "2026-12-02T13:13:00Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
         }
     ],
     "contributions": {
-        "total": 773,
+        "total": 776,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1688,7 +1688,7 @@
             },
             {
                 "date": "2026-12-06",
-                "count": 0
+                "count": 3
             },
             {
                 "date": "2026-12-07",

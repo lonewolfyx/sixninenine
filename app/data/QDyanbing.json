@@ -13,44 +13,44 @@
         {
             "name": "TypeScript",
             "color": "#3178c6",
-            "size": 3741178,
+            "size": 3785622,
             "repoCount": 8,
-            "progress": "85.43"
+            "progress": "85.57"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
             "size": 399933,
             "repoCount": 12,
-            "progress": "9.13"
+            "progress": "9.04"
         },
         {
             "name": "CSS",
             "color": "#663399",
             "size": 83655,
             "repoCount": 3,
-            "progress": "1.91"
+            "progress": "1.89"
         },
         {
             "name": "Swift",
             "color": "#F05138",
             "size": 58961,
             "repoCount": 1,
-            "progress": "1.35"
+            "progress": "1.33"
         },
         {
             "name": "HTML",
             "color": "#e34c26",
             "size": 56947,
             "repoCount": 5,
-            "progress": "1.30"
+            "progress": "1.29"
         },
         {
             "name": "Less",
             "color": "#1d365d",
-            "size": 18838,
+            "size": 19272,
             "repoCount": 3,
-            "progress": "0.43"
+            "progress": "0.44"
         },
         {
             "name": "Shell",
@@ -301,17 +301,65 @@
     },
     "pullRequest": [
         {
+            "number": 60099,
+            "title": "refactor(Table): simplify sorter state validation",
+            "url": "https://github.com/ant-design/ant-design/pull/60099",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 5,
+            "deletions": 7,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-08T12:25:10Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 27,
+            "title": "feat(user): manage departments on the users page",
+            "url": "https://github.com/QDyanbing/react-project-template/pull/27",
+            "state": "MERGED",
+            "changedFiles": 33,
+            "additions": 710,
+            "deletions": 42,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-08T03:45:32Z",
+            "mergedAt": "2026-12-08T05:29:25Z",
+            "closedAt": "2026-12-08T05:29:25Z",
+            "repository": {
+                "name": "react-project-template",
+                "nameWithOwner": "QDyanbing/react-project-template",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "QDyanbing",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
+                },
+                "url": "https://github.com/QDyanbing/react-project-template"
+            }
+        },
+        {
             "number": 26,
             "title": "feat(user): add department management service and user binding contracts",
             "url": "https://github.com/QDyanbing/react-project-template/pull/26",
-            "state": "OPEN",
-            "changedFiles": 5,
-            "additions": 50,
-            "deletions": 2,
+            "state": "MERGED",
+            "changedFiles": 16,
+            "additions": 484,
+            "deletions": 27,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-08T02:11:03Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-08T02:54:56Z",
+            "closedAt": "2026-12-08T02:54:56Z",
             "repository": {
                 "name": "react-project-template",
                 "nameWithOwner": "QDyanbing/react-project-template",
@@ -491,58 +539,10 @@
                 },
                 "url": "https://github.com/QDyanbing/react-project-template"
             }
-        },
-        {
-            "number": 19,
-            "title": "feat(permission): add permission action hooks",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/19",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 89,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T01:58:15Z",
-            "mergedAt": "2026-12-07T01:59:38Z",
-            "closedAt": "2026-12-07T01:59:38Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
-        },
-        {
-            "number": 18,
-            "title": "feat(permission): add permission page models",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/18",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 161,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T01:51:46Z",
-            "mergedAt": "2026-12-07T01:52:57Z",
-            "closedAt": "2026-12-07T01:52:58Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
         }
     ],
     "contributions": {
-        "total": 6147,
+        "total": 6156,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1910,7 +1910,7 @@
             },
             {
                 "date": "2026-12-08",
-                "count": 6
+                "count": 15
             },
             {
                 "date": "2026-12-09",

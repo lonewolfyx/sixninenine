@@ -108,6 +108,54 @@
     },
     "pullRequest": [
         {
+            "number": 52,
+            "title": "fix: 移除 Button 内部图标多余的 margin 间距",
+            "url": "https://github.com/wood02/MSkills/pull/52",
+            "state": "MERGED",
+            "changedFiles": 14,
+            "additions": 48,
+            "deletions": 48,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-08T07:19:08Z",
+            "mergedAt": "2026-12-08T08:21:16Z",
+            "closedAt": "2026-12-08T08:21:16Z",
+            "repository": {
+                "name": "MSkills",
+                "nameWithOwner": "wood02/MSkills",
+                "homepageUrl": null,
+                "description": "MSkills - desktop manager for AI coding agent skills, prompts, sessions and MCP",
+                "owner": {
+                    "login": "wood02",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/102635579?v=4"
+                },
+                "url": "https://github.com/wood02/MSkills"
+            }
+        },
+        {
+            "number": 51,
+            "title": "feat: 支持探索发现页面批量安装 Skills",
+            "url": "https://github.com/wood02/MSkills/pull/51",
+            "state": "MERGED",
+            "changedFiles": 12,
+            "additions": 1018,
+            "deletions": 18,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-08T06:48:06Z",
+            "mergedAt": "2026-12-08T08:21:02Z",
+            "closedAt": "2026-12-08T08:21:02Z",
+            "repository": {
+                "name": "MSkills",
+                "nameWithOwner": "wood02/MSkills",
+                "homepageUrl": null,
+                "description": "MSkills - desktop manager for AI coding agent skills, prompts, sessions and MCP",
+                "owner": {
+                    "login": "wood02",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/102635579?v=4"
+                },
+                "url": "https://github.com/wood02/MSkills"
+            }
+        },
+        {
             "number": 12,
             "title": "feat: add Jeju trip post and travel MDX components",
             "url": "https://github.com/wan-kong/wankong.top/pull/12",
@@ -298,58 +346,10 @@
                 },
                 "url": "https://github.com/wan-kong/wankong.top"
             }
-        },
-        {
-            "number": 5,
-            "title": "refactor: extract weekly reset detection into reusable helpers",
-            "url": "https://github.com/wan-kong/codex-reset/pull/5",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 42,
-            "deletions": 3,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-07-22T01:18:43Z",
-            "mergedAt": "2026-07-22T01:18:49Z",
-            "closedAt": "2026-07-22T01:18:49Z",
-            "repository": {
-                "name": "codex-reset",
-                "nameWithOwner": "wan-kong/codex-reset",
-                "homepageUrl": "https://codex.imoment.top",
-                "description": "codex reset record",
-                "owner": {
-                    "login": "wan-kong",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/49053562?u=951721a69a20095916e30d0ebfb2bfd763050887&v=4"
-                },
-                "url": "https://github.com/wan-kong/codex-reset"
-            }
-        },
-        {
-            "number": 6,
-            "title": "feat: Add UserAvatar component with view transition to animate",
-            "url": "https://github.com/wan-kong/wankong.top/pull/6",
-            "state": "MERGED",
-            "changedFiles": 7,
-            "additions": 61,
-            "deletions": 25,
-            "totalCommentsCount": 3,
-            "createdAt": "2026-07-21T01:25:55Z",
-            "mergedAt": "2026-07-21T01:26:11Z",
-            "closedAt": "2026-07-21T01:26:11Z",
-            "repository": {
-                "name": "wankong.top",
-                "nameWithOwner": "wan-kong/wankong.top",
-                "homepageUrl": "https://wankong.top/",
-                "description": "晚空/wankong - my profile website",
-                "owner": {
-                    "login": "wan-kong",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/49053562?u=951721a69a20095916e30d0ebfb2bfd763050887&v=4"
-                },
-                "url": "https://github.com/wan-kong/wankong.top"
-            }
         }
     ],
     "contributions": {
-        "total": 650,
+        "total": 664,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1717,7 +1717,7 @@
             },
             {
                 "date": "2026-12-08",
-                "count": 6
+                "count": 20
             },
             {
                 "date": "2026-12-09",

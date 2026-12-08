@@ -13,44 +13,44 @@
         {
             "name": "Go",
             "color": "#00ADD8",
-            "size": 1876681,
+            "size": 1952460,
             "repoCount": 1,
-            "progress": "52.17"
+            "progress": "53.16"
         },
         {
             "name": "TypeScript",
             "color": "#3178c6",
             "size": 1008339,
             "repoCount": 9,
-            "progress": "28.03"
+            "progress": "27.45"
         },
         {
             "name": "Vue",
             "color": "#41b883",
             "size": 612216,
             "repoCount": 7,
-            "progress": "17.02"
+            "progress": "16.67"
         },
         {
             "name": "CSS",
             "color": "#663399",
             "size": 37334,
             "repoCount": 6,
-            "progress": "1.04"
+            "progress": "1.02"
         },
         {
             "name": "HTML",
             "color": "#e34c26",
             "size": 30662,
             "repoCount": 4,
-            "progress": "0.85"
+            "progress": "0.83"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
             "size": 18957,
             "repoCount": 8,
-            "progress": "0.53"
+            "progress": "0.52"
         },
         {
             "name": "PowerShell",
@@ -86,6 +86,102 @@
         "totalCount": 0
     },
     "pullRequest": [
+        {
+            "number": 119,
+            "title": "fix(ocr): recognize long lines and limit WinRT fallback on Windows",
+            "url": "https://github.com/doyuli/sotto/pull/119",
+            "state": "OPEN",
+            "changedFiles": 19,
+            "additions": 406,
+            "deletions": 145,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-08T16:22:06Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
+        {
+            "number": 118,
+            "title": "fix(settings): polish dictionary and theme controls",
+            "url": "https://github.com/doyuli/sotto/pull/118",
+            "state": "MERGED",
+            "changedFiles": 4,
+            "additions": 207,
+            "deletions": 123,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-08T07:07:05Z",
+            "mergedAt": "2026-12-08T07:09:23Z",
+            "closedAt": "2026-12-08T07:09:23Z",
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
+        {
+            "number": 117,
+            "title": "fix(settings): raise macOS settings while focused",
+            "url": "https://github.com/doyuli/sotto/pull/117",
+            "state": "MERGED",
+            "changedFiles": 6,
+            "additions": 46,
+            "deletions": 18,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-08T06:42:03Z",
+            "mergedAt": "2026-12-08T06:48:29Z",
+            "closedAt": "2026-12-08T06:48:29Z",
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
+        {
+            "number": 116,
+            "title": "feat(settings): support multiple OpenAI-compatible translation services",
+            "url": "https://github.com/doyuli/sotto/pull/116",
+            "state": "MERGED",
+            "changedFiles": 27,
+            "additions": 2776,
+            "deletions": 743,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-08T03:03:44Z",
+            "mergedAt": "2026-12-08T04:51:43Z",
+            "closedAt": "2026-12-08T04:51:43Z",
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
         {
             "number": 115,
             "title": "perf: release idle selection button and bundled dictionary sooner",
@@ -229,106 +325,10 @@
                 },
                 "url": "https://github.com/doyuli/sotto"
             }
-        },
-        {
-            "number": 109,
-            "title": "style(icons): refresh app and Windows tray icons",
-            "url": "https://github.com/doyuli/sotto/pull/109",
-            "state": "MERGED",
-            "changedFiles": 8,
-            "additions": 29,
-            "deletions": 11,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-06T07:32:01Z",
-            "mergedAt": "2026-12-06T07:51:20Z",
-            "closedAt": "2026-12-06T07:51:20Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
-        },
-        {
-            "number": 108,
-            "title": "fix: stop speech playback from bubbles and history",
-            "url": "https://github.com/doyuli/sotto/pull/108",
-            "state": "MERGED",
-            "changedFiles": 17,
-            "additions": 486,
-            "deletions": 235,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-05T15:47:36Z",
-            "mergedAt": "2026-12-06T02:42:23Z",
-            "closedAt": "2026-12-06T02:42:24Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
-        },
-        {
-            "number": 107,
-            "title": "feat(bubble): make the translation panel more compact",
-            "url": "https://github.com/doyuli/sotto/pull/107",
-            "state": "MERGED",
-            "changedFiles": 41,
-            "additions": 1187,
-            "deletions": 653,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-04T15:52:24Z",
-            "mergedAt": "2026-12-05T15:31:54Z",
-            "closedAt": "2026-12-05T15:31:54Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
-        },
-        {
-            "number": 106,
-            "title": "feat(settings): add an app theme switch",
-            "url": "https://github.com/doyuli/sotto/pull/106",
-            "state": "MERGED",
-            "changedFiles": 7,
-            "additions": 81,
-            "deletions": 2,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-04T13:13:40Z",
-            "mergedAt": "2026-12-04T13:24:02Z",
-            "closedAt": "2026-12-04T13:24:02Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
         }
     ],
     "contributions": {
-        "total": 789,
+        "total": 797,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1696,11 +1696,11 @@
             },
             {
                 "date": "2026-12-08",
-                "count": 1
+                "count": 8
             },
             {
                 "date": "2026-12-09",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2026-12-10",

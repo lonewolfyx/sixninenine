@@ -512,7 +512,7 @@
                             "status": null
                         }
                     ],
-                    "totalCount": 19
+                    "totalCount": 20
                 }
             },
             {
@@ -1122,6 +1122,78 @@
     },
     "pullRequest": [
         {
+            "number": 77,
+            "title": "ci: adapt PR workflows to GitHub event restrictions",
+            "url": "https://github.com/antdv-next/cli/pull/77",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 15,
+            "deletions": 17,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T08:18:21Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cli",
+                "nameWithOwner": "antdv-next/cli",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "antdv-next",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/178967077?v=4"
+                },
+                "url": "https://github.com/antdv-next/cli"
+            }
+        },
+        {
+            "number": 76,
+            "title": "ci(sync): restart when main advances during a sync",
+            "url": "https://github.com/antdv-next/cli/pull/76",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 22,
+            "deletions": 2,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T07:57:10Z",
+            "mergedAt": "2026-12-09T08:01:23Z",
+            "closedAt": "2026-12-09T08:01:23Z",
+            "repository": {
+                "name": "cli",
+                "nameWithOwner": "antdv-next/cli",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "antdv-next",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/178967077?v=4"
+                },
+                "url": "https://github.com/antdv-next/cli"
+            }
+        },
+        {
+            "number": 75,
+            "title": "ci(sync): publish and recover CLI releases",
+            "url": "https://github.com/antdv-next/cli/pull/75",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 92,
+            "deletions": 36,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T07:45:33Z",
+            "mergedAt": "2026-12-09T07:51:36Z",
+            "closedAt": "2026-12-09T07:51:37Z",
+            "repository": {
+                "name": "cli",
+                "nameWithOwner": "antdv-next/cli",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "antdv-next",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/178967077?v=4"
+                },
+                "url": "https://github.com/antdv-next/cli"
+            }
+        },
+        {
             "number": 56,
             "title": "docs(blogs): add JetBrains GitHub push guide",
             "url": "https://github.com/lonewolfyx/lonewolfyx.dev/pull/56",
@@ -1288,82 +1360,10 @@
                 },
                 "url": "https://github.com/codex-ecosystem/codex-agent-bar"
             }
-        },
-        {
-            "number": 37,
-            "title": "fix: resolve Codex CLI through the user's shell",
-            "url": "https://github.com/codex-ecosystem/codex-agent-bar/pull/37",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 224,
-            "deletions": 32,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-10-27T10:12:43Z",
-            "mergedAt": "2026-10-27T10:15:04Z",
-            "closedAt": "2026-10-27T10:15:04Z",
-            "repository": {
-                "name": "codex-agent-bar",
-                "nameWithOwner": "codex-ecosystem/codex-agent-bar",
-                "homepageUrl": "",
-                "description": "a lightweight macOS menu bar app for monitoring your Codex quota at a glance",
-                "owner": {
-                    "login": "codex-ecosystem",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/335008009?v=4"
-                },
-                "url": "https://github.com/codex-ecosystem/codex-agent-bar"
-            }
-        },
-        {
-            "number": 95,
-            "title": "docs(cli): sync documentation with current commands",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/95",
-            "state": "MERGED",
-            "changedFiles": 26,
-            "additions": 263,
-            "deletions": 31,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-10-25T07:38:21Z",
-            "mergedAt": "2026-10-25T07:39:53Z",
-            "closedAt": "2026-10-25T07:39:53Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
-            }
-        },
-        {
-            "number": 94,
-            "title": "fix(clearn): show progress and completion for all cleanup",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/94",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 5,
-            "deletions": 0,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-10-25T07:04:39Z",
-            "mergedAt": "2026-10-25T07:05:37Z",
-            "closedAt": "2026-10-25T07:05:37Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
-            }
         }
     ],
     "contributions": {
-        "total": 14753,
+        "total": 14763,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2731,11 +2731,11 @@
             },
             {
                 "date": "2026-12-08",
-                "count": 12
+                "count": 13
             },
             {
                 "date": "2026-12-09",
-                "count": 0
+                "count": 9
             },
             {
                 "date": "2026-12-10",

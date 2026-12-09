@@ -13,79 +13,79 @@
         {
             "name": "TypeScript",
             "color": "#3178c6",
-            "size": 306254,
+            "size": 248130,
             "repoCount": 19,
-            "progress": "39.48"
+            "progress": "35.43"
         },
         {
             "name": "CSS",
             "color": "#663399",
-            "size": 147029,
+            "size": 129775,
             "repoCount": 12,
-            "progress": "18.95"
+            "progress": "18.53"
         },
         {
             "name": "HTML",
             "color": "#e34c26",
             "size": 83188,
             "repoCount": 16,
-            "progress": "10.72"
+            "progress": "11.88"
         },
         {
             "name": "Vue",
             "color": "#41b883",
             "size": 80156,
             "repoCount": 9,
-            "progress": "10.33"
+            "progress": "11.44"
         },
         {
             "name": "SCSS",
             "color": "#c6538c",
             "size": 63979,
             "repoCount": 4,
-            "progress": "8.25"
+            "progress": "9.13"
         },
         {
             "name": "Dart",
             "color": "#00B4AB",
             "size": 45801,
             "repoCount": 1,
-            "progress": "5.90"
+            "progress": "6.54"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
             "size": 33926,
             "repoCount": 14,
-            "progress": "4.37"
+            "progress": "4.84"
         },
         {
             "name": "Rust",
             "color": "#dea584",
             "size": 7200,
             "repoCount": 1,
-            "progress": "0.93"
+            "progress": "1.03"
         },
         {
             "name": "Shell",
             "color": "#89e051",
             "size": 5983,
             "repoCount": 1,
-            "progress": "0.77"
+            "progress": "0.85"
         },
         {
             "name": "MDX",
             "color": "#fcb32c",
-            "size": 1900,
+            "size": 1933,
             "repoCount": 1,
-            "progress": "0.24"
+            "progress": "0.28"
         },
         {
             "name": "Less",
             "color": "#1d365d",
             "size": 181,
             "repoCount": 1,
-            "progress": "0.02"
+            "progress": "0.03"
         },
         {
             "name": "Kotlin",
@@ -599,6 +599,54 @@
     },
     "pullRequest": [
         {
+            "number": 26966,
+            "title": "feat(tool-approval): show matched rule names on the command approval card",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26966",
+            "state": "MERGED",
+            "changedFiles": 28,
+            "additions": 244,
+            "deletions": 116,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T03:04:59Z",
+            "mergedAt": "2026-12-09T06:18:40Z",
+            "closedAt": "2026-12-09T06:18:40Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 26961,
+            "title": "fix(agent-sandbox): hide secrets from sandboxed Bash and close three review gaps",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/26961",
+            "state": "MERGED",
+            "changedFiles": 18,
+            "additions": 173,
+            "deletions": 38,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T01:14:24Z",
+            "mergedAt": "2026-12-09T06:21:24Z",
+            "closedAt": "2026-12-09T06:21:24Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
             "number": 26884,
             "title": "feat(agent-sandbox): deny home-directory reads outside one shared readable set",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/26884",
@@ -674,14 +722,14 @@
             "number": 26775,
             "title": "fix(pi-durable): retry a failed release before reconnecting",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/26775",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 7,
             "additions": 299,
             "deletions": 4,
             "totalCommentsCount": 21,
             "createdAt": "2026-12-08T03:12:37Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-08T23:04:08Z",
+            "closedAt": "2026-12-08T23:04:08Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -789,58 +837,10 @@
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
             }
-        },
-        {
-            "number": 26687,
-            "title": "fix(diagnostics): stop waiting for drain once the staging writer fails",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26687",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 2,
-            "deletions": 2,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T05:42:08Z",
-            "mergedAt": "2026-12-07T06:41:25Z",
-            "closedAt": "2026-12-07T06:41:25Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 26683,
-            "title": "fix(filesystem-mcp): bound grep and glob ripgrep runs",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26683",
-            "state": "MERGED",
-            "changedFiles": 9,
-            "additions": 456,
-            "deletions": 295,
-            "totalCommentsCount": 4,
-            "createdAt": "2026-12-07T05:13:58Z",
-            "mergedAt": "2026-12-07T08:13:14Z",
-            "closedAt": "2026-12-07T08:13:14Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
         }
     ],
     "contributions": {
-        "total": 1326,
+        "total": 1333,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2212,7 +2212,7 @@
             },
             {
                 "date": "2026-12-09",
-                "count": 0
+                "count": 7
             },
             {
                 "date": "2026-12-10",

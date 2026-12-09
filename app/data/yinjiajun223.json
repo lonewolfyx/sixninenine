@@ -103,10 +103,144 @@
         }
     ],
     "organizations": {
-        "nodes": [],
-        "totalCount": 0
+        "nodes": [
+            {
+                "name": "vuenginer",
+                "createdAt": "2025-04-29T01:17:56Z",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/209567531?v=4",
+                "description": null,
+                "email": null,
+                "location": null,
+                "login": "vuenginer",
+                "url": "https://github.com/vuenginer",
+                "websiteUrl": null,
+                "twitterUsername": null,
+                "repositories": {
+                    "totalCount": 2
+                },
+                "membersWithRole": {
+                    "nodes": [
+                        {
+                            "id": "MDQ6VXNlcjIzNTQ0NzYy",
+                            "login": "skyfeiz",
+                            "name": "一寸灰",
+                            "bio": "Why not",
+                            "avatarUrl": "https://avatars.githubusercontent.com/u/23544762?u=60d3c1b9f9ec2cd74c49633c121c570136cb46a2&v=4",
+                            "company": null,
+                            "createdAt": "2016-11-18T02:12:09Z",
+                            "email": "webyicunhui@outlook.com",
+                            "location": "Beijing",
+                            "twitterUsername": null,
+                            "url": "https://github.com/skyfeiz",
+                            "websiteUrl": null,
+                            "status": null
+                        },
+                        {
+                            "id": "MDQ6VXNlcjU4MzMzNjY3",
+                            "login": "yuguaa",
+                            "name": "菠萝吹雪",
+                            "bio": "",
+                            "avatarUrl": "https://avatars.githubusercontent.com/u/58333667?u=79436c97ec4a1e06386245e2d849b8a3022d3976&v=4",
+                            "company": null,
+                            "createdAt": "2019-11-29T12:55:23Z",
+                            "email": "",
+                            "location": "Hangzhou",
+                            "twitterUsername": null,
+                            "url": "https://github.com/yuguaa",
+                            "websiteUrl": null,
+                            "status": {
+                                "emoji": ":triangular_flag_on_post:",
+                                "message": "Examination experts from small towns"
+                            }
+                        },
+                        {
+                            "id": "MDQ6VXNlcjc0NzA0Njk1",
+                            "login": "yinjiajun223",
+                            "name": "影",
+                            "bio": "",
+                            "avatarUrl": "https://avatars.githubusercontent.com/u/74704695?u=d339f1f65c1b3aa351c6c0541aa803c8c134bc1f&v=4",
+                            "company": null,
+                            "createdAt": "2020-11-19T08:04:42Z",
+                            "email": "",
+                            "location": null,
+                            "twitterUsername": null,
+                            "url": "https://github.com/yinjiajun223",
+                            "websiteUrl": null,
+                            "status": {
+                                "emoji": ":octocat:",
+                                "message": "studying"
+                            }
+                        }
+                    ],
+                    "totalCount": 3
+                }
+            },
+            {
+                "name": "coderyard",
+                "createdAt": "2026-07-03T14:30:10Z",
+                "avatarUrl": "https://avatars.githubusercontent.com/u/299559664?v=4",
+                "description": null,
+                "email": null,
+                "location": null,
+                "login": "coderyard",
+                "url": "https://github.com/coderyard",
+                "websiteUrl": null,
+                "twitterUsername": null,
+                "repositories": {
+                    "totalCount": 1
+                },
+                "membersWithRole": {
+                    "nodes": [
+                        {
+                            "id": "MDQ6VXNlcjc0NzA0Njk1",
+                            "login": "yinjiajun223",
+                            "name": "影",
+                            "bio": "",
+                            "avatarUrl": "https://avatars.githubusercontent.com/u/74704695?u=d339f1f65c1b3aa351c6c0541aa803c8c134bc1f&v=4",
+                            "company": null,
+                            "createdAt": "2020-11-19T08:04:42Z",
+                            "email": "",
+                            "location": null,
+                            "twitterUsername": null,
+                            "url": "https://github.com/yinjiajun223",
+                            "websiteUrl": null,
+                            "status": {
+                                "emoji": ":octocat:",
+                                "message": "studying"
+                            }
+                        }
+                    ],
+                    "totalCount": 1
+                }
+            }
+        ],
+        "totalCount": 2
     },
     "pullRequest": [
+        {
+            "number": 52,
+            "title": "fix: filter null pull request nodes from GitHub data",
+            "url": "https://github.com/lonewolfyx/sixninenine/pull/52",
+            "state": "OPEN",
+            "changedFiles": 3,
+            "additions": 5,
+            "deletions": 3,
+            "totalCommentsCount": 3,
+            "createdAt": "2026-12-09T03:33:05Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "sixninenine",
+                "nameWithOwner": "lonewolfyx/sixninenine",
+                "homepageUrl": "https://sixninenine.vercel.app",
+                "description": null,
+                "owner": {
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
+                },
+                "url": "https://github.com/lonewolfyx/sixninenine"
+            }
+        },
         {
             "number": 940,
             "title": "fix(studio): make branded outro settings discoverable",
@@ -299,34 +433,10 @@
                 },
                 "url": "https://github.com/lonewolfyx/sixninenine"
             }
-        },
-        {
-            "number": 104,
-            "title": "fix: add shared ExtendedToolState for approval states",
-            "url": "https://github.com/vuepont/ai-elements-vue/pull/104",
-            "state": "MERGED",
-            "changedFiles": 12,
-            "additions": 37,
-            "deletions": 13,
-            "totalCommentsCount": 1,
-            "createdAt": "2025-12-11T02:47:06Z",
-            "mergedAt": "2025-12-23T09:03:33Z",
-            "closedAt": "2025-12-23T09:03:34Z",
-            "repository": {
-                "name": "ai-elements-vue",
-                "nameWithOwner": "vuepont/ai-elements-vue",
-                "homepageUrl": "https://www.ai-elements-vue.com",
-                "description": "AI Elements Vue is a component library built on top of shadcn-vue to help you build AI-native applications faster.",
-                "owner": {
-                    "login": "vuepont",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/241883587?v=4"
-                },
-                "url": "https://github.com/vuepont/ai-elements-vue"
-            }
         }
     ],
     "contributions": {
-        "total": 429,
+        "total": 431,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1698,7 +1808,7 @@
             },
             {
                 "date": "2026-12-09",
-                "count": 0
+                "count": 2
             },
             {
                 "date": "2026-12-10",

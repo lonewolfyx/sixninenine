@@ -13,14 +13,14 @@
         {
             "name": "TypeScript",
             "color": "#3178c6",
-            "size": 3785622,
+            "size": 3797790,
             "repoCount": 8,
-            "progress": "85.57"
+            "progress": "85.58"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
-            "size": 399933,
+            "size": 401331,
             "repoCount": 12,
             "progress": "9.04"
         },
@@ -43,14 +43,14 @@
             "color": "#e34c26",
             "size": 56947,
             "repoCount": 5,
-            "progress": "1.29"
+            "progress": "1.28"
         },
         {
             "name": "Less",
             "color": "#1d365d",
             "size": 19272,
             "repoCount": 3,
-            "progress": "0.44"
+            "progress": "0.43"
         },
         {
             "name": "Shell",
@@ -301,6 +301,78 @@
     },
     "pullRequest": [
         {
+            "number": 60102,
+            "title": "test(Divider): organize prop and compatibility tests and drop the vertical size case",
+            "url": "https://github.com/ant-design/ant-design/pull/60102",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 237,
+            "deletions": 211,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-09T06:34:41Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 30,
+            "title": "feat(upload): add controlled attachment upload component",
+            "url": "https://github.com/QDyanbing/react-project-template/pull/30",
+            "state": "MERGED",
+            "changedFiles": 6,
+            "additions": 136,
+            "deletions": 0,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T02:32:08Z",
+            "mergedAt": "2026-12-09T02:39:41Z",
+            "closedAt": "2026-12-09T02:39:41Z",
+            "repository": {
+                "name": "react-project-template",
+                "nameWithOwner": "QDyanbing/react-project-template",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "QDyanbing",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
+                },
+                "url": "https://github.com/QDyanbing/react-project-template"
+            }
+        },
+        {
+            "number": 29,
+            "title": "feat(request)!: reject failures and support file transfers",
+            "url": "https://github.com/QDyanbing/react-project-template/pull/29",
+            "state": "MERGED",
+            "changedFiles": 18,
+            "additions": 98,
+            "deletions": 54,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T02:08:20Z",
+            "mergedAt": "2026-12-09T02:27:28Z",
+            "closedAt": "2026-12-09T02:27:28Z",
+            "repository": {
+                "name": "react-project-template",
+                "nameWithOwner": "QDyanbing/react-project-template",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "QDyanbing",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
+                },
+                "url": "https://github.com/QDyanbing/react-project-template"
+            }
+        },
+        {
             "number": 60099,
             "title": "refactor(Table): simplify sorter state validation",
             "url": "https://github.com/ant-design/ant-design/pull/60099",
@@ -467,82 +539,10 @@
                 },
                 "url": "https://github.com/QDyanbing/react-project-template"
             }
-        },
-        {
-            "number": 22,
-            "title": "feat(permission): integrate permission management",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/22",
-            "state": "MERGED",
-            "changedFiles": 16,
-            "additions": 261,
-            "deletions": 44,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T02:44:14Z",
-            "mergedAt": "2026-12-07T02:45:00Z",
-            "closedAt": "2026-12-07T02:45:00Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
-        },
-        {
-            "number": 21,
-            "title": "refactor: reuse shared search bar styles on role and user pages",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/21",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 4,
-            "deletions": 20,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T02:35:39Z",
-            "mergedAt": "2026-12-07T02:41:35Z",
-            "closedAt": "2026-12-07T02:41:35Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
-        },
-        {
-            "number": 20,
-            "title": "feat(permission): add the permission management page",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/20",
-            "state": "MERGED",
-            "changedFiles": 9,
-            "additions": 411,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T02:32:58Z",
-            "mergedAt": "2026-12-07T02:34:17Z",
-            "closedAt": "2026-12-07T02:34:17Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
         }
     ],
     "contributions": {
-        "total": 6156,
+        "total": 6169,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1914,7 +1914,7 @@
             },
             {
                 "date": "2026-12-09",
-                "count": 0
+                "count": 13
             },
             {
                 "date": "2026-12-10",

@@ -6,7 +6,7 @@
         "url": "https://github.com/kovsu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/82451257?u=b8e244185dafdb61a7bcaed5f36241dd1b75805b&v=4",
         "pronouns": "",
-        "followers": 86,
+        "followers": 87,
         "following": 22
     },
     "languages": [
@@ -599,6 +599,30 @@
     },
     "pullRequest": [
         {
+            "number": 27042,
+            "title": "fix(i18n): localize hardcoded English error text, labels, and slash search",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27042",
+            "state": "MERGED",
+            "changedFiles": 36,
+            "additions": 254,
+            "deletions": 111,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-09T12:19:34Z",
+            "mergedAt": "2026-12-09T12:23:37Z",
+            "closedAt": "2026-12-09T12:23:37Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
             "number": 26966,
             "title": "feat(tool-approval): show matched rule names on the command approval card",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/26966",
@@ -813,34 +837,10 @@
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
             }
-        },
-        {
-            "number": 26719,
-            "title": "fix(tool-approval): inspect user-data SQLite shell access through the command parser",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26719",
-            "state": "MERGED",
-            "changedFiles": 11,
-            "additions": 192,
-            "deletions": 100,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T10:53:55Z",
-            "mergedAt": "2026-12-07T11:15:13Z",
-            "closedAt": "2026-12-07T11:15:13Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
         }
     ],
     "contributions": {
-        "total": 1333,
+        "total": 1335,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2212,7 +2212,7 @@
             },
             {
                 "date": "2026-12-09",
-                "count": 7
+                "count": 9
             },
             {
                 "date": "2026-12-10",

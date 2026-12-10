@@ -13,30 +13,30 @@
         {
             "name": "Go",
             "color": "#00ADD8",
-            "size": 1952460,
+            "size": 1975287,
             "repoCount": 1,
-            "progress": "53.16"
+            "progress": "53.45"
         },
         {
             "name": "TypeScript",
             "color": "#3178c6",
             "size": 1008339,
             "repoCount": 9,
-            "progress": "27.45"
+            "progress": "27.28"
         },
         {
             "name": "Vue",
             "color": "#41b883",
             "size": 612216,
             "repoCount": 7,
-            "progress": "16.67"
+            "progress": "16.57"
         },
         {
             "name": "CSS",
             "color": "#663399",
             "size": 37334,
             "repoCount": 6,
-            "progress": "1.02"
+            "progress": "1.01"
         },
         {
             "name": "HTML",
@@ -50,7 +50,7 @@
             "color": "#f1e05a",
             "size": 18957,
             "repoCount": 8,
-            "progress": "0.52"
+            "progress": "0.51"
         },
         {
             "name": "PowerShell",
@@ -87,17 +87,41 @@
     },
     "pullRequest": [
         {
+            "number": 122,
+            "title": "fix(updater): show the native update window on macOS",
+            "url": "https://github.com/doyuli/sotto/pull/122",
+            "state": "OPEN",
+            "changedFiles": 16,
+            "additions": 36,
+            "deletions": 311,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-10T02:19:52Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
+        {
             "number": 121,
             "title": "fix(settings): stabilize translation services during credential reads",
             "url": "https://github.com/doyuli/sotto/pull/121",
-            "state": "OPEN",
-            "changedFiles": 3,
-            "additions": 248,
-            "deletions": 40,
+            "state": "MERGED",
+            "changedFiles": 7,
+            "additions": 525,
+            "deletions": 192,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-09T10:11:36Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-09T14:55:50Z",
+            "closedAt": "2026-12-09T14:55:50Z",
             "repository": {
                 "name": "sotto",
                 "nameWithOwner": "doyuli/sotto",
@@ -114,14 +138,14 @@
             "number": 120,
             "title": "fix(translate): improve automatic targets for mixed-language text",
             "url": "https://github.com/doyuli/sotto/pull/120",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 6,
             "additions": 101,
             "deletions": 74,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-09T02:10:11Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-09T14:42:17Z",
+            "closedAt": "2026-12-09T14:42:17Z",
             "repository": {
                 "name": "sotto",
                 "nameWithOwner": "doyuli/sotto",
@@ -138,14 +162,14 @@
             "number": 119,
             "title": "fix(ocr): recognize long lines and limit WinRT fallback on Windows",
             "url": "https://github.com/doyuli/sotto/pull/119",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 19,
             "additions": 406,
             "deletions": 145,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-08T16:22:06Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-09T14:41:04Z",
+            "closedAt": "2026-12-09T14:41:04Z",
             "repository": {
                 "name": "sotto",
                 "nameWithOwner": "doyuli/sotto",
@@ -301,34 +325,10 @@
                 },
                 "url": "https://github.com/doyuli/sotto"
             }
-        },
-        {
-            "number": 112,
-            "title": "style(icons): unify Sotto branding and platform icons",
-            "url": "https://github.com/doyuli/sotto/pull/112",
-            "state": "MERGED",
-            "changedFiles": 39,
-            "additions": 127,
-            "deletions": 97,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T08:50:55Z",
-            "mergedAt": "2026-12-07T10:03:54Z",
-            "closedAt": "2026-12-07T10:03:54Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
         }
     ],
     "contributions": {
-        "total": 799,
+        "total": 803,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1700,11 +1700,11 @@
             },
             {
                 "date": "2026-12-09",
-                "count": 3
+                "count": 6
             },
             {
                 "date": "2026-12-10",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2026-12-11",

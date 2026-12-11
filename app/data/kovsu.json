@@ -599,161 +599,137 @@
     },
     "pullRequest": [
         {
-            "number": 27152,
-            "title": "fix(python): validate the sender of execution responses",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27152",
+            "number": 881,
+            "title": "A pull request's changes open in the same diff view as Source Control",
+            "url": "https://github.com/athasdev/athas/pull/881",
             "state": "OPEN",
-            "changedFiles": 3,
-            "additions": 80,
-            "deletions": 3,
+            "changedFiles": 11,
+            "additions": 529,
+            "deletions": 724,
             "totalCommentsCount": 0,
-            "createdAt": "2026-12-10T12:05:57Z",
+            "createdAt": "2026-12-11T04:36:54Z",
             "mergedAt": null,
             "closedAt": null,
             "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
                 "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
                 },
-                "url": "https://github.com/CherryHQ/cherry-studio"
+                "url": "https://github.com/athasdev/athas"
             }
         },
         {
-            "number": 27150,
-            "title": "refactor(file): migrate entry channels to IpcApi and drop the sweep channel",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27150",
-            "state": "MERGED",
-            "changedFiles": 41,
-            "additions": 317,
-            "deletions": 357,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-10T12:05:35Z",
-            "mergedAt": "2026-12-10T13:32:58Z",
-            "closedAt": "2026-12-10T13:32:58Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27149,
-            "title": "refactor(window): migrate quote-to-main to IpcApi",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27149",
-            "state": "MERGED",
-            "changedFiles": 18,
-            "additions": 111,
-            "deletions": 139,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-10T12:05:31Z",
-            "mergedAt": "2026-12-10T13:32:38Z",
-            "closedAt": "2026-12-10T13:32:38Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27148,
-            "title": "refactor(command): migrate native popup menu to IpcApi",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27148",
-            "state": "MERGED",
-            "changedFiles": 16,
-            "additions": 134,
-            "deletions": 92,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-10T12:05:28Z",
-            "mergedAt": "2026-12-10T13:32:13Z",
-            "closedAt": "2026-12-10T13:32:13Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27147,
-            "title": "refactor(trace): migrate trace data fetch to IpcApi",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27147",
-            "state": "MERGED",
-            "changedFiles": 10,
-            "additions": 97,
-            "deletions": 38,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-10T12:05:24Z",
-            "mergedAt": "2026-12-10T12:54:37Z",
-            "closedAt": "2026-12-10T12:54:37Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27145,
-            "title": "perf(agent-session): store Claude Code replay state as per-session rows",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27145",
+            "number": 880,
+            "title": "Unchanged lines fold into separators, and changes are marked with a bar",
+            "url": "https://github.com/athasdev/athas/pull/880",
             "state": "OPEN",
-            "changedFiles": 16,
-            "additions": 8361,
-            "deletions": 51,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-10T11:20:14Z",
+            "changedFiles": 6,
+            "additions": 405,
+            "deletions": 149,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-11T04:36:43Z",
             "mergedAt": null,
             "closedAt": null,
             "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
                 "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
                 },
-                "url": "https://github.com/CherryHQ/cherry-studio"
+                "url": "https://github.com/athasdev/athas"
             }
         },
         {
-            "number": 27131,
-            "title": "fix(pi-durable): reclaim stores left by permanently deleted sessions",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27131",
-            "state": "MERGED",
+            "number": 879,
+            "title": "The file list beside a diff keeps its layout, takes typing and lines up its tree",
+            "url": "https://github.com/athasdev/athas/pull/879",
+            "state": "OPEN",
+            "changedFiles": 6,
+            "additions": 165,
+            "deletions": 75,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-11T04:36:39Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 878,
+            "title": "A staged rename is one file, and a discard asks where its menu was",
+            "url": "https://github.com/athasdev/athas/pull/878",
+            "state": "OPEN",
             "changedFiles": 4,
-            "additions": 95,
-            "deletions": 28,
+            "additions": 106,
+            "deletions": 42,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-11T04:36:36Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 27210,
+            "title": "test(local-runtime): wait for the last Codex usage event before asserting it",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27210",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 12,
+            "deletions": 15,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-11T04:34:21Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 27201,
+            "title": "refactor(file): migrate path metadata lookup to IpcApi",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27201",
+            "state": "MERGED",
+            "changedFiles": 15,
+            "additions": 187,
+            "deletions": 128,
             "totalCommentsCount": 2,
-            "createdAt": "2026-12-10T11:02:34Z",
-            "mergedAt": "2026-12-10T13:50:33Z",
-            "closedAt": "2026-12-10T13:50:33Z",
+            "createdAt": "2026-12-11T03:33:39Z",
+            "mergedAt": "2026-12-11T05:34:29Z",
+            "closedAt": "2026-12-11T05:34:29Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -767,17 +743,17 @@
             }
         },
         {
-            "number": 27128,
-            "title": "fix(renderer): handle failed delegation reads, preference loads, and import cancels",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27128",
+            "number": 27200,
+            "title": "refactor(file): read stored painting images through IpcApi",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27200",
             "state": "MERGED",
-            "changedFiles": 5,
-            "additions": 40,
-            "deletions": 8,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-10T10:17:30Z",
-            "mergedAt": "2026-12-10T10:25:09Z",
-            "closedAt": "2026-12-10T10:25:10Z",
+            "changedFiles": 12,
+            "additions": 73,
+            "deletions": 94,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-11T03:33:36Z",
+            "mergedAt": "2026-12-11T05:34:28Z",
+            "closedAt": "2026-12-11T05:34:28Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -791,17 +767,17 @@
             }
         },
         {
-            "number": 27042,
-            "title": "fix(i18n): localize hardcoded English error text, labels, and slash search",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27042",
+            "number": 27199,
+            "title": "refactor(file): migrate text reads to IpcApi",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27199",
             "state": "MERGED",
-            "changedFiles": 36,
-            "additions": 254,
-            "deletions": 111,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-09T12:19:34Z",
-            "mergedAt": "2026-12-09T12:23:37Z",
-            "closedAt": "2026-12-09T12:23:37Z",
+            "changedFiles": 60,
+            "additions": 336,
+            "deletions": 253,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-11T03:33:32Z",
+            "mergedAt": "2026-12-11T05:34:27Z",
+            "closedAt": "2026-12-11T05:34:27Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -815,17 +791,41 @@
             }
         },
         {
-            "number": 26966,
-            "title": "feat(tool-approval): show matched rule names on the command approval card",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/26966",
+            "number": 27198,
+            "title": "refactor(file): route folder picker and notes directory callers through IpcApi",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27198",
             "state": "MERGED",
-            "changedFiles": 28,
-            "additions": 244,
-            "deletions": 116,
+            "changedFiles": 16,
+            "additions": 31,
+            "deletions": 65,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-11T03:33:20Z",
+            "mergedAt": "2026-12-11T05:34:26Z",
+            "closedAt": "2026-12-11T05:34:26Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 27195,
+            "title": "refactor(app): migrate path helpers to IpcApi",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27195",
+            "state": "MERGED",
+            "changedFiles": 14,
+            "additions": 94,
+            "deletions": 70,
             "totalCommentsCount": 0,
-            "createdAt": "2026-12-09T03:04:59Z",
-            "mergedAt": "2026-12-09T06:18:40Z",
-            "closedAt": "2026-12-09T06:18:40Z",
+            "createdAt": "2026-12-11T02:30:16Z",
+            "mergedAt": "2026-12-11T05:34:25Z",
+            "closedAt": "2026-12-11T05:34:25Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -840,7 +840,7 @@
         }
     ],
     "contributions": {
-        "total": 1349,
+        "total": 1374,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2220,7 +2220,7 @@
             },
             {
                 "date": "2026-12-11",
-                "count": 0
+                "count": 25
             },
             {
                 "date": "2026-12-12",

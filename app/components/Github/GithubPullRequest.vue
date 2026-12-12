@@ -10,7 +10,7 @@
             orientation="vertical"
         >
             <TimelineItem
-                v-for="item in pullRequests"
+                v-for="item in validPullRequests"
                 :key="`${md5(item.number.toString())}${md5(item.title)}`"
                 class="group-data-[orientation=vertical]/timeline:ms-10"
             >
@@ -105,4 +105,6 @@ defineOptions({
 const props = defineProps<{
     pullRequests: IPullRequest[]
 }>()
+
+const validPullRequests = computed(() => props.pullRequests?.filter(Boolean) ?? [])
 </script>

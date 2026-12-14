@@ -408,7 +408,7 @@
                             }
                         }
                     ],
-                    "totalCount": 286
+                    "totalCount": 285
                 }
             },
             {
@@ -1122,6 +1122,54 @@
     },
     "pullRequest": [
         {
+            "number": 102,
+            "title": "refactor(create): separate MySQL and template creation strategies",
+            "url": "https://github.com/lonewolfyx-collective/pm/pull/102",
+            "state": "MERGED",
+            "changedFiles": 4,
+            "additions": 122,
+            "deletions": 98,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-14T12:58:00Z",
+            "mergedAt": "2026-12-14T12:59:41Z",
+            "closedAt": "2026-12-14T12:59:41Z",
+            "repository": {
+                "name": "pm",
+                "nameWithOwner": "lonewolfyx-collective/pm",
+                "homepageUrl": "https://pkg-manage.vercel.app",
+                "description": "🔥 Powerful package manager CLI",
+                "owner": {
+                    "login": "lonewolfyx-collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
+                },
+                "url": "https://github.com/lonewolfyx-collective/pm"
+            }
+        },
+        {
+            "number": 101,
+            "title": "feat(create): set MySQL server character set and collation defaults",
+            "url": "https://github.com/lonewolfyx-collective/pm/pull/101",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 2,
+            "deletions": 0,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-14T12:39:23Z",
+            "mergedAt": "2026-12-14T12:41:11Z",
+            "closedAt": "2026-12-14T12:41:11Z",
+            "repository": {
+                "name": "pm",
+                "nameWithOwner": "lonewolfyx-collective/pm",
+                "homepageUrl": "https://pkg-manage.vercel.app",
+                "description": "🔥 Powerful package manager CLI",
+                "owner": {
+                    "login": "lonewolfyx-collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
+                },
+                "url": "https://github.com/lonewolfyx-collective/pm"
+            }
+        },
+        {
             "number": 100,
             "title": "fix(create): configure MySQL database user",
             "url": "https://github.com/lonewolfyx-collective/pm/pull/100",
@@ -1312,58 +1360,10 @@
                 },
                 "url": "https://github.com/antdv-next/cli"
             }
-        },
-        {
-            "number": 56,
-            "title": "docs(blogs): add JetBrains GitHub push guide",
-            "url": "https://github.com/lonewolfyx/lonewolfyx.dev/pull/56",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 25,
-            "deletions": 0,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-06T13:50:23Z",
-            "mergedAt": "2026-12-06T13:52:22Z",
-            "closedAt": "2026-12-06T13:52:22Z",
-            "repository": {
-                "name": "lonewolfyx.dev",
-                "nameWithOwner": "lonewolfyx/lonewolfyx.dev",
-                "homepageUrl": "https://lonewolfyx.vercel.app",
-                "description": "lonewolfyx's notion",
-                "owner": {
-                    "login": "lonewolfyx",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
-                },
-                "url": "https://github.com/lonewolfyx/lonewolfyx.dev"
-            }
-        },
-        {
-            "number": 55,
-            "title": "feat(open-source): add github unlimited orgs project to showcase",
-            "url": "https://github.com/lonewolfyx/lonewolfyx.dev/pull/55",
-            "state": "CLOSED",
-            "changedFiles": 2,
-            "additions": 28,
-            "deletions": 0,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-06T13:35:26Z",
-            "mergedAt": null,
-            "closedAt": "2026-12-06T13:35:38Z",
-            "repository": {
-                "name": "lonewolfyx.dev",
-                "nameWithOwner": "lonewolfyx/lonewolfyx.dev",
-                "homepageUrl": "https://lonewolfyx.vercel.app",
-                "description": "lonewolfyx's notion",
-                "owner": {
-                    "login": "lonewolfyx",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
-                },
-                "url": "https://github.com/lonewolfyx/lonewolfyx.dev"
-            }
         }
     ],
     "contributions": {
-        "total": 14853,
+        "total": 14863,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2755,7 +2755,7 @@
             },
             {
                 "date": "2026-12-14",
-                "count": 5
+                "count": 15
             },
             {
                 "date": "2026-12-15",

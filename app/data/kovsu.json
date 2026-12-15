@@ -599,6 +599,102 @@
     },
     "pullRequest": [
         {
+            "number": 887,
+            "title": "Stop clicks on toasts and floating controls reaching what they cover",
+            "url": "https://github.com/athasdev/athas/pull/887",
+            "state": "OPEN",
+            "changedFiles": 6,
+            "additions": 15,
+            "deletions": 5,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-14T16:56:36Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 886,
+            "title": "The sidebar is a rounded panel of its own, beside the centre",
+            "url": "https://github.com/athasdev/athas/pull/886",
+            "state": "OPEN",
+            "changedFiles": 3,
+            "additions": 21,
+            "deletions": 10,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-14T16:25:51Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 885,
+            "title": "Stop account menu clicks reaching the sidebar",
+            "url": "https://github.com/athasdev/athas/pull/885",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 1,
+            "deletions": 0,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-14T15:55:01Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
+            "number": 27760,
+            "title": "fix(agent-documents): let the MinerU handler supply the scanned-PDF data_id",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/27760",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 1,
+            "deletions": 4,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-14T15:07:30Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
             "number": 27694,
             "title": "feat(gen-ui): draw gen-ui fences in replies and give text boundaries their Markdown",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/27694",
@@ -654,7 +750,7 @@
             "changedFiles": 3,
             "additions": 227,
             "deletions": 0,
-            "totalCommentsCount": 2,
+            "totalCommentsCount": 6,
             "createdAt": "2026-12-14T10:44:44Z",
             "mergedAt": null,
             "closedAt": null,
@@ -741,106 +837,10 @@
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
             }
-        },
-        {
-            "number": 27580,
-            "title": "fix(agent-session): move agent reassignment off DataApi PATCH",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27580",
-            "state": "MERGED",
-            "changedFiles": 20,
-            "additions": 148,
-            "deletions": 69,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-13T18:08:29Z",
-            "mergedAt": "2026-12-14T03:14:40Z",
-            "closedAt": "2026-12-14T03:14:40Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27579,
-            "title": "refactor(tool-registry): remove the uninjected tool_exec meta-tool",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27579",
-            "state": "OPEN",
-            "changedFiles": 18,
-            "additions": 88,
-            "deletions": 1010,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-13T17:20:48Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27577,
-            "title": "refactor(acp): share one JSONL tail reader across subagent watchers",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27577",
-            "state": "OPEN",
-            "changedFiles": 5,
-            "additions": 270,
-            "deletions": 250,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-13T17:07:31Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27576,
-            "title": "fix(agent-runtime): check ACP move endpoints and resolve terminal cwd against the workspace",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27576",
-            "state": "MERGED",
-            "changedFiles": 8,
-            "additions": 119,
-            "deletions": 4,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-13T16:45:12Z",
-            "mergedAt": "2026-12-14T03:20:11Z",
-            "closedAt": "2026-12-14T03:20:11Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
         }
     ],
     "contributions": {
-        "total": 1403,
+        "total": 1409,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2232,11 +2232,11 @@
             },
             {
                 "date": "2026-12-14",
-                "count": 17
+                "count": 19
             },
             {
                 "date": "2026-12-15",
-                "count": 0
+                "count": 4
             },
             {
                 "date": "2026-12-16",

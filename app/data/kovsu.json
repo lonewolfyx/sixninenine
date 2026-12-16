@@ -599,6 +599,78 @@
     },
     "pullRequest": [
         {
+            "number": 10476,
+            "title": "`open-issue-to-latest-comment` - Fix link style",
+            "url": "https://github.com/refined-github/refined-github/pull/10476",
+            "state": "CLOSED",
+            "changedFiles": 1,
+            "additions": 1,
+            "deletions": 1,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-15T20:38:39Z",
+            "mergedAt": null,
+            "closedAt": "2026-12-16T08:04:57Z",
+            "repository": {
+                "name": "refined-github",
+                "nameWithOwner": "refined-github/refined-github",
+                "homepageUrl": "",
+                "description": ":octocat: Browser extension that simplifies the GitHub interface and adds useful features",
+                "owner": {
+                    "login": "refined-github",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/53074291?v=4"
+                },
+                "url": "https://github.com/refined-github/refined-github"
+            }
+        },
+        {
+            "number": 10475,
+            "title": "Restore avatar and button group styles",
+            "url": "https://github.com/refined-github/refined-github/pull/10475",
+            "state": "OPEN",
+            "changedFiles": 7,
+            "additions": 115,
+            "deletions": 12,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-15T20:16:00Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "refined-github",
+                "nameWithOwner": "refined-github/refined-github",
+                "homepageUrl": "",
+                "description": ":octocat: Browser extension that simplifies the GitHub interface and adds useful features",
+                "owner": {
+                    "login": "refined-github",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/53074291?v=4"
+                },
+                "url": "https://github.com/refined-github/refined-github"
+            }
+        },
+        {
+            "number": 4529,
+            "title": "fix(components): round the readiness mark while its ring shows",
+            "url": "https://github.com/LodyAI/Lody/pull/4529",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 9,
+            "deletions": 2,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-15T18:57:50Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "Lody",
+                "nameWithOwner": "LodyAI/Lody",
+                "homepageUrl": "https://lody.ai",
+                "description": "Share coding agents with your team on phone and desktop",
+                "owner": {
+                    "login": "LodyAI",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/272439005?v=4"
+                },
+                "url": "https://github.com/LodyAI/Lody"
+            }
+        },
+        {
             "number": 887,
             "title": "Stop clicks on toasts and floating controls reaching what they cover",
             "url": "https://github.com/athasdev/athas/pull/887",
@@ -674,14 +746,14 @@
             "number": 27760,
             "title": "fix(agent-documents): let the MinerU handler supply the scanned-PDF data_id",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/27760",
-            "state": "OPEN",
+            "state": "CLOSED",
             "changedFiles": 2,
             "additions": 1,
             "deletions": 4,
-            "totalCommentsCount": 0,
+            "totalCommentsCount": 1,
             "createdAt": "2026-12-14T15:07:30Z",
             "mergedAt": null,
-            "closedAt": null,
+            "closedAt": "2026-12-15T18:35:06Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -723,10 +795,10 @@
             "title": "feat(gen-ui-protocol): read UIs through four entries",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/27692",
             "state": "OPEN",
-            "changedFiles": 31,
-            "additions": 787,
-            "deletions": 415,
-            "totalCommentsCount": 6,
+            "changedFiles": 27,
+            "additions": 755,
+            "deletions": 365,
+            "totalCommentsCount": 11,
             "createdAt": "2026-12-14T11:10:24Z",
             "mergedAt": null,
             "closedAt": null,
@@ -748,9 +820,9 @@
             "url": "https://github.com/CherryHQ/cherry-studio/pull/27687",
             "state": "OPEN",
             "changedFiles": 3,
-            "additions": 227,
+            "additions": 231,
             "deletions": 0,
-            "totalCommentsCount": 6,
+            "totalCommentsCount": 16,
             "createdAt": "2026-12-14T10:44:44Z",
             "mergedAt": null,
             "closedAt": null,
@@ -765,82 +837,10 @@
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
             }
-        },
-        {
-            "number": 27665,
-            "title": "fix(plugins): restart running MCP servers after a plugin upgrade",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27665",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 90,
-            "deletions": 20,
-            "totalCommentsCount": 4,
-            "createdAt": "2026-12-14T08:04:19Z",
-            "mergedAt": "2026-12-14T12:31:36Z",
-            "closedAt": "2026-12-14T12:31:36Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27636,
-            "title": "perf(message-branch): walk only the newest page of the active path",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27636",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 62,
-            "deletions": 13,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-14T05:39:46Z",
-            "mergedAt": "2026-12-14T06:02:12Z",
-            "closedAt": "2026-12-14T06:02:12Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 27635,
-            "title": "perf(message-tree): load only tree columns in getTree",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27635",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 28,
-            "deletions": 5,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-14T05:39:21Z",
-            "mergedAt": "2026-12-14T06:09:03Z",
-            "closedAt": "2026-12-14T06:09:03Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
         }
     ],
     "contributions": {
-        "total": 1409,
+        "total": 1413,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2240,7 +2240,7 @@
             },
             {
                 "date": "2026-12-16",
-                "count": 0
+                "count": 4
             },
             {
                 "date": "2026-12-17",

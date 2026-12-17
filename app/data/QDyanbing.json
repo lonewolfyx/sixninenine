@@ -301,6 +301,54 @@
     },
     "pullRequest": [
         {
+            "number": 60191,
+            "title": "fix(table): preserve sorting and filtering for columns with dataIndex 0",
+            "url": "https://github.com/ant-design/ant-design/pull/60191",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 29,
+            "deletions": 1,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-17T09:05:47Z",
+            "mergedAt": "2026-12-17T10:00:08Z",
+            "closedAt": "2026-12-17T10:00:08Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60183,
+            "title": "fix: keep custom icons visible in filled Timeline and Steps",
+            "url": "https://github.com/ant-design/ant-design/pull/60183",
+            "state": "MERGED",
+            "changedFiles": 13,
+            "additions": 1875,
+            "deletions": 4,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-17T07:21:11Z",
+            "mergedAt": "2026-12-17T09:59:51Z",
+            "closedAt": "2026-12-17T09:59:51Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
             "number": 60112,
             "title": "test: keep Vitest breakpoints stable when jsdom provides matchMedia",
             "url": "https://github.com/ant-design/ant-design/pull/60112",
@@ -400,14 +448,14 @@
             "number": 60099,
             "title": "refactor(Table): simplify sorter state validation",
             "url": "https://github.com/ant-design/ant-design/pull/60099",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 1,
             "additions": 5,
             "deletions": 7,
             "totalCommentsCount": 8,
             "createdAt": "2026-12-08T12:25:10Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-17T10:00:40Z",
+            "closedAt": "2026-12-17T10:00:40Z",
             "repository": {
                 "name": "ant-design",
                 "nameWithOwner": "ant-design/ant-design",
@@ -491,58 +539,10 @@
                 },
                 "url": "https://github.com/ant-design/ant-design"
             }
-        },
-        {
-            "number": 60078,
-            "title": "test: remove duplicate clear label fallback tests",
-            "url": "https://github.com/ant-design/ant-design/pull/60078",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 0,
-            "deletions": 36,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-07T05:26:45Z",
-            "mergedAt": "2026-12-07T06:13:44Z",
-            "closedAt": "2026-12-07T06:13:44Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 24,
-            "title": "feat(permission): support nested permissions and tree selection",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/24",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 103,
-            "deletions": 74,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-07T05:19:08Z",
-            "mergedAt": "2026-12-08T00:38:36Z",
-            "closedAt": "2026-12-08T00:38:36Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
         }
     ],
     "contributions": {
-        "total": 6285,
+        "total": 6296,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1946,7 +1946,7 @@
             },
             {
                 "date": "2026-12-17",
-                "count": 5
+                "count": 16
             },
             {
                 "date": "2026-12-18",

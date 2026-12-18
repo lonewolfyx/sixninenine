@@ -301,6 +301,54 @@
     },
     "pullRequest": [
         {
+            "number": 60211,
+            "title": "ci: prevent duplicate pkg.pr.new publishes on push and pull request",
+            "url": "https://github.com/ant-design/ant-design/pull/60211",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 10,
+            "deletions": 1,
+            "totalCommentsCount": 12,
+            "createdAt": "2026-12-18T08:29:19Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60208,
+            "title": "test(Flex): organize tests by prop and verify layout and ref forwarding",
+            "url": "https://github.com/ant-design/ant-design/pull/60208",
+            "state": "OPEN",
+            "changedFiles": 1,
+            "additions": 98,
+            "deletions": 83,
+            "totalCommentsCount": 7,
+            "createdAt": "2026-12-18T07:43:23Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
             "number": 60191,
             "title": "fix(table): preserve sorting and filtering for columns with dataIndex 0",
             "url": "https://github.com/ant-design/ant-design/pull/60191",
@@ -491,58 +539,10 @@
                 },
                 "url": "https://github.com/QDyanbing/react-project-template"
             }
-        },
-        {
-            "number": 26,
-            "title": "feat(user): add department management service and user binding contracts",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/26",
-            "state": "MERGED",
-            "changedFiles": 16,
-            "additions": 484,
-            "deletions": 27,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-08T02:11:03Z",
-            "mergedAt": "2026-12-08T02:54:56Z",
-            "closedAt": "2026-12-08T02:54:56Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
-        },
-        {
-            "number": 60079,
-            "title": "refactor: remove unused Button loading icon class name prop",
-            "url": "https://github.com/ant-design/ant-design/pull/60079",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 2,
-            "deletions": 3,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-07T05:32:33Z",
-            "mergedAt": "2026-12-11T10:23:30Z",
-            "closedAt": "2026-12-11T10:23:30Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
         }
     ],
     "contributions": {
-        "total": 6300,
+        "total": 6304,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1950,7 +1950,7 @@
             },
             {
                 "date": "2026-12-18",
-                "count": 4
+                "count": 8
             },
             {
                 "date": "2026-12-19",

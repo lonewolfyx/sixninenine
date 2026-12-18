@@ -599,6 +599,30 @@
     },
     "pullRequest": [
         {
+            "number": 20814,
+            "title": "Fix binary expression indentation in `with` statement",
+            "url": "https://github.com/prettier/prettier/pull/20814",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 2,
+            "deletions": 1,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-18T19:22:16Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "prettier",
+                "nameWithOwner": "prettier/prettier",
+                "homepageUrl": "https://prettier.io",
+                "description": "Prettier is an opinionated code formatter.",
+                "owner": {
+                    "login": "prettier",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/25822731?v=4"
+                },
+                "url": "https://github.com/prettier/prettier"
+            }
+        },
+        {
             "number": 10476,
             "title": "`open-issue-to-latest-comment` - Fix link style",
             "url": "https://github.com/refined-github/refined-github/pull/10476",
@@ -813,34 +837,10 @@
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
             }
-        },
-        {
-            "number": 27687,
-            "title": "docs(gen-ui): propose a protocol core module and one offering rule for render_ui",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/27687",
-            "state": "OPEN",
-            "changedFiles": 3,
-            "additions": 231,
-            "deletions": 0,
-            "totalCommentsCount": 16,
-            "createdAt": "2026-12-14T10:44:44Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Your AI workspace for models, agents, and productivity.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
         }
     ],
     "contributions": {
-        "total": 1413,
+        "total": 1414,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2252,7 +2252,7 @@
             },
             {
                 "date": "2026-12-19",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2026-12-20",

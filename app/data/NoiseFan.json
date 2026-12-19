@@ -31,17 +31,113 @@
     },
     "pullRequest": [
         {
+            "number": 205,
+            "title": "fix: unify window capture with region selection",
+            "url": "https://github.com/ostapondo/Plonk/pull/205",
+            "state": "OPEN",
+            "changedFiles": 57,
+            "additions": 1556,
+            "deletions": 353,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-19T12:30:26Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "Plonk",
+                "nameWithOwner": "ostapondo/Plonk",
+                "homepageUrl": "https://ostapondo.github.io/Plonk/",
+                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
+                "owner": {
+                    "login": "ostapondo",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
+                },
+                "url": "https://github.com/ostapondo/Plonk"
+            }
+        },
+        {
+            "number": 26,
+            "title": "fix: render step badges in the shared annotation colors",
+            "url": "https://github.com/NoiseFan/Plonk/pull/26",
+            "state": "CLOSED",
+            "changedFiles": 6,
+            "additions": 40,
+            "deletions": 47,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-19T12:13:05Z",
+            "mergedAt": null,
+            "closedAt": "2026-12-19T12:14:59Z",
+            "repository": {
+                "name": "Plonk",
+                "nameWithOwner": "NoiseFan/Plonk",
+                "homepageUrl": "https://ostapondo.github.io/Plonk/",
+                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/Plonk"
+            }
+        },
+        {
+            "number": 204,
+            "title": "fix: render step badges in the shared annotation colors",
+            "url": "https://github.com/ostapondo/Plonk/pull/204",
+            "state": "OPEN",
+            "changedFiles": 6,
+            "additions": 40,
+            "deletions": 47,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-19T11:56:36Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "Plonk",
+                "nameWithOwner": "ostapondo/Plonk",
+                "homepageUrl": "https://ostapondo.github.io/Plonk/",
+                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
+                "owner": {
+                    "login": "ostapondo",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
+                },
+                "url": "https://github.com/ostapondo/Plonk"
+            }
+        },
+        {
+            "number": 203,
+            "title": "refactor: merge QuickShotIcon into ShotIcons",
+            "url": "https://github.com/ostapondo/Plonk/pull/203",
+            "state": "OPEN",
+            "changedFiles": 6,
+            "additions": 20,
+            "deletions": 19,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-19T11:08:38Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "Plonk",
+                "nameWithOwner": "ostapondo/Plonk",
+                "homepageUrl": "https://ostapondo.github.io/Plonk/",
+                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
+                "owner": {
+                    "login": "ostapondo",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
+                },
+                "url": "https://github.com/ostapondo/Plonk"
+            }
+        },
+        {
             "number": 25,
             "title": "fix: deliver region-capture shortcuts without a key window",
             "url": "https://github.com/NoiseFan/Plonk/pull/25",
-            "state": "OPEN",
+            "state": "CLOSED",
             "changedFiles": 71,
             "additions": 2995,
             "deletions": 330,
             "totalCommentsCount": 1,
             "createdAt": "2026-12-18T02:36:09Z",
             "mergedAt": null,
-            "closedAt": null,
+            "closedAt": "2026-12-19T11:54:31Z",
             "repository": {
                 "name": "Plonk",
                 "nameWithOwner": "NoiseFan/Plonk",
@@ -173,106 +269,10 @@
                 },
                 "url": "https://github.com/NoiseFan/Plonk"
             }
-        },
-        {
-            "number": 20,
-            "title": "chore: reconcile dev with the current upstream baseline",
-            "url": "https://github.com/NoiseFan/Plonk/pull/20",
-            "state": "MERGED",
-            "changedFiles": 135,
-            "additions": 5280,
-            "deletions": 1202,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-17T02:25:41Z",
-            "mergedAt": "2026-12-17T02:25:54Z",
-            "closedAt": "2026-12-17T02:25:54Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "NoiseFan/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/Plonk"
-            }
-        },
-        {
-            "number": 1051,
-            "title": "docs(cn): update /guide",
-            "url": "https://github.com/vitest-dev/docs-cn/pull/1051",
-            "state": "OPEN",
-            "changedFiles": 9,
-            "additions": 51,
-            "deletions": 108,
-            "totalCommentsCount": 4,
-            "createdAt": "2026-12-15T02:06:24Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "docs-cn",
-                "nameWithOwner": "vitest-dev/docs-cn",
-                "homepageUrl": "https://cn.vitest.dev",
-                "description": "Vitest 中文文档",
-                "owner": {
-                    "login": "vitest-dev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/95747107?v=4"
-                },
-                "url": "https://github.com/vitest-dev/docs-cn"
-            }
-        },
-        {
-            "number": 197,
-            "title": "feat: select and capture windows in region screenshots",
-            "url": "https://github.com/ostapondo/Plonk/pull/197",
-            "state": "OPEN",
-            "changedFiles": 54,
-            "additions": 1512,
-            "deletions": 380,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-14T06:22:00Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
-        },
-        {
-            "number": 196,
-            "title": "feat: edit committed screenshot annotations in place",
-            "url": "https://github.com/ostapondo/Plonk/pull/196",
-            "state": "OPEN",
-            "changedFiles": 48,
-            "additions": 2189,
-            "deletions": 923,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-12T17:48:48Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
         }
     ],
     "contributions": {
-        "total": 901,
+        "total": 905,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1684,7 +1684,7 @@
             },
             {
                 "date": "2026-12-19",
-                "count": 4
+                "count": 8
             },
             {
                 "date": "2026-12-20",

@@ -13,16 +13,16 @@
         {
             "name": "TypeScript",
             "color": "#3178c6",
-            "size": 322827,
+            "size": 371275,
             "repoCount": 4,
-            "progress": "99.63"
+            "progress": "99.68"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
             "size": 1201,
             "repoCount": 2,
-            "progress": "0.37"
+            "progress": "0.32"
         }
     ],
     "organizations": {
@@ -31,17 +31,89 @@
     },
     "pullRequest": [
         {
+            "number": 10,
+            "title": "ci(publish): gate publish on passing CI checks",
+            "url": "https://github.com/NoiseFan/eslint-plugin/pull/10",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 13,
+            "deletions": 1,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-22T19:05:36Z",
+            "mergedAt": "2026-12-22T19:06:59Z",
+            "closedAt": "2026-12-22T19:06:59Z",
+            "repository": {
+                "name": "eslint-plugin",
+                "nameWithOwner": "NoiseFan/eslint-plugin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/eslint-plugin"
+            }
+        },
+        {
+            "number": 9,
+            "title": "ci(publish): scope npm OIDC auth to the publish job",
+            "url": "https://github.com/NoiseFan/eslint-plugin/pull/9",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 26,
+            "deletions": 17,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-22T18:59:25Z",
+            "mergedAt": "2026-12-22T19:00:30Z",
+            "closedAt": "2026-12-22T19:00:30Z",
+            "repository": {
+                "name": "eslint-plugin",
+                "nameWithOwner": "NoiseFan/eslint-plugin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/eslint-plugin"
+            }
+        },
+        {
+            "number": 8,
+            "title": "feat(rules): remove trailing periods from function JSDoc comments",
+            "url": "https://github.com/NoiseFan/eslint-plugin/pull/8",
+            "state": "MERGED",
+            "changedFiles": 26,
+            "additions": 1204,
+            "deletions": 19,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-22T17:52:07Z",
+            "mergedAt": "2026-12-22T18:22:03Z",
+            "closedAt": "2026-12-22T18:22:03Z",
+            "repository": {
+                "name": "eslint-plugin",
+                "nameWithOwner": "NoiseFan/eslint-plugin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/eslint-plugin"
+            }
+        },
+        {
             "number": 7,
-            "title": "feat(no-in-typeof): add rule to flag redundant in + typeof checks",
+            "title": "feat(no-in-typeof): flag redundant in + typeof checks via static path match",
             "url": "https://github.com/NoiseFan/eslint-plugin/pull/7",
-            "state": "OPEN",
-            "changedFiles": 9,
-            "additions": 200,
-            "deletions": 3,
+            "state": "MERGED",
+            "changedFiles": 23,
+            "additions": 407,
+            "deletions": 1,
             "totalCommentsCount": 1,
             "createdAt": "2026-12-21T05:59:22Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-22T18:41:10Z",
+            "closedAt": "2026-12-22T18:41:10Z",
             "repository": {
                 "name": "eslint-plugin",
                 "nameWithOwner": "NoiseFan/eslint-plugin",
@@ -197,82 +269,10 @@
                 },
                 "url": "https://github.com/ostapondo/Plonk"
             }
-        },
-        {
-            "number": 203,
-            "title": "refactor: merge QuickShotIcon into ShotIcons",
-            "url": "https://github.com/ostapondo/Plonk/pull/203",
-            "state": "OPEN",
-            "changedFiles": 6,
-            "additions": 20,
-            "deletions": 19,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-19T11:08:38Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
-        },
-        {
-            "number": 25,
-            "title": "fix: deliver region-capture shortcuts without a key window",
-            "url": "https://github.com/NoiseFan/Plonk/pull/25",
-            "state": "CLOSED",
-            "changedFiles": 71,
-            "additions": 2995,
-            "deletions": 330,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-18T02:36:09Z",
-            "mergedAt": null,
-            "closedAt": "2026-12-19T11:54:31Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "NoiseFan/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/Plonk"
-            }
-        },
-        {
-            "number": 200,
-            "title": "fix: deliver region-capture shortcuts without a key window",
-            "url": "https://github.com/ostapondo/Plonk/pull/200",
-            "state": "MERGED",
-            "changedFiles": 10,
-            "additions": 97,
-            "deletions": 27,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-18T02:32:23Z",
-            "mergedAt": "2026-12-18T19:30:14Z",
-            "closedAt": "2026-12-18T19:30:14Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
         }
     ],
     "contributions": {
-        "total": 939,
+        "total": 960,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1696,11 +1696,11 @@
             },
             {
                 "date": "2026-12-22",
-                "count": 15
+                "count": 19
             },
             {
                 "date": "2026-12-23",
-                "count": 0
+                "count": 17
             },
             {
                 "date": "2026-12-24",

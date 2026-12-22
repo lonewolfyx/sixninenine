@@ -15,56 +15,56 @@
             "color": "#3178c6",
             "size": 1721128,
             "repoCount": 12,
-            "progress": "55.03"
+            "progress": "54.71"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
             "size": 426454,
             "repoCount": 14,
-            "progress": "13.63"
+            "progress": "13.56"
         },
         {
             "name": "Vue",
             "color": "#41b883",
             "size": 422083,
             "repoCount": 6,
-            "progress": "13.49"
+            "progress": "13.42"
         },
         {
             "name": "Astro",
             "color": "#ff5a03",
             "size": 166143,
             "repoCount": 1,
-            "progress": "5.31"
+            "progress": "5.28"
         },
         {
             "name": "CSS",
             "color": "#663399",
             "size": 119830,
             "repoCount": 12,
-            "progress": "3.83"
+            "progress": "3.81"
         },
         {
             "name": "XSLT",
             "color": "#EB8CEB",
             "size": 80494,
             "repoCount": 1,
-            "progress": "2.57"
+            "progress": "2.56"
         },
         {
             "name": "Less",
             "color": "#1d365d",
             "size": 72321,
             "repoCount": 1,
-            "progress": "2.31"
+            "progress": "2.30"
         },
         {
             "name": "SCSS",
             "color": "#c6538c",
             "size": 39781,
             "repoCount": 4,
-            "progress": "1.27"
+            "progress": "1.26"
         },
         {
             "name": "HTML",
@@ -78,14 +78,21 @@
             "color": "#012456",
             "size": 25826,
             "repoCount": 1,
-            "progress": "0.83"
+            "progress": "0.82"
+        },
+        {
+            "name": "Python",
+            "color": "#3572A5",
+            "size": 20551,
+            "repoCount": 2,
+            "progress": "0.65"
         },
         {
             "name": "Shell",
             "color": "#89e051",
             "size": 17098,
             "repoCount": 4,
-            "progress": "0.55"
+            "progress": "0.54"
         },
         {
             "name": "Dockerfile",
@@ -93,13 +100,6 @@
             "size": 2863,
             "repoCount": 1,
             "progress": "0.09"
-        },
-        {
-            "name": "Python",
-            "color": "#3572A5",
-            "size": 2462,
-            "repoCount": 1,
-            "progress": "0.08"
         }
     ],
     "organizations": {
@@ -217,6 +217,30 @@
         "totalCount": 2
     },
     "pullRequest": [
+        {
+            "number": 1,
+            "title": "Allow larger consented message excerpts",
+            "url": "https://github.com/yinjiajun223/wechat-history-skill/pull/1",
+            "state": "MERGED",
+            "changedFiles": 5,
+            "additions": 17,
+            "deletions": 10,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-22T05:45:49Z",
+            "mergedAt": "2026-12-22T05:46:35Z",
+            "closedAt": "2026-12-22T05:46:35Z",
+            "repository": {
+                "name": "wechat-history-skill",
+                "nameWithOwner": "yinjiajun223/wechat-history-skill",
+                "homepageUrl": null,
+                "description": "微信私聊与群聊的本地统计、互动分析和可视化 | Privacy-first Agent Skill for personal noncommercial study",
+                "owner": {
+                    "login": "yinjiajun223",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/74704695?u=d339f1f65c1b3aa351c6c0541aa803c8c134bc1f&v=4"
+                },
+                "url": "https://github.com/yinjiajun223/wechat-history-skill"
+            }
+        },
         {
             "number": 52,
             "title": "fix: filter null pull request nodes from GitHub data",
@@ -409,34 +433,10 @@
                 },
                 "url": "https://github.com/vercel/ai-elements"
             }
-        },
-        {
-            "number": 25,
-            "title": "feat: add member",
-            "url": "https://github.com/lonewolfyx/sixninenine/pull/25",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 1,
-            "deletions": 0,
-            "totalCommentsCount": 1,
-            "createdAt": "2025-12-18T06:12:46Z",
-            "mergedAt": "2025-12-18T08:14:04Z",
-            "closedAt": "2025-12-18T08:14:04Z",
-            "repository": {
-                "name": "sixninenine",
-                "nameWithOwner": "lonewolfyx/sixninenine",
-                "homepageUrl": "https://sixninenine.vercel.app",
-                "description": null,
-                "owner": {
-                    "login": "lonewolfyx",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
-                },
-                "url": "https://github.com/lonewolfyx/sixninenine"
-            }
         }
     ],
     "contributions": {
-        "total": 448,
+        "total": 458,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1860,7 +1860,7 @@
             },
             {
                 "date": "2026-12-22",
-                "count": 1
+                "count": 11
             },
             {
                 "date": "2026-12-23",

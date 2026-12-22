@@ -301,17 +301,137 @@
     },
     "pullRequest": [
         {
+            "number": 60251,
+            "title": "docs: use a dash for unsupported global configuration in API tables",
+            "url": "https://github.com/ant-design/ant-design/pull/60251",
+            "state": "MERGED",
+            "changedFiles": 144,
+            "additions": 2412,
+            "deletions": 2412,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-22T04:21:18Z",
+            "mergedAt": "2026-12-22T07:37:42Z",
+            "closedAt": "2026-12-22T07:37:42Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60250,
+            "title": "chore: merge master into feature",
+            "url": "https://github.com/ant-design/ant-design/pull/60250",
+            "state": "MERGED",
+            "changedFiles": 45,
+            "additions": 413,
+            "deletions": 276,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-22T03:41:24Z",
+            "mergedAt": "2026-12-22T03:53:56Z",
+            "closedAt": "2026-12-22T03:53:56Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60249,
+            "title": "chore: merge master into feature",
+            "url": "https://github.com/ant-design/ant-design/pull/60249",
+            "state": "CLOSED",
+            "changedFiles": 45,
+            "additions": 413,
+            "deletions": 276,
+            "totalCommentsCount": 7,
+            "createdAt": "2026-12-22T03:02:39Z",
+            "mergedAt": null,
+            "closedAt": "2026-12-22T03:36:21Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60248,
+            "title": "docs: update the Global Config column guidelines in AGENTS.md",
+            "url": "https://github.com/ant-design/ant-design/pull/60248",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 4,
+            "deletions": 4,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-22T02:52:13Z",
+            "mergedAt": "2026-12-22T03:23:49Z",
+            "closedAt": "2026-12-22T03:23:49Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
+            "number": 60247,
+            "title": "docs: add defaultSize to the Drawer API tables",
+            "url": "https://github.com/ant-design/ant-design/pull/60247",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 2,
+            "deletions": 0,
+            "totalCommentsCount": 10,
+            "createdAt": "2026-12-22T01:30:22Z",
+            "mergedAt": "2026-12-22T02:25:29Z",
+            "closedAt": "2026-12-22T02:25:29Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
             "number": 60236,
             "title": "feat(ConfigProvider): support default alignment for Pagination",
             "url": "https://github.com/ant-design/ant-design/pull/60236",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 9,
             "additions": 75,
             "deletions": 11,
             "totalCommentsCount": 8,
             "createdAt": "2026-12-21T02:38:35Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-22T02:25:55Z",
+            "closedAt": "2026-12-22T02:25:55Z",
             "repository": {
                 "name": "ant-design",
                 "nameWithOwner": "ant-design/ant-design",
@@ -419,130 +539,10 @@
                 },
                 "url": "https://github.com/ant-design/ant-design"
             }
-        },
-        {
-            "number": 60112,
-            "title": "test: keep Vitest breakpoints stable when jsdom provides matchMedia",
-            "url": "https://github.com/ant-design/ant-design/pull/60112",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 10,
-            "deletions": 11,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-11T12:51:10Z",
-            "mergedAt": "2026-12-11T13:21:28Z",
-            "closedAt": "2026-12-11T13:21:28Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 60102,
-            "title": "test(Divider): organize prop and compatibility tests and drop the vertical size case",
-            "url": "https://github.com/ant-design/ant-design/pull/60102",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 237,
-            "deletions": 211,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-09T06:34:41Z",
-            "mergedAt": "2026-12-10T01:16:01Z",
-            "closedAt": "2026-12-10T01:16:01Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 30,
-            "title": "feat(upload): add controlled attachment upload component",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/30",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 136,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-09T02:32:08Z",
-            "mergedAt": "2026-12-09T02:39:41Z",
-            "closedAt": "2026-12-09T02:39:41Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
-        },
-        {
-            "number": 29,
-            "title": "feat(request)!: reject failures and support file transfers",
-            "url": "https://github.com/QDyanbing/react-project-template/pull/29",
-            "state": "MERGED",
-            "changedFiles": 18,
-            "additions": 98,
-            "deletions": 54,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-09T02:08:20Z",
-            "mergedAt": "2026-12-09T02:27:28Z",
-            "closedAt": "2026-12-09T02:27:28Z",
-            "repository": {
-                "name": "react-project-template",
-                "nameWithOwner": "QDyanbing/react-project-template",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "QDyanbing",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/66234749?u=180e13f748a8218eaf6cb0d5aba420bf1c267072&v=4"
-                },
-                "url": "https://github.com/QDyanbing/react-project-template"
-            }
-        },
-        {
-            "number": 60099,
-            "title": "refactor(Table): simplify sorter state validation",
-            "url": "https://github.com/ant-design/ant-design/pull/60099",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 5,
-            "deletions": 7,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-08T12:25:10Z",
-            "mergedAt": "2026-12-17T10:00:40Z",
-            "closedAt": "2026-12-17T10:00:40Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
         }
     ],
     "contributions": {
-        "total": 6338,
+        "total": 6346,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1966,7 +1966,7 @@
             },
             {
                 "date": "2026-12-22",
-                "count": 1
+                "count": 9
             },
             {
                 "date": "2026-12-23",

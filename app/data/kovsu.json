@@ -599,6 +599,54 @@
     },
     "pullRequest": [
         {
+            "number": 29790,
+            "title": "fix(knowledge): reuse stored vectors when reindexing an item",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/29790",
+            "state": "MERGED",
+            "changedFiles": 64,
+            "additions": 863,
+            "deletions": 106,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-23T07:39:37Z",
+            "mergedAt": "2026-12-23T14:04:01Z",
+            "closedAt": "2026-12-23T14:04:01Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Your AI workspace for models, agents, and productivity.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 896,
+            "title": "Blame shows at once in files with a very large commit in their history",
+            "url": "https://github.com/athasdev/athas/pull/896",
+            "state": "OPEN",
+            "changedFiles": 7,
+            "additions": 232,
+            "deletions": 93,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-23T06:27:03Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "athas",
+                "nameWithOwner": "athasdev/athas",
+                "homepageUrl": "https://athas.dev",
+                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
+                "owner": {
+                    "login": "athasdev",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
+                },
+                "url": "https://github.com/athasdev/athas"
+            }
+        },
+        {
             "number": 29727,
             "title": "perf(agent-session): skip task plan sync while tool input streams",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/29727",
@@ -726,7 +774,7 @@
             "changedFiles": 6,
             "additions": 197,
             "deletions": 17,
-            "totalCommentsCount": 5,
+            "totalCommentsCount": 7,
             "createdAt": "2026-12-22T20:31:47Z",
             "mergedAt": null,
             "closedAt": null,
@@ -789,58 +837,10 @@
                 },
                 "url": "https://github.com/flint-fyi/flint"
             }
-        },
-        {
-            "number": 4388,
-            "title": "feat(lsp): add a fix-all code action",
-            "url": "https://github.com/flint-fyi/flint/pull/4388",
-            "state": "OPEN",
-            "changedFiles": 6,
-            "additions": 507,
-            "deletions": 49,
-            "totalCommentsCount": 6,
-            "createdAt": "2026-12-22T18:14:26Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
-        },
-        {
-            "number": 20814,
-            "title": "Fix binary expression indentation in `with` statement",
-            "url": "https://github.com/prettier/prettier/pull/20814",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 2,
-            "deletions": 1,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-18T19:22:16Z",
-            "mergedAt": "2026-12-19T00:07:39Z",
-            "closedAt": "2026-12-19T00:07:39Z",
-            "repository": {
-                "name": "prettier",
-                "nameWithOwner": "prettier/prettier",
-                "homepageUrl": "https://prettier.io",
-                "description": "Prettier is an opinionated code formatter.",
-                "owner": {
-                    "login": "prettier",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/25822731?v=4"
-                },
-                "url": "https://github.com/prettier/prettier"
-            }
         }
     ],
     "contributions": {
-        "total": 1430,
+        "total": 1433,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2268,7 +2268,7 @@
             },
             {
                 "date": "2026-12-23",
-                "count": 13
+                "count": 16
             },
             {
                 "date": "2026-12-24",

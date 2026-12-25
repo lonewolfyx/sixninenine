@@ -32,6 +32,150 @@
     "pullRequest": [
         {
             "number": 10,
+            "title": "docs: rewrite README as skills collection overview, fix figma-workflow script parsing and lint",
+            "url": "https://github.com/Fan-s-Collective/skills/pull/10",
+            "state": "MERGED",
+            "changedFiles": 5,
+            "additions": 60,
+            "deletions": 106,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-25T04:43:08Z",
+            "mergedAt": "2026-12-25T04:50:55Z",
+            "closedAt": "2026-12-25T04:50:55Z",
+            "repository": {
+                "name": "skills",
+                "nameWithOwner": "Fan-s-Collective/skills",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "Fan-s-Collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/242322023?v=4"
+                },
+                "url": "https://github.com/Fan-s-Collective/skills"
+            }
+        },
+        {
+            "number": 9,
+            "title": "feat(figma-workflow): add Figma design workflow skill",
+            "url": "https://github.com/Fan-s-Collective/skills/pull/9",
+            "state": "MERGED",
+            "changedFiles": 25,
+            "additions": 1080,
+            "deletions": 46,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-25T04:19:20Z",
+            "mergedAt": "2026-12-25T04:23:18Z",
+            "closedAt": "2026-12-25T04:23:18Z",
+            "repository": {
+                "name": "skills",
+                "nameWithOwner": "Fan-s-Collective/skills",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "Fan-s-Collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/242322023?v=4"
+                },
+                "url": "https://github.com/Fan-s-Collective/skills"
+            }
+        },
+        {
+            "number": 8,
+            "title": "chore(lint): 引入 eslint-plugin-md-style 校验 Markdown 文档",
+            "url": "https://github.com/Fan-s-Collective/skills/pull/8",
+            "state": "MERGED",
+            "changedFiles": 10,
+            "additions": 52,
+            "deletions": 22,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-23T11:41:49Z",
+            "mergedAt": "2026-12-23T11:51:12Z",
+            "closedAt": "2026-12-23T11:51:12Z",
+            "repository": {
+                "name": "skills",
+                "nameWithOwner": "Fan-s-Collective/skills",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "Fan-s-Collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/242322023?v=4"
+                },
+                "url": "https://github.com/Fan-s-Collective/skills"
+            }
+        },
+        {
+            "number": 7,
+            "title": "feat: 提交信息与 PR 描述语言改为按近期提交历史选择",
+            "url": "https://github.com/Fan-s-Collective/skills/pull/7",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 2,
+            "deletions": 2,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-23T09:53:24Z",
+            "mergedAt": "2026-12-23T10:02:41Z",
+            "closedAt": "2026-12-23T10:02:41Z",
+            "repository": {
+                "name": "skills",
+                "nameWithOwner": "Fan-s-Collective/skills",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "Fan-s-Collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/242322023?v=4"
+                },
+                "url": "https://github.com/Fan-s-Collective/skills"
+            }
+        },
+        {
+            "number": 6,
+            "title": "feat: 验收标准改为验收用例写法，功能章节按功能命名",
+            "url": "https://github.com/Fan-s-Collective/skills/pull/6",
+            "state": "MERGED",
+            "changedFiles": 15,
+            "additions": 204,
+            "deletions": 91,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-23T09:31:30Z",
+            "mergedAt": "2026-12-23T10:00:28Z",
+            "closedAt": "2026-12-23T10:00:28Z",
+            "repository": {
+                "name": "skills",
+                "nameWithOwner": "Fan-s-Collective/skills",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "Fan-s-Collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/242322023?v=4"
+                },
+                "url": "https://github.com/Fan-s-Collective/skills"
+            }
+        },
+        {
+            "number": 5,
+            "title": "docs(prd-writer): 区分面向用户与技术类需求的写法",
+            "url": "https://github.com/Fan-s-Collective/skills/pull/5",
+            "state": "MERGED",
+            "changedFiles": 9,
+            "additions": 1372,
+            "deletions": 1435,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-23T08:58:25Z",
+            "mergedAt": "2026-12-23T09:01:27Z",
+            "closedAt": "2026-12-23T09:01:27Z",
+            "repository": {
+                "name": "skills",
+                "nameWithOwner": "Fan-s-Collective/skills",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "Fan-s-Collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/242322023?v=4"
+                },
+                "url": "https://github.com/Fan-s-Collective/skills"
+            }
+        },
+        {
+            "number": 10,
             "title": "ci(publish): gate publish on passing CI checks",
             "url": "https://github.com/NoiseFan/eslint-plugin/pull/10",
             "state": "MERGED",
@@ -103,176 +247,32 @@
             }
         },
         {
-            "number": 7,
-            "title": "feat(no-in-typeof): flag redundant in + typeof checks via static path match",
-            "url": "https://github.com/NoiseFan/eslint-plugin/pull/7",
+            "number": 4,
+            "title": "docs(prd-writer): 用 frontmatter 记录需求任务状态与关联信息",
+            "url": "https://github.com/Fan-s-Collective/skills/pull/4",
             "state": "MERGED",
-            "changedFiles": 23,
-            "additions": 407,
-            "deletions": 1,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-21T05:59:22Z",
-            "mergedAt": "2026-12-22T18:41:10Z",
-            "closedAt": "2026-12-22T18:41:10Z",
+            "changedFiles": 5,
+            "additions": 80,
+            "deletions": 9,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-22T06:50:06Z",
+            "mergedAt": "2026-12-22T06:53:24Z",
+            "closedAt": "2026-12-22T06:53:24Z",
             "repository": {
-                "name": "eslint-plugin",
-                "nameWithOwner": "NoiseFan/eslint-plugin",
+                "name": "skills",
+                "nameWithOwner": "Fan-s-Collective/skills",
                 "homepageUrl": null,
                 "description": null,
                 "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                    "login": "Fan-s-Collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/242322023?v=4"
                 },
-                "url": "https://github.com/NoiseFan/eslint-plugin"
-            }
-        },
-        {
-            "number": 207,
-            "title": "fix: fall back to manual scrolling when a capture stalls",
-            "url": "https://github.com/ostapondo/Plonk/pull/207",
-            "state": "OPEN",
-            "changedFiles": 12,
-            "additions": 192,
-            "deletions": 32,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-20T03:00:30Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
-        },
-        {
-            "number": 27,
-            "title": "fix: unify window capture with region selection",
-            "url": "https://github.com/NoiseFan/Plonk/pull/27",
-            "state": "OPEN",
-            "changedFiles": 57,
-            "additions": 1556,
-            "deletions": 353,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-19T13:35:19Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "NoiseFan/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/Plonk"
-            }
-        },
-        {
-            "number": 206,
-            "title": "fix: align annotation controls in Screenshot Settings",
-            "url": "https://github.com/ostapondo/Plonk/pull/206",
-            "state": "OPEN",
-            "changedFiles": 5,
-            "additions": 50,
-            "deletions": 31,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-19T13:30:41Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
-        },
-        {
-            "number": 205,
-            "title": "fix: unify window capture with region selection",
-            "url": "https://github.com/ostapondo/Plonk/pull/205",
-            "state": "CLOSED",
-            "changedFiles": 57,
-            "additions": 1556,
-            "deletions": 353,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-19T12:30:26Z",
-            "mergedAt": null,
-            "closedAt": "2026-12-19T14:42:19Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
-            }
-        },
-        {
-            "number": 26,
-            "title": "fix: render step badges in the shared annotation colors",
-            "url": "https://github.com/NoiseFan/Plonk/pull/26",
-            "state": "CLOSED",
-            "changedFiles": 6,
-            "additions": 40,
-            "deletions": 47,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-19T12:13:05Z",
-            "mergedAt": null,
-            "closedAt": "2026-12-19T12:14:59Z",
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "NoiseFan/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/Plonk"
-            }
-        },
-        {
-            "number": 204,
-            "title": "fix: render step badges in the shared annotation colors",
-            "url": "https://github.com/ostapondo/Plonk/pull/204",
-            "state": "OPEN",
-            "changedFiles": 6,
-            "additions": 40,
-            "deletions": 47,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-19T11:56:36Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "Plonk",
-                "nameWithOwner": "ostapondo/Plonk",
-                "homepageUrl": "https://ostapondo.github.io/Plonk/",
-                "description": "A native, local macOS toolbox for screenshots, OCR, measuring, keep-awake, pointer tools, shortcuts, windows, workspaces, voice and MCP.",
-                "owner": {
-                    "login": "ostapondo",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/33957189?u=85591cdd63bc6dc0411b2950adb66729dcc05389&v=4"
-                },
-                "url": "https://github.com/ostapondo/Plonk"
+                "url": "https://github.com/Fan-s-Collective/skills"
             }
         }
     ],
     "contributions": {
-        "total": 999,
+        "total": 1009,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1708,7 +1708,7 @@
             },
             {
                 "date": "2026-12-25",
-                "count": 2
+                "count": 12
             },
             {
                 "date": "2026-12-26",

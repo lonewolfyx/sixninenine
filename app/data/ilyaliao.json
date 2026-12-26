@@ -627,6 +627,30 @@
     },
     "pullRequest": [
         {
+            "number": 5773,
+            "title": "fix(useCycleList): start at the first item for ref(undefined)",
+            "url": "https://github.com/vueuse/vueuse/pull/5773",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 19,
+            "deletions": 14,
+            "totalCommentsCount": 5,
+            "createdAt": "2026-12-26T18:21:27Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "vueuse",
+                "nameWithOwner": "vueuse/vueuse",
+                "homepageUrl": "https://vueuse.org",
+                "description": "Collection of essential Vue Composition Utilities for Vue 3",
+                "owner": {
+                    "login": "vueuse",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/77578415?v=4"
+                },
+                "url": "https://github.com/vueuse/vueuse"
+            }
+        },
+        {
             "number": 1,
             "title": "fix: serve slide routes from copied deck shells",
             "url": "https://github.com/ilyaliao/talks/pull/1",
@@ -841,34 +865,10 @@
                 },
                 "url": "https://github.com/pingdotgg/t3code"
             }
-        },
-        {
-            "number": 16522,
-            "title": "fix(web): provider model names no longer get cut off by their slug",
-            "url": "https://github.com/pingdotgg/t3code/pull/16522",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 22,
-            "deletions": 4,
-            "totalCommentsCount": 12,
-            "createdAt": "2026-10-06T17:36:57Z",
-            "mergedAt": "2026-10-19T18:08:32Z",
-            "closedAt": "2026-10-19T18:08:32Z",
-            "repository": {
-                "name": "t3code",
-                "nameWithOwner": "pingdotgg/t3code",
-                "homepageUrl": "https://t3.codes",
-                "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-                "owner": {
-                    "login": "pingdotgg",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4"
-                },
-                "url": "https://github.com/pingdotgg/t3code"
-            }
         }
     ],
     "contributions": {
-        "total": 1716,
+        "total": 1717,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2312,7 +2312,7 @@
             },
             {
                 "date": "2026-12-27",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2026-12-28",

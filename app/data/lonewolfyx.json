@@ -301,7 +301,7 @@
                             }
                         }
                     ],
-                    "totalCount": 458
+                    "totalCount": 459
                 }
             },
             {
@@ -1125,6 +1125,54 @@
     },
     "pullRequest": [
         {
+            "number": 103,
+            "title": "feat(create): add Redis Docker create",
+            "url": "https://github.com/lonewolfyx-collective/pm/pull/103",
+            "state": "MERGED",
+            "changedFiles": 11,
+            "additions": 150,
+            "deletions": 16,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-26T14:19:00Z",
+            "mergedAt": "2026-12-26T14:19:31Z",
+            "closedAt": "2026-12-26T14:19:31Z",
+            "repository": {
+                "name": "pm",
+                "nameWithOwner": "lonewolfyx-collective/pm",
+                "homepageUrl": "https://pkg-manage.vercel.app",
+                "description": "🔥 Powerful package manager CLI",
+                "owner": {
+                    "login": "lonewolfyx-collective",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
+                },
+                "url": "https://github.com/lonewolfyx-collective/pm"
+            }
+        },
+        {
+            "number": 4,
+            "title": "feat(templates): add redis template config",
+            "url": "https://github.com/lonewolfyx-template/starter/pull/4",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 9,
+            "deletions": 0,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-26T14:11:24Z",
+            "mergedAt": "2026-12-26T14:12:09Z",
+            "closedAt": "2026-12-26T14:12:09Z",
+            "repository": {
+                "name": "starter",
+                "nameWithOwner": "lonewolfyx-template/starter",
+                "homepageUrl": null,
+                "description": "Template centralized location",
+                "owner": {
+                    "login": "lonewolfyx-template",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/225893608?v=4"
+                },
+                "url": "https://github.com/lonewolfyx-template/starter"
+            }
+        },
+        {
             "number": 102,
             "title": "refactor(create): separate MySQL and template creation strategies",
             "url": "https://github.com/lonewolfyx-collective/pm/pull/102",
@@ -1315,58 +1363,10 @@
                 },
                 "url": "https://github.com/antdv-next/cli"
             }
-        },
-        {
-            "number": 76,
-            "title": "ci(sync): restart when main advances during a sync",
-            "url": "https://github.com/antdv-next/cli/pull/76",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 22,
-            "deletions": 2,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-09T07:57:10Z",
-            "mergedAt": "2026-12-09T08:01:23Z",
-            "closedAt": "2026-12-09T08:01:23Z",
-            "repository": {
-                "name": "cli",
-                "nameWithOwner": "antdv-next/cli",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "antdv-next",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/178967077?v=4"
-                },
-                "url": "https://github.com/antdv-next/cli"
-            }
-        },
-        {
-            "number": 75,
-            "title": "ci(sync): publish and recover CLI releases",
-            "url": "https://github.com/antdv-next/cli/pull/75",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 92,
-            "deletions": 36,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-09T07:45:33Z",
-            "mergedAt": "2026-12-09T07:51:36Z",
-            "closedAt": "2026-12-09T07:51:37Z",
-            "repository": {
-                "name": "cli",
-                "nameWithOwner": "antdv-next/cli",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "antdv-next",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/178967077?v=4"
-                },
-                "url": "https://github.com/antdv-next/cli"
-            }
         }
     ],
     "contributions": {
-        "total": 15138,
+        "total": 15157,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1438,7 +1438,7 @@
             },
             {
                 "date": "2026-01-18",
-                "count": 62
+                "count": 61
             },
             {
                 "date": "2026-01-19",
@@ -2806,7 +2806,7 @@
             },
             {
                 "date": "2026-12-26",
-                "count": 11
+                "count": 31
             },
             {
                 "date": "2026-12-27",

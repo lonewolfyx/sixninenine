@@ -301,17 +301,41 @@
     },
     "pullRequest": [
         {
+            "number": 60342,
+            "title": "fix(Switch): pass the current checked state to classNames and styles",
+            "url": "https://github.com/ant-design/ant-design/pull/60342",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 18,
+            "deletions": 2,
+            "totalCommentsCount": 8,
+            "createdAt": "2026-12-26T14:18:16Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
             "number": 60338,
             "title": "fix(Transfer): make Invert selection work in custom lists",
             "url": "https://github.com/ant-design/ant-design/pull/60338",
-            "state": "OPEN",
+            "state": "CLOSED",
             "changedFiles": 2,
             "additions": 34,
             "deletions": 1,
             "totalCommentsCount": 8,
             "createdAt": "2026-12-26T13:02:58Z",
             "mergedAt": null,
-            "closedAt": null,
+            "closedAt": "2026-12-26T13:47:59Z",
             "repository": {
                 "name": "ant-design",
                 "nameWithOwner": "ant-design/ant-design",
@@ -515,34 +539,10 @@
                 },
                 "url": "https://github.com/ant-design/ant-design"
             }
-        },
-        {
-            "number": 60236,
-            "title": "feat(ConfigProvider): support default alignment for Pagination",
-            "url": "https://github.com/ant-design/ant-design/pull/60236",
-            "state": "MERGED",
-            "changedFiles": 9,
-            "additions": 75,
-            "deletions": 11,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-21T02:38:35Z",
-            "mergedAt": "2026-12-22T02:25:55Z",
-            "closedAt": "2026-12-22T02:25:55Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
         }
     ],
     "contributions": {
-        "total": 6392,
+        "total": 6394,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1982,7 +1982,7 @@
             },
             {
                 "date": "2026-12-26",
-                "count": 9
+                "count": 11
             },
             {
                 "date": "2026-12-27",

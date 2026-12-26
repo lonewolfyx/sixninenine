@@ -599,17 +599,161 @@
     },
     "pullRequest": [
         {
+            "number": 30358,
+            "title": "refactor(composer): share conversation drafts across editors",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30358",
+            "state": "OPEN",
+            "changedFiles": 34,
+            "additions": 2160,
+            "deletions": 1444,
+            "totalCommentsCount": 11,
+            "createdAt": "2026-12-26T18:04:30Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 30353,
+            "title": "docs(composer): propose one draft per conversation in each window",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30353",
+            "state": "OPEN",
+            "changedFiles": 3,
+            "additions": 237,
+            "deletions": 0,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-26T17:30:10Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 4410,
+            "title": "refactor: consolidate `.gitignore` matching into per-directory state",
+            "url": "https://github.com/flint-fyi/flint/pull/4410",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 147,
+            "deletions": 63,
+            "totalCommentsCount": 7,
+            "createdAt": "2026-12-26T17:04:01Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "flint",
+                "nameWithOwner": "flint-fyi/flint",
+                "homepageUrl": "https://flint.fyi",
+                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
+                "owner": {
+                    "login": "flint-fyi",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
+                },
+                "url": "https://github.com/flint-fyi/flint"
+            }
+        },
+        {
+            "number": 30344,
+            "title": "fix(codex-session): send only new output while a command runs",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30344",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 158,
+            "deletions": 15,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-26T16:46:44Z",
+            "mergedAt": "2026-12-26T17:57:54Z",
+            "closedAt": "2026-12-26T17:57:54Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 4408,
+            "title": "fix: respect host case sensitivity and cwd in `.gitignore` matching",
+            "url": "https://github.com/flint-fyi/flint/pull/4408",
+            "state": "OPEN",
+            "changedFiles": 6,
+            "additions": 126,
+            "deletions": 36,
+            "totalCommentsCount": 5,
+            "createdAt": "2026-12-26T16:34:19Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "flint",
+                "nameWithOwner": "flint-fyi/flint",
+                "homepageUrl": "https://flint.fyi",
+                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
+                "owner": {
+                    "login": "flint-fyi",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
+                },
+                "url": "https://github.com/flint-fyi/flint"
+            }
+        },
+        {
+            "number": 30327,
+            "title": "perf(terminal): read the screen when it changes instead of on a timer",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30327",
+            "state": "MERGED",
+            "changedFiles": 11,
+            "additions": 413,
+            "deletions": 38,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-26T13:55:05Z",
+            "mergedAt": "2026-12-26T14:56:08Z",
+            "closedAt": "2026-12-26T14:56:08Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
             "number": 30315,
             "title": "perf(terminal): encode each row once per frame chunk",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/30315",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 4,
             "additions": 102,
             "deletions": 22,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-26T12:03:59Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-26T17:47:21Z",
+            "closedAt": "2026-12-26T17:47:21Z",
             "repository": {
                 "name": "cherry-studio",
                 "nameWithOwner": "CherryHQ/cherry-studio",
@@ -693,154 +837,10 @@
                 },
                 "url": "https://github.com/athasdev/athas"
             }
-        },
-        {
-            "number": 29727,
-            "title": "perf(agent-session): skip task plan sync while tool input streams",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/29727",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 71,
-            "deletions": 1,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-22T22:05:36Z",
-            "mergedAt": "2026-12-22T22:33:00Z",
-            "closedAt": "2026-12-22T22:33:00Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 4397,
-            "title": "feat(core): let languages create disable directive changes",
-            "url": "https://github.com/flint-fyi/flint/pull/4397",
-            "state": "OPEN",
-            "changedFiles": 12,
-            "additions": 967,
-            "deletions": 2,
-            "totalCommentsCount": 9,
-            "createdAt": "2026-12-22T22:01:09Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
-        },
-        {
-            "number": 29724,
-            "title": "perf(search): size the first search chunk to the requested page",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/29724",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 46,
-            "deletions": 4,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-22T21:32:46Z",
-            "mergedAt": "2026-12-22T22:26:50Z",
-            "closedAt": "2026-12-22T22:26:50Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 4396,
-            "title": "fix(core): report directives with only whitespace after them as missing rules",
-            "url": "https://github.com/flint-fyi/flint/pull/4396",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 20,
-            "deletions": 1,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-22T20:45:31Z",
-            "mergedAt": "2026-12-25T09:52:37Z",
-            "closedAt": "2026-12-25T09:52:37Z",
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
-        },
-        {
-            "number": 4394,
-            "title": "fix: stop reporting file directives that follow only comments in astro and svelte",
-            "url": "https://github.com/flint-fyi/flint/pull/4394",
-            "state": "MERGED",
-            "changedFiles": 10,
-            "additions": 203,
-            "deletions": 17,
-            "totalCommentsCount": 10,
-            "createdAt": "2026-12-22T20:40:14Z",
-            "mergedAt": "2026-12-25T09:47:09Z",
-            "closedAt": "2026-12-25T09:47:09Z",
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
-        },
-        {
-            "number": 4393,
-            "title": "fix: stop reporting file directives that follow only comments in yaml and md",
-            "url": "https://github.com/flint-fyi/flint/pull/4393",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 198,
-            "deletions": 17,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-12-22T20:31:47Z",
-            "mergedAt": "2026-12-25T06:36:36Z",
-            "closedAt": "2026-12-25T06:36:37Z",
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
         }
     ],
     "contributions": {
-        "total": 1443,
+        "total": 1452,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2280,11 +2280,11 @@
             },
             {
                 "date": "2026-12-26",
-                "count": 4
+                "count": 6
             },
             {
                 "date": "2026-12-27",
-                "count": 0
+                "count": 7
             },
             {
                 "date": "2026-12-28",

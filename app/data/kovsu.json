@@ -599,6 +599,54 @@
     },
     "pullRequest": [
         {
+            "number": 30315,
+            "title": "perf(terminal): encode each row once per frame chunk",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30315",
+            "state": "OPEN",
+            "changedFiles": 4,
+            "additions": 102,
+            "deletions": 22,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-26T12:03:59Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 30277,
+            "title": "fix(terminal): keep the view live while a command prints",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30277",
+            "state": "MERGED",
+            "changedFiles": 20,
+            "additions": 1151,
+            "deletions": 338,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-26T06:58:20Z",
+            "mergedAt": "2026-12-26T10:44:05Z",
+            "closedAt": "2026-12-26T10:44:05Z",
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
             "number": 29790,
             "title": "fix(knowledge): reuse stored vectors when reindexing an item",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/29790",
@@ -789,58 +837,10 @@
                 },
                 "url": "https://github.com/flint-fyi/flint"
             }
-        },
-        {
-            "number": 4390,
-            "title": "feat(lsp): add quick fixes that insert disable directives",
-            "url": "https://github.com/flint-fyi/flint/pull/4390",
-            "state": "OPEN",
-            "changedFiles": 8,
-            "additions": 669,
-            "deletions": 49,
-            "totalCommentsCount": 5,
-            "createdAt": "2026-12-22T18:14:32Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
-        },
-        {
-            "number": 4389,
-            "title": "feat(lsp): notify clients when linting starts or stops failing",
-            "url": "https://github.com/flint-fyi/flint/pull/4389",
-            "state": "CLOSED",
-            "changedFiles": 3,
-            "additions": 98,
-            "deletions": 7,
-            "totalCommentsCount": 5,
-            "createdAt": "2026-12-22T18:14:30Z",
-            "mergedAt": null,
-            "closedAt": "2026-12-22T19:00:53Z",
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
         }
     ],
     "contributions": {
-        "total": 1440,
+        "total": 1443,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2280,7 +2280,7 @@
             },
             {
                 "date": "2026-12-26",
-                "count": 1
+                "count": 4
             },
             {
                 "date": "2026-12-27",

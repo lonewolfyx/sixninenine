@@ -599,14 +599,134 @@
     },
     "pullRequest": [
         {
+            "number": 30546,
+            "title": "refactor(local-web): share startup and cleanup across local Web services",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30546",
+            "state": "OPEN",
+            "changedFiles": 19,
+            "additions": 751,
+            "deletions": 844,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-27T17:01:08Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 30545,
+            "title": "docs(local-web): specify process ownership and readiness",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30545",
+            "state": "OPEN",
+            "changedFiles": 3,
+            "additions": 69,
+            "deletions": 0,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-27T16:58:55Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 30541,
+            "title": "fix(channels): restore connections after prolonged outages",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30541",
+            "state": "OPEN",
+            "changedFiles": 45,
+            "additions": 1786,
+            "deletions": 771,
+            "totalCommentsCount": 7,
+            "createdAt": "2026-12-27T16:28:59Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 30538,
+            "title": "docs(channels): specify channel reconnection ownership",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30538",
+            "state": "OPEN",
+            "changedFiles": 3,
+            "additions": 145,
+            "deletions": 0,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-27T16:20:30Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 4420,
+            "title": "feat(core): respect `.git/info/exclude`",
+            "url": "https://github.com/flint-fyi/flint/pull/4420",
+            "state": "OPEN",
+            "changedFiles": 9,
+            "additions": 274,
+            "deletions": 12,
+            "totalCommentsCount": 6,
+            "createdAt": "2026-12-27T15:20:45Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "flint",
+                "nameWithOwner": "flint-fyi/flint",
+                "homepageUrl": "https://flint.fyi",
+                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
+                "owner": {
+                    "login": "flint-fyi",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
+                },
+                "url": "https://github.com/flint-fyi/flint"
+            }
+        },
+        {
             "number": 30358,
             "title": "refactor(composer): share conversation drafts across editors",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/30358",
             "state": "OPEN",
             "changedFiles": 34,
-            "additions": 2160,
-            "deletions": 1444,
-            "totalCommentsCount": 11,
+            "additions": 2233,
+            "deletions": 1453,
+            "totalCommentsCount": 13,
             "createdAt": "2026-12-26T18:04:30Z",
             "mergedAt": null,
             "closedAt": null,
@@ -654,7 +774,7 @@
             "changedFiles": 2,
             "additions": 147,
             "deletions": 63,
-            "totalCommentsCount": 7,
+            "totalCommentsCount": 10,
             "createdAt": "2026-12-26T17:04:01Z",
             "mergedAt": null,
             "closedAt": null,
@@ -700,9 +820,9 @@
             "url": "https://github.com/flint-fyi/flint/pull/4408",
             "state": "OPEN",
             "changedFiles": 6,
-            "additions": 126,
+            "additions": 139,
             "deletions": 36,
-            "totalCommentsCount": 8,
+            "totalCommentsCount": 10,
             "createdAt": "2026-12-26T16:34:19Z",
             "mergedAt": null,
             "closedAt": null,
@@ -717,130 +837,10 @@
                 },
                 "url": "https://github.com/flint-fyi/flint"
             }
-        },
-        {
-            "number": 30327,
-            "title": "perf(terminal): read the screen when it changes instead of on a timer",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/30327",
-            "state": "MERGED",
-            "changedFiles": 11,
-            "additions": 413,
-            "deletions": 38,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-26T13:55:05Z",
-            "mergedAt": "2026-12-26T14:56:08Z",
-            "closedAt": "2026-12-26T14:56:08Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 30315,
-            "title": "perf(terminal): encode each row once per frame chunk",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/30315",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 102,
-            "deletions": 22,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-26T12:03:59Z",
-            "mergedAt": "2026-12-26T17:47:21Z",
-            "closedAt": "2026-12-26T17:47:21Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 30277,
-            "title": "fix(terminal): keep the view live while a command prints",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/30277",
-            "state": "MERGED",
-            "changedFiles": 20,
-            "additions": 1151,
-            "deletions": 338,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-26T06:58:20Z",
-            "mergedAt": "2026-12-26T10:44:05Z",
-            "closedAt": "2026-12-26T10:44:05Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 29790,
-            "title": "fix(knowledge): reuse stored vectors when reindexing an item",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/29790",
-            "state": "MERGED",
-            "changedFiles": 64,
-            "additions": 863,
-            "deletions": 106,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-23T07:39:37Z",
-            "mergedAt": "2026-12-23T14:04:01Z",
-            "closedAt": "2026-12-23T14:04:01Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 896,
-            "title": "Blame shows at once in files with a very large commit in their history",
-            "url": "https://github.com/athasdev/athas/pull/896",
-            "state": "MERGED",
-            "changedFiles": 7,
-            "additions": 232,
-            "deletions": 93,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-23T06:27:03Z",
-            "mergedAt": "2026-12-25T12:46:21Z",
-            "closedAt": "2026-12-25T12:46:21Z",
-            "repository": {
-                "name": "athas",
-                "nameWithOwner": "athasdev/athas",
-                "homepageUrl": "https://athas.dev",
-                "description": "A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents, vim keybindings.",
-                "owner": {
-                    "login": "athasdev",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/217342284?v=4"
-                },
-                "url": "https://github.com/athasdev/athas"
-            }
         }
     ],
     "contributions": {
-        "total": 1452,
+        "total": 1457,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2284,11 +2284,11 @@
             },
             {
                 "date": "2026-12-27",
-                "count": 7
+                "count": 8
             },
             {
                 "date": "2026-12-28",
-                "count": 0
+                "count": 4
             },
             {
                 "date": "2026-12-29",

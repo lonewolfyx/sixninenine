@@ -301,6 +301,54 @@
     },
     "pullRequest": [
         {
+            "number": 268,
+            "title": "fix: break the circular dependency between CSSCalculator and theme utilities",
+            "url": "https://github.com/ant-design/cssinjs/pull/268",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 1,
+            "deletions": 1,
+            "totalCommentsCount": 2,
+            "createdAt": "2026-12-28T09:21:00Z",
+            "mergedAt": "2026-12-28T09:40:44Z",
+            "closedAt": "2026-12-28T09:40:44Z",
+            "repository": {
+                "name": "cssinjs",
+                "nameWithOwner": "ant-design/cssinjs",
+                "homepageUrl": "https://ant-design.github.io/cssinjs",
+                "description": null,
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/cssinjs"
+            }
+        },
+        {
+            "number": 60437,
+            "title": "ci: flag changes to dependency range prefixes in pull requests",
+            "url": "https://github.com/ant-design/ant-design/pull/60437",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 35,
+            "deletions": 0,
+            "totalCommentsCount": 12,
+            "createdAt": "2026-12-28T08:25:50Z",
+            "mergedAt": "2026-12-28T09:39:39Z",
+            "closedAt": "2026-12-28T09:39:39Z",
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
             "number": 60342,
             "title": "fix(Switch): pass the current checked state to classNames and styles",
             "url": "https://github.com/ant-design/ant-design/pull/60342",
@@ -491,58 +539,10 @@
                 },
                 "url": "https://github.com/ant-design/ant-design"
             }
-        },
-        {
-            "number": 60248,
-            "title": "docs: update the Global Config column guidelines in AGENTS.md",
-            "url": "https://github.com/ant-design/ant-design/pull/60248",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 4,
-            "deletions": 4,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-22T02:52:13Z",
-            "mergedAt": "2026-12-22T03:23:49Z",
-            "closedAt": "2026-12-22T03:23:49Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
-        },
-        {
-            "number": 60247,
-            "title": "docs: add defaultSize to the Drawer API tables",
-            "url": "https://github.com/ant-design/ant-design/pull/60247",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 2,
-            "deletions": 0,
-            "totalCommentsCount": 10,
-            "createdAt": "2026-12-22T01:30:22Z",
-            "mergedAt": "2026-12-22T02:25:29Z",
-            "closedAt": "2026-12-22T02:25:29Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
         }
     ],
     "contributions": {
-        "total": 6407,
+        "total": 6416,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1990,7 +1990,7 @@
             },
             {
                 "date": "2026-12-28",
-                "count": 4
+                "count": 13
             },
             {
                 "date": "2026-12-29",

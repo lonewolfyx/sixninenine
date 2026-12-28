@@ -599,6 +599,54 @@
     },
     "pullRequest": [
         {
+            "number": 30680,
+            "title": "fix(composer): edit queued follow-ups as composer drafts",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30680",
+            "state": "OPEN",
+            "changedFiles": 38,
+            "additions": 1021,
+            "deletions": 2359,
+            "totalCommentsCount": 5,
+            "createdAt": "2026-12-28T09:26:11Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
+            "number": 30677,
+            "title": "docs(composer): specify editing queued follow-ups as drafts",
+            "url": "https://github.com/CherryHQ/cherry-studio/pull/30677",
+            "state": "OPEN",
+            "changedFiles": 3,
+            "additions": 159,
+            "deletions": 0,
+            "totalCommentsCount": 3,
+            "createdAt": "2026-12-28T09:22:21Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "cherry-studio",
+                "nameWithOwner": "CherryHQ/cherry-studio",
+                "homepageUrl": "https://cherryai.com",
+                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+                "owner": {
+                    "login": "CherryHQ",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
+                },
+                "url": "https://github.com/CherryHQ/cherry-studio"
+            }
+        },
+        {
             "number": 30546,
             "title": "refactor(local-web): share startup and cleanup across local Web services",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/30546",
@@ -654,7 +702,7 @@
             "changedFiles": 45,
             "additions": 1812,
             "deletions": 772,
-            "totalCommentsCount": 7,
+            "totalCommentsCount": 9,
             "createdAt": "2026-12-27T16:28:59Z",
             "mergedAt": null,
             "closedAt": null,
@@ -702,7 +750,7 @@
             "changedFiles": 9,
             "additions": 274,
             "deletions": 12,
-            "totalCommentsCount": 6,
+            "totalCommentsCount": 7,
             "createdAt": "2026-12-27T15:20:45Z",
             "mergedAt": null,
             "closedAt": null,
@@ -726,7 +774,7 @@
             "changedFiles": 34,
             "additions": 2266,
             "deletions": 1456,
-            "totalCommentsCount": 13,
+            "totalCommentsCount": 14,
             "createdAt": "2026-12-26T18:04:30Z",
             "mergedAt": null,
             "closedAt": null,
@@ -789,58 +837,10 @@
                 },
                 "url": "https://github.com/flint-fyi/flint"
             }
-        },
-        {
-            "number": 30344,
-            "title": "fix(codex-session): send only new output while a command runs",
-            "url": "https://github.com/CherryHQ/cherry-studio/pull/30344",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 158,
-            "deletions": 15,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-26T16:46:44Z",
-            "mergedAt": "2026-12-26T17:57:54Z",
-            "closedAt": "2026-12-26T17:57:54Z",
-            "repository": {
-                "name": "cherry-studio",
-                "nameWithOwner": "CherryHQ/cherry-studio",
-                "homepageUrl": "https://cherryai.com",
-                "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-                "owner": {
-                    "login": "CherryHQ",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4"
-                },
-                "url": "https://github.com/CherryHQ/cherry-studio"
-            }
-        },
-        {
-            "number": 4408,
-            "title": "fix: respect host case sensitivity and cwd in `.gitignore` matching",
-            "url": "https://github.com/flint-fyi/flint/pull/4408",
-            "state": "OPEN",
-            "changedFiles": 6,
-            "additions": 139,
-            "deletions": 36,
-            "totalCommentsCount": 10,
-            "createdAt": "2026-12-26T16:34:19Z",
-            "mergedAt": null,
-            "closedAt": null,
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
         }
     ],
     "contributions": {
-        "total": 1459,
+        "total": 1461,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2288,7 +2288,7 @@
             },
             {
                 "date": "2026-12-28",
-                "count": 6
+                "count": 8
             },
             {
                 "date": "2026-12-29",

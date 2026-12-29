@@ -449,7 +449,7 @@
                             "id": "MDQ6VXNlcjEyNDgxOTM1",
                             "login": "yuxino",
                             "name": null,
-                            "bio": "Hello .",
+                            "bio": "Swarm it.",
                             "avatarUrl": "https://avatars.githubusercontent.com/u/12481935?u=8f589f5cfef523d5712df8ad025865b49c26b461&v=4",
                             "company": "Tencent",
                             "createdAt": "2015-05-17T10:09:10Z",
@@ -1125,41 +1125,113 @@
     },
     "pullRequest": [
         {
-            "number": 13,
-            "title": "docs(agents): add alibaba-java-guidelines to skills table",
-            "url": "https://github.com/lonewolfyx/skills/pull/13",
-            "state": "CLOSED",
-            "changedFiles": 1,
-            "additions": 1,
-            "deletions": 0,
+            "number": 10,
+            "title": "feat(portkit)!: redesign the standalone macOS port manager",
+            "url": "https://github.com/lonewolfyx/devkit/pull/10",
+            "state": "MERGED",
+            "changedFiles": 23,
+            "additions": 779,
+            "deletions": 333,
             "totalCommentsCount": 1,
-            "createdAt": "2026-12-27T09:11:07Z",
-            "mergedAt": null,
-            "closedAt": "2026-12-27T12:31:31Z",
+            "createdAt": "2026-12-29T17:01:45Z",
+            "mergedAt": "2026-12-29T17:02:23Z",
+            "closedAt": "2026-12-29T17:02:23Z",
             "repository": {
-                "name": "skills",
-                "nameWithOwner": "lonewolfyx/skills",
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
                 "homepageUrl": null,
-                "description": "curated collection of agent skills.",
+                "description": null,
                 "owner": {
                     "login": "lonewolfyx",
                     "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
                 },
-                "url": "https://github.com/lonewolfyx/skills"
+                "url": "https://github.com/lonewolfyx/devkit"
             }
         },
         {
-            "number": 12,
-            "title": "docs(readme): add alibaba-java-guidelines to skills table",
-            "url": "https://github.com/lonewolfyx/skills/pull/12",
+            "number": 9,
+            "title": "feat: split port management into a standalone macOS app",
+            "url": "https://github.com/lonewolfyx/devkit/pull/9",
+            "state": "MERGED",
+            "changedFiles": 52,
+            "additions": 1455,
+            "deletions": 304,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-29T16:33:50Z",
+            "mergedAt": "2026-12-29T16:35:00Z",
+            "closedAt": "2026-12-29T16:35:00Z",
+            "repository": {
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
+                },
+                "url": "https://github.com/lonewolfyx/devkit"
+            }
+        },
+        {
+            "number": 8,
+            "title": "feat: add a scalable SVG version of the DevKit app icon",
+            "url": "https://github.com/lonewolfyx/devkit/pull/8",
             "state": "MERGED",
             "changedFiles": 1,
-            "additions": 1,
+            "additions": 25,
             "deletions": 0,
             "totalCommentsCount": 1,
-            "createdAt": "2026-12-27T09:08:31Z",
-            "mergedAt": "2026-12-27T12:31:18Z",
-            "closedAt": "2026-12-27T12:31:18Z",
+            "createdAt": "2026-12-29T16:16:41Z",
+            "mergedAt": "2026-12-29T16:17:39Z",
+            "closedAt": "2026-12-29T16:17:39Z",
+            "repository": {
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
+                },
+                "url": "https://github.com/lonewolfyx/devkit"
+            }
+        },
+        {
+            "number": 7,
+            "title": "feat: redesign the DevKit app icon as a terminal cube",
+            "url": "https://github.com/lonewolfyx/devkit/pull/7",
+            "state": "MERGED",
+            "changedFiles": 2,
+            "additions": 77,
+            "deletions": 36,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-29T16:14:08Z",
+            "mergedAt": "2026-12-29T16:14:34Z",
+            "closedAt": "2026-12-29T16:14:34Z",
+            "repository": {
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
+                },
+                "url": "https://github.com/lonewolfyx/devkit"
+            }
+        },
+        {
+            "number": 15,
+            "title": "docs(create-pr): enforce english prs and N/A issue",
+            "url": "https://github.com/lonewolfyx/skills/pull/15",
+            "state": "MERGED",
+            "changedFiles": 3,
+            "additions": 3,
+            "deletions": 3,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-29T16:00:27Z",
+            "mergedAt": "2026-12-29T16:01:44Z",
+            "closedAt": "2026-12-29T16:01:44Z",
             "repository": {
                 "name": "skills",
                 "nameWithOwner": "lonewolfyx/skills",
@@ -1173,17 +1245,17 @@
             }
         },
         {
-            "number": 11,
-            "title": "feat(alibaba-java-guidelines): add Huangshan edition handbook skill",
-            "url": "https://github.com/lonewolfyx/skills/pull/11",
+            "number": 14,
+            "title": "feat(create-pr): add GitHub PR creation skill",
+            "url": "https://github.com/lonewolfyx/skills/pull/14",
             "state": "MERGED",
-            "changedFiles": 32,
-            "additions": 4200,
+            "changedFiles": 7,
+            "additions": 359,
             "deletions": 0,
-            "totalCommentsCount": 8,
-            "createdAt": "2026-12-27T08:40:33Z",
-            "mergedAt": "2026-12-27T09:05:05Z",
-            "closedAt": "2026-12-27T09:05:05Z",
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-29T15:43:13Z",
+            "mergedAt": "2026-12-29T15:43:50Z",
+            "closedAt": "2026-12-29T15:43:50Z",
             "repository": {
                 "name": "skills",
                 "nameWithOwner": "lonewolfyx/skills",
@@ -1197,176 +1269,104 @@
             }
         },
         {
-            "number": 103,
-            "title": "feat(create): add Redis Docker create",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/103",
+            "number": 6,
+            "title": "chore: remove tracked .idea files",
+            "url": "https://github.com/lonewolfyx/devkit/pull/6",
             "state": "MERGED",
-            "changedFiles": 11,
-            "additions": 150,
-            "deletions": 16,
+            "changedFiles": 4,
+            "additions": 0,
+            "deletions": 32,
             "totalCommentsCount": 1,
-            "createdAt": "2026-12-26T14:19:00Z",
-            "mergedAt": "2026-12-26T14:19:31Z",
-            "closedAt": "2026-12-26T14:19:31Z",
+            "createdAt": "2026-12-29T14:23:52Z",
+            "mergedAt": "2026-12-29T14:49:59Z",
+            "closedAt": "2026-12-29T14:49:59Z",
             "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
+                "homepageUrl": null,
+                "description": null,
                 "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
                 },
-                "url": "https://github.com/lonewolfyx-collective/pm"
+                "url": "https://github.com/lonewolfyx/devkit"
             }
         },
         {
             "number": 4,
-            "title": "feat(templates): add redis template config",
-            "url": "https://github.com/lonewolfyx-template/starter/pull/4",
+            "title": "ci: add GitHub issue/PR templates, workflows and repo configs",
+            "url": "https://github.com/lonewolfyx/devkit/pull/4",
             "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 9,
+            "changedFiles": 11,
+            "additions": 267,
             "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-26T14:11:24Z",
-            "mergedAt": "2026-12-26T14:12:09Z",
-            "closedAt": "2026-12-26T14:12:09Z",
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-29T14:18:52Z",
+            "mergedAt": "2026-12-29T14:22:01Z",
+            "closedAt": "2026-12-29T14:22:01Z",
             "repository": {
-                "name": "starter",
-                "nameWithOwner": "lonewolfyx-template/starter",
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
                 "homepageUrl": null,
-                "description": "Template centralized location",
+                "description": null,
                 "owner": {
-                    "login": "lonewolfyx-template",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/225893608?v=4"
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
                 },
-                "url": "https://github.com/lonewolfyx-template/starter"
-            }
-        },
-        {
-            "number": 102,
-            "title": "refactor(create): separate MySQL and template creation strategies",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/102",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 122,
-            "deletions": 98,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-14T12:58:00Z",
-            "mergedAt": "2026-12-14T12:59:41Z",
-            "closedAt": "2026-12-14T12:59:41Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
-            }
-        },
-        {
-            "number": 101,
-            "title": "feat(create): set MySQL server character set and collation defaults",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/101",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 2,
-            "deletions": 0,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-14T12:39:23Z",
-            "mergedAt": "2026-12-14T12:41:11Z",
-            "closedAt": "2026-12-14T12:41:11Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
-            }
-        },
-        {
-            "number": 100,
-            "title": "fix(create): configure MySQL database user",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/100",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 7,
-            "deletions": 0,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-12T16:23:50Z",
-            "mergedAt": "2026-12-12T16:25:16Z",
-            "closedAt": "2026-12-12T16:25:16Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
-            }
-        },
-        {
-            "number": 99,
-            "title": "feat(create): add interactive MySQL Docker setup",
-            "url": "https://github.com/lonewolfyx-collective/pm/pull/99",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 66,
-            "deletions": 1,
-            "totalCommentsCount": 2,
-            "createdAt": "2026-12-12T16:14:38Z",
-            "mergedAt": "2026-12-12T16:15:33Z",
-            "closedAt": "2026-12-12T16:15:33Z",
-            "repository": {
-                "name": "pm",
-                "nameWithOwner": "lonewolfyx-collective/pm",
-                "homepageUrl": "https://pkg-manage.vercel.app",
-                "description": "🔥 Powerful package manager CLI",
-                "owner": {
-                    "login": "lonewolfyx-collective",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/323563806?v=4"
-                },
-                "url": "https://github.com/lonewolfyx-collective/pm"
+                "url": "https://github.com/lonewolfyx/devkit"
             }
         },
         {
             "number": 3,
-            "title": "feat(templates): add mysql template configuration",
-            "url": "https://github.com/lonewolfyx-template/starter/pull/3",
+            "title": "feat: add SegmentedTabs component to replace segmented pickers",
+            "url": "https://github.com/lonewolfyx/devkit/pull/3",
+            "state": "MERGED",
+            "changedFiles": 3,
+            "additions": 51,
+            "deletions": 10,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-29T14:18:50Z",
+            "mergedAt": "2026-12-29T14:21:50Z",
+            "closedAt": "2026-12-29T14:21:50Z",
+            "repository": {
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
+                },
+                "url": "https://github.com/lonewolfyx/devkit"
+            }
+        },
+        {
+            "number": 2,
+            "title": "chore: add .idea to .gitignore",
+            "url": "https://github.com/lonewolfyx/devkit/pull/2",
             "state": "MERGED",
             "changedFiles": 1,
-            "additions": 9,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-12T15:51:57Z",
-            "mergedAt": "2026-12-12T15:52:08Z",
-            "closedAt": "2026-12-12T15:52:08Z",
+            "additions": 2,
+            "deletions": 1,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-29T14:18:47Z",
+            "mergedAt": "2026-12-29T14:21:35Z",
+            "closedAt": "2026-12-29T14:21:35Z",
             "repository": {
-                "name": "starter",
-                "nameWithOwner": "lonewolfyx-template/starter",
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
                 "homepageUrl": null,
-                "description": "Template centralized location",
+                "description": null,
                 "owner": {
-                    "login": "lonewolfyx-template",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/225893608?v=4"
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
                 },
-                "url": "https://github.com/lonewolfyx-template/starter"
+                "url": "https://github.com/lonewolfyx/devkit"
             }
         }
     ],
     "contributions": {
-        "total": 15196,
+        "total": 15210,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2122,7 +2122,7 @@
             },
             {
                 "date": "2026-07-08",
-                "count": 36
+                "count": 34
             },
             {
                 "date": "2026-07-09",
@@ -2130,7 +2130,7 @@
             },
             {
                 "date": "2026-07-10",
-                "count": 35
+                "count": 32
             },
             {
                 "date": "2026-07-11",
@@ -2146,7 +2146,7 @@
             },
             {
                 "date": "2026-07-14",
-                "count": 43
+                "count": 31
             },
             {
                 "date": "2026-07-15",
@@ -2806,7 +2806,7 @@
             },
             {
                 "date": "2026-12-26",
-                "count": 31
+                "count": 32
             },
             {
                 "date": "2026-12-27",
@@ -2818,11 +2818,11 @@
             },
             {
                 "date": "2026-12-29",
-                "count": 5
+                "count": 25
             },
             {
                 "date": "2026-12-30",
-                "count": 0
+                "count": 10
             },
             {
                 "date": "2026-12-31",

@@ -15,28 +15,28 @@
             "color": "#3178c6",
             "size": 371275,
             "repoCount": 4,
-            "progress": "61.66"
+            "progress": "59.14"
         },
         {
             "name": "Swift",
             "color": "#F05138",
-            "size": 184565,
+            "size": 210205,
             "repoCount": 1,
-            "progress": "30.65"
+            "progress": "33.48"
         },
         {
             "name": "Shell",
             "color": "#89e051",
             "size": 45092,
             "repoCount": 1,
-            "progress": "7.49"
+            "progress": "7.18"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
             "size": 1201,
             "repoCount": 2,
-            "progress": "0.20"
+            "progress": "0.19"
         }
     ],
     "organizations": {
@@ -45,17 +45,41 @@
     },
     "pullRequest": [
         {
+            "number": 36,
+            "title": "feat(capture): add one-click region screenshot copy",
+            "url": "https://github.com/NoiseFan/finepin/pull/36",
+            "state": "OPEN",
+            "changedFiles": 14,
+            "additions": 691,
+            "deletions": 28,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-29T18:25:56Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "finepin",
+                "nameWithOwner": "NoiseFan/finepin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/finepin"
+            }
+        },
+        {
             "number": 35,
             "title": "feat(capture): integrate window output flow",
             "url": "https://github.com/NoiseFan/finepin/pull/35",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 9,
-            "additions": 922,
-            "deletions": 21,
+            "additions": 1072,
+            "deletions": 155,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-28T08:18:36Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-29T18:10:08Z",
+            "closedAt": "2026-12-29T18:10:08Z",
             "repository": {
                 "name": "finepin",
                 "nameWithOwner": "NoiseFan/finepin",
@@ -96,14 +120,14 @@
             "number": 33,
             "title": "test(e2e): map phase two window acceptance cases",
             "url": "https://github.com/NoiseFan/finepin/pull/33",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 3,
             "additions": 104,
             "deletions": 7,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-28T08:10:14Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-29T17:53:53Z",
+            "closedAt": "2026-12-29T17:53:54Z",
             "repository": {
                 "name": "finepin",
                 "nameWithOwner": "NoiseFan/finepin",
@@ -259,34 +283,10 @@
                 },
                 "url": "https://github.com/NoiseFan/finepin"
             }
-        },
-        {
-            "number": 26,
-            "title": "ci: add macOS verification workflow",
-            "url": "https://github.com/NoiseFan/finepin/pull/26",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 6,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-28T03:53:12Z",
-            "mergedAt": "2026-12-28T06:09:25Z",
-            "closedAt": "2026-12-28T06:09:25Z",
-            "repository": {
-                "name": "finepin",
-                "nameWithOwner": "NoiseFan/finepin",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/finepin"
-            }
         }
     ],
     "contributions": {
-        "total": 1107,
+        "total": 1110,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1742,7 +1742,7 @@
             },
             {
                 "date": "2026-12-30",
-                "count": 0
+                "count": 3
             },
             {
                 "date": "2026-12-31",

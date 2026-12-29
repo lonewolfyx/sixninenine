@@ -13,44 +13,44 @@
         {
             "name": "Go",
             "color": "#00ADD8",
-            "size": 3439759,
+            "size": 3549417,
             "repoCount": 1,
-            "progress": "65.48"
+            "progress": "66.18"
         },
         {
             "name": "TypeScript",
             "color": "#3178c6",
             "size": 1055054,
             "repoCount": 9,
-            "progress": "20.08"
+            "progress": "19.67"
         },
         {
             "name": "Vue",
             "color": "#41b883",
             "size": 612216,
             "repoCount": 7,
-            "progress": "11.65"
+            "progress": "11.42"
         },
         {
             "name": "CSS",
             "color": "#663399",
             "size": 74817,
             "repoCount": 7,
-            "progress": "1.42"
+            "progress": "1.40"
         },
         {
             "name": "HTML",
             "color": "#e34c26",
             "size": 31982,
             "repoCount": 5,
-            "progress": "0.61"
+            "progress": "0.60"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
             "size": 23940,
             "repoCount": 9,
-            "progress": "0.46"
+            "progress": "0.45"
         },
         {
             "name": "PowerShell",
@@ -87,17 +87,41 @@
     },
     "pullRequest": [
         {
+            "number": 204,
+            "title": "fix(snip): keep annotation tools active to prevent accidental crop moves",
+            "url": "https://github.com/doyuli/sotto/pull/204",
+            "state": "MERGED",
+            "changedFiles": 14,
+            "additions": 383,
+            "deletions": 208,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-29T04:00:39Z",
+            "mergedAt": "2026-12-29T04:24:54Z",
+            "closedAt": "2026-12-29T04:24:54Z",
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "https://getsotto.pages.dev",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
+        {
             "number": 203,
             "title": "refactor(ui): migrate Sotto to MyGo 1.0.0-beta.17",
             "url": "https://github.com/doyuli/sotto/pull/203",
-            "state": "OPEN",
-            "changedFiles": 140,
-            "additions": 8795,
-            "deletions": 6601,
+            "state": "MERGED",
+            "changedFiles": 141,
+            "additions": 9088,
+            "deletions": 6613,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-28T13:59:03Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-29T03:59:11Z",
+            "closedAt": "2026-12-29T03:59:11Z",
             "repository": {
                 "name": "sotto",
                 "nameWithOwner": "doyuli/sotto",
@@ -301,34 +325,10 @@
                 },
                 "url": "https://github.com/doyuli/sotto"
             }
-        },
-        {
-            "number": 193,
-            "title": "feat(bubble): open Screen OCR as a focused translation draft",
-            "url": "https://github.com/doyuli/sotto/pull/193",
-            "state": "MERGED",
-            "changedFiles": 15,
-            "additions": 358,
-            "deletions": 227,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-26T13:53:06Z",
-            "mergedAt": "2026-12-26T14:12:27Z",
-            "closedAt": "2026-12-26T14:12:27Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "https://getsotto.pages.dev",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
         }
     ],
     "contributions": {
-        "total": 942,
+        "total": 945,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1780,7 +1780,7 @@
             },
             {
                 "date": "2026-12-29",
-                "count": 0
+                "count": 3
             },
             {
                 "date": "2026-12-30",

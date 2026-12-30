@@ -45,17 +45,89 @@
     },
     "pullRequest": [
         {
+            "number": 39,
+            "title": "feat(editor): open captured images in a native editor",
+            "url": "https://github.com/NoiseFan/finepin/pull/39",
+            "state": "OPEN",
+            "changedFiles": 18,
+            "additions": 848,
+            "deletions": 114,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-30T06:34:55Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "finepin",
+                "nameWithOwner": "NoiseFan/finepin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/finepin"
+            }
+        },
+        {
+            "number": 38,
+            "title": "feat(capture): complete region toolbar output actions",
+            "url": "https://github.com/NoiseFan/finepin/pull/38",
+            "state": "MERGED",
+            "changedFiles": 14,
+            "additions": 514,
+            "deletions": 265,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-30T06:25:17Z",
+            "mergedAt": "2026-12-30T06:26:38Z",
+            "closedAt": "2026-12-30T06:26:38Z",
+            "repository": {
+                "name": "finepin",
+                "nameWithOwner": "NoiseFan/finepin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/finepin"
+            }
+        },
+        {
+            "number": 37,
+            "title": "ci: experiment with macos-latest runner label",
+            "url": "https://github.com/NoiseFan/finepin/pull/37",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 7,
+            "deletions": 3,
+            "totalCommentsCount": 0,
+            "createdAt": "2026-12-29T23:48:22Z",
+            "mergedAt": "2026-12-30T02:09:36Z",
+            "closedAt": "2026-12-30T02:09:36Z",
+            "repository": {
+                "name": "finepin",
+                "nameWithOwner": "NoiseFan/finepin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/finepin"
+            }
+        },
+        {
             "number": 36,
             "title": "feat(capture): add one-click region screenshot copy",
             "url": "https://github.com/NoiseFan/finepin/pull/36",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 14,
             "additions": 691,
             "deletions": 28,
             "totalCommentsCount": 0,
             "createdAt": "2026-12-29T18:25:56Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2026-12-30T06:12:47Z",
+            "closedAt": "2026-12-30T06:12:47Z",
             "repository": {
                 "name": "finepin",
                 "nameWithOwner": "NoiseFan/finepin",
@@ -211,82 +283,10 @@
                 },
                 "url": "https://github.com/NoiseFan/finepin"
             }
-        },
-        {
-            "number": 29,
-            "title": "fix(ci): support hosted macOS signing key conversion",
-            "url": "https://github.com/NoiseFan/finepin/pull/29",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 186,
-            "deletions": 16,
-            "totalCommentsCount": 9,
-            "createdAt": "2026-12-28T04:20:32Z",
-            "mergedAt": "2026-12-28T06:03:33Z",
-            "closedAt": "2026-12-28T06:03:33Z",
-            "repository": {
-                "name": "finepin",
-                "nameWithOwner": "NoiseFan/finepin",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/finepin"
-            }
-        },
-        {
-            "number": 28,
-            "title": "feat(toolbar): add a testable screenshot toolbar core",
-            "url": "https://github.com/NoiseFan/finepin/pull/28",
-            "state": "MERGED",
-            "changedFiles": 32,
-            "additions": 451,
-            "deletions": 1,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-28T04:04:10Z",
-            "mergedAt": "2026-12-28T04:49:57Z",
-            "closedAt": "2026-12-28T04:49:57Z",
-            "repository": {
-                "name": "finepin",
-                "nameWithOwner": "NoiseFan/finepin",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/finepin"
-            }
-        },
-        {
-            "number": 27,
-            "title": "chore(lint): enforce CJK boundaries in current sources",
-            "url": "https://github.com/NoiseFan/finepin/pull/27",
-            "state": "MERGED",
-            "changedFiles": 6,
-            "additions": 121,
-            "deletions": 3,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-28T03:53:58Z",
-            "mergedAt": "2026-12-28T03:55:27Z",
-            "closedAt": "2026-12-28T03:55:27Z",
-            "repository": {
-                "name": "finepin",
-                "nameWithOwner": "NoiseFan/finepin",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/finepin"
-            }
         }
     ],
     "contributions": {
-        "total": 1110,
+        "total": 1116,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1742,7 +1742,7 @@
             },
             {
                 "date": "2026-12-30",
-                "count": 3
+                "count": 9
             },
             {
                 "date": "2026-12-31",

@@ -706,7 +706,7 @@
                             "name": "青椒肉丝",
                             "bio": "我寻求那我得不到的东西，我得到了我所没有寻求的东西",
                             "avatarUrl": "https://avatars.githubusercontent.com/u/58922004?u=884d36837ae876b55052a83aee0d84c185275bea&v=4",
-                            "company": null,
+                            "company": "Null",
                             "createdAt": "2019-12-16T01:02:10Z",
                             "email": "",
                             "location": "China",
@@ -800,7 +800,7 @@
                             "name": "青椒肉丝",
                             "bio": "我寻求那我得不到的东西，我得到了我所没有寻求的东西",
                             "avatarUrl": "https://avatars.githubusercontent.com/u/58922004?u=884d36837ae876b55052a83aee0d84c185275bea&v=4",
-                            "company": null,
+                            "company": "Null",
                             "createdAt": "2019-12-16T01:02:10Z",
                             "email": "",
                             "location": "China",
@@ -1125,6 +1125,54 @@
     },
     "pullRequest": [
         {
+            "number": 12,
+            "title": "ci(release): trigger releases by pushing version tags",
+            "url": "https://github.com/lonewolfyx/devkit/pull/12",
+            "state": "MERGED",
+            "changedFiles": 1,
+            "additions": 177,
+            "deletions": 10,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-30T05:47:37Z",
+            "mergedAt": "2026-12-30T05:50:36Z",
+            "closedAt": "2026-12-30T05:50:36Z",
+            "repository": {
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
+                },
+                "url": "https://github.com/lonewolfyx/devkit"
+            }
+        },
+        {
+            "number": 11,
+            "title": "feat(desktop): regroup catalog and add 24 products with icons",
+            "url": "https://github.com/lonewolfyx/devkit/pull/11",
+            "state": "MERGED",
+            "changedFiles": 36,
+            "additions": 551,
+            "deletions": 135,
+            "totalCommentsCount": 1,
+            "createdAt": "2026-12-30T04:38:12Z",
+            "mergedAt": "2026-12-30T04:38:51Z",
+            "closedAt": "2026-12-30T04:38:51Z",
+            "repository": {
+                "name": "devkit",
+                "nameWithOwner": "lonewolfyx/devkit",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "lonewolfyx",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
+                },
+                "url": "https://github.com/lonewolfyx/devkit"
+            }
+        },
+        {
             "number": 10,
             "title": "feat(portkit)!: redesign the standalone macOS port manager",
             "url": "https://github.com/lonewolfyx/devkit/pull/10",
@@ -1315,58 +1363,10 @@
                 },
                 "url": "https://github.com/lonewolfyx/devkit"
             }
-        },
-        {
-            "number": 3,
-            "title": "feat: add SegmentedTabs component to replace segmented pickers",
-            "url": "https://github.com/lonewolfyx/devkit/pull/3",
-            "state": "MERGED",
-            "changedFiles": 3,
-            "additions": 51,
-            "deletions": 10,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-29T14:18:50Z",
-            "mergedAt": "2026-12-29T14:21:50Z",
-            "closedAt": "2026-12-29T14:21:50Z",
-            "repository": {
-                "name": "devkit",
-                "nameWithOwner": "lonewolfyx/devkit",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "lonewolfyx",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
-                },
-                "url": "https://github.com/lonewolfyx/devkit"
-            }
-        },
-        {
-            "number": 2,
-            "title": "chore: add .idea to .gitignore",
-            "url": "https://github.com/lonewolfyx/devkit/pull/2",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 2,
-            "deletions": 1,
-            "totalCommentsCount": 1,
-            "createdAt": "2026-12-29T14:18:47Z",
-            "mergedAt": "2026-12-29T14:21:35Z",
-            "closedAt": "2026-12-29T14:21:35Z",
-            "repository": {
-                "name": "devkit",
-                "nameWithOwner": "lonewolfyx/devkit",
-                "homepageUrl": null,
-                "description": null,
-                "owner": {
-                    "login": "lonewolfyx",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/8273068?u=6aafe5dc15a2829f2773a9fa77832cd9a5747013&v=4"
-                },
-                "url": "https://github.com/lonewolfyx/devkit"
-            }
         }
     ],
     "contributions": {
-        "total": 15210,
+        "total": 15219,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -2818,11 +2818,11 @@
             },
             {
                 "date": "2026-12-29",
-                "count": 25
+                "count": 27
             },
             {
                 "date": "2026-12-30",
-                "count": 10
+                "count": 17
             },
             {
                 "date": "2026-12-31",

@@ -301,6 +301,30 @@
     },
     "pullRequest": [
         {
+            "number": 60505,
+            "title": "docs(Menu): clarify that subMenu.itemTitle styles group titles",
+            "url": "https://github.com/ant-design/ant-design/pull/60505",
+            "state": "OPEN",
+            "changedFiles": 2,
+            "additions": 3,
+            "deletions": 3,
+            "totalCommentsCount": 5,
+            "createdAt": "2026-12-31T07:03:33Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "ant-design",
+                "nameWithOwner": "ant-design/ant-design",
+                "homepageUrl": "https://ant.design",
+                "description": "An enterprise-class UI design language and React UI library",
+                "owner": {
+                    "login": "ant-design",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
+                },
+                "url": "https://github.com/ant-design/ant-design"
+            }
+        },
+        {
             "number": 268,
             "title": "fix: break the circular dependency between CSSCalculator and theme utilities",
             "url": "https://github.com/ant-design/cssinjs/pull/268",
@@ -515,34 +539,10 @@
                 },
                 "url": "https://github.com/ant-design/ant-design"
             }
-        },
-        {
-            "number": 60249,
-            "title": "chore: merge master into feature",
-            "url": "https://github.com/ant-design/ant-design/pull/60249",
-            "state": "CLOSED",
-            "changedFiles": 45,
-            "additions": 413,
-            "deletions": 276,
-            "totalCommentsCount": 7,
-            "createdAt": "2026-12-22T03:02:39Z",
-            "mergedAt": null,
-            "closedAt": "2026-12-22T03:36:21Z",
-            "repository": {
-                "name": "ant-design",
-                "nameWithOwner": "ant-design/ant-design",
-                "homepageUrl": "https://ant.design",
-                "description": "An enterprise-class UI design language and React UI library",
-                "owner": {
-                    "login": "ant-design",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4"
-                },
-                "url": "https://github.com/ant-design/ant-design"
-            }
         }
     ],
     "contributions": {
-        "total": 6441,
+        "total": 6448,
         "contributions": [
             {
                 "date": "2026-01-01",
@@ -1998,11 +1998,11 @@
             },
             {
                 "date": "2026-12-30",
-                "count": 12
+                "count": 13
             },
             {
                 "date": "2026-12-31",
-                "count": 0
+                "count": 6
             }
         ]
     }

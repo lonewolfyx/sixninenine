@@ -15,28 +15,28 @@
             "color": "#F05138",
             "size": 2181397,
             "repoCount": 1,
-            "progress": "78.96"
+            "progress": "78.80"
         },
         {
             "name": "TypeScript",
             "color": "#3178c6",
-            "size": 428527,
-            "repoCount": 5,
-            "progress": "15.51"
+            "size": 433876,
+            "repoCount": 6,
+            "progress": "15.67"
         },
         {
             "name": "Shell",
             "color": "#89e051",
             "size": 95334,
             "repoCount": 1,
-            "progress": "3.45"
+            "progress": "3.44"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
-            "size": 28120,
-            "repoCount": 3,
-            "progress": "1.02"
+            "size": 28589,
+            "repoCount": 4,
+            "progress": "1.03"
         },
         {
             "name": "Vue",
@@ -65,6 +65,54 @@
         "totalCount": 0
     },
     "pullRequest": [
+        {
+            "number": 1,
+            "title": "feat: add ESLint Simple template",
+            "url": "https://github.com/NoiseFan/repo-template/pull/1",
+            "state": "MERGED",
+            "changedFiles": 19,
+            "additions": 3944,
+            "deletions": 46,
+            "totalCommentsCount": 0,
+            "createdAt": "2027-01-01T19:29:00Z",
+            "mergedAt": "2027-01-01T19:30:45Z",
+            "closedAt": "2027-01-01T19:30:45Z",
+            "repository": {
+                "name": "repo-template",
+                "nameWithOwner": "NoiseFan/repo-template",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/repo-template"
+            }
+        },
+        {
+            "number": 11,
+            "title": "feat(no-vitest-component-test): flag Vue component mounting in Vitest",
+            "url": "https://github.com/NoiseFan/eslint-plugin/pull/11",
+            "state": "MERGED",
+            "changedFiles": 13,
+            "additions": 590,
+            "deletions": 5,
+            "totalCommentsCount": 1,
+            "createdAt": "2027-01-01T15:52:00Z",
+            "mergedAt": "2027-01-01T19:40:36Z",
+            "closedAt": "2027-01-01T19:40:36Z",
+            "repository": {
+                "name": "eslint-plugin",
+                "nameWithOwner": "NoiseFan/eslint-plugin",
+                "homepageUrl": null,
+                "description": null,
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/eslint-plugin"
+            }
+        },
         {
             "number": 12,
             "title": "feat: 展示请求账号与实时并发分布",
@@ -256,66 +304,18 @@
                 },
                 "url": "https://github.com/NoiseFan/magpie-concurrency"
             }
-        },
-        {
-            "number": 4,
-            "title": "ci: 在 GitHub Actions 运行插件测试",
-            "url": "https://github.com/NoiseFan/magpie-concurrency/pull/4",
-            "state": "MERGED",
-            "changedFiles": 1,
-            "additions": 33,
-            "deletions": 0,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-31T04:00:02Z",
-            "mergedAt": "2026-12-31T04:01:22Z",
-            "closedAt": "2026-12-31T04:01:22Z",
-            "repository": {
-                "name": "magpie-concurrency",
-                "nameWithOwner": "NoiseFan/magpie-concurrency",
-                "homepageUrl": "",
-                "description": "Magpie 实时并发监控插件，通过 SSE 展示处理中和排队中的请求、等待时间和实际耗时，并汇总今日平均 TTFT、TPOT 和 Token 用量。",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/magpie-concurrency"
-            }
-        },
-        {
-            "number": 3,
-            "title": "build(server): 使用 tsdown 打包插件入口",
-            "url": "https://github.com/NoiseFan/magpie-concurrency/pull/3",
-            "state": "MERGED",
-            "changedFiles": 4,
-            "additions": 214,
-            "deletions": 24,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-31T03:58:20Z",
-            "mergedAt": "2026-12-31T03:59:22Z",
-            "closedAt": "2026-12-31T03:59:22Z",
-            "repository": {
-                "name": "magpie-concurrency",
-                "nameWithOwner": "NoiseFan/magpie-concurrency",
-                "homepageUrl": "",
-                "description": "Magpie 实时并发监控插件，通过 SSE 展示处理中和排队中的请求、等待时间和实际耗时，并汇总今日平均 TTFT、TPOT 和 Token 用量。",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/magpie-concurrency"
-            }
         }
     ],
     "contributions": {
-        "total": 10,
+        "total": 22,
         "contributions": [
             {
                 "date": "2027-01-01",
-                "count": 10
+                "count": 16
             },
             {
                 "date": "2027-01-02",
-                "count": 0
+                "count": 6
             },
             {
                 "date": "2027-01-03",

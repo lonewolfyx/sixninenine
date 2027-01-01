@@ -592,6 +592,30 @@
     },
     "pullRequest": [
         {
+            "number": 4440,
+            "title": "fix(core): invalidate the lint cache when skipLanguageReports changes",
+            "url": "https://github.com/flint-fyi/flint/pull/4440",
+            "state": "OPEN",
+            "changedFiles": 16,
+            "additions": 174,
+            "deletions": 11,
+            "totalCommentsCount": 4,
+            "createdAt": "2027-01-01T12:51:14Z",
+            "mergedAt": null,
+            "closedAt": null,
+            "repository": {
+                "name": "flint",
+                "nameWithOwner": "flint-fyi/flint",
+                "homepageUrl": "https://flint.fyi",
+                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
+                "owner": {
+                    "login": "flint-fyi",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
+                },
+                "url": "https://github.com/flint-fyi/flint"
+            }
+        },
+        {
             "number": 30680,
             "title": "fix(composer): edit queued follow-ups as composer drafts",
             "url": "https://github.com/CherryHQ/cherry-studio/pull/30680",
@@ -806,38 +830,14 @@
                 },
                 "url": "https://github.com/CherryHQ/cherry-studio"
             }
-        },
-        {
-            "number": 4410,
-            "title": "refactor: consolidate `.gitignore` matching into per-directory state",
-            "url": "https://github.com/flint-fyi/flint/pull/4410",
-            "state": "MERGED",
-            "changedFiles": 2,
-            "additions": 147,
-            "deletions": 63,
-            "totalCommentsCount": 10,
-            "createdAt": "2026-12-26T17:04:01Z",
-            "mergedAt": "2026-12-29T20:43:17Z",
-            "closedAt": "2026-12-29T20:43:17Z",
-            "repository": {
-                "name": "flint",
-                "nameWithOwner": "flint-fyi/flint",
-                "homepageUrl": "https://flint.fyi",
-                "description": "[Experimental] A fast, friendly linter for JavaScript, TypeScript, and more. ❤️‍🔥",
-                "owner": {
-                    "login": "flint-fyi",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/251913679?v=4"
-                },
-                "url": "https://github.com/flint-fyi/flint"
-            }
         }
     ],
     "contributions": {
-        "total": 0,
+        "total": 1,
         "contributions": [
             {
                 "date": "2027-01-01",
-                "count": 0
+                "count": 1
             },
             {
                 "date": "2027-01-02",

@@ -273,7 +273,8 @@ const buildGithubMemberData = async (user: string) => {
         },
         languages: summarizeRepoLanguages(repository?.repositories?.nodes ?? []),
         ...organization,
-        pullRequest: pullRequest.pullRequests?.nodes,
+        // 仓库被删除/转私有/无权限时，GraphQL 会返回 null 节点
+        pullRequest: pullRequest.pullRequests?.nodes?.filter(Boolean),
         contributions: {
             total: contributions.contributionsCollection.contributionCalendar?.totalContributions,
             contributions: contributions.contributionsCollection.contributionCalendar?.weeks

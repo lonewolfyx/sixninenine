@@ -13,44 +13,44 @@
         {
             "name": "Swift",
             "color": "#F05138",
-            "size": 2005726,
+            "size": 2181397,
             "repoCount": 1,
-            "progress": "77.91"
+            "progress": "78.96"
         },
         {
             "name": "TypeScript",
             "color": "#3178c6",
-            "size": 424699,
+            "size": 428527,
             "repoCount": 5,
-            "progress": "16.50"
+            "progress": "15.51"
         },
         {
             "name": "Shell",
             "color": "#89e051",
-            "size": 90856,
+            "size": 95334,
             "repoCount": 1,
-            "progress": "3.53"
+            "progress": "3.45"
         },
         {
             "name": "JavaScript",
             "color": "#f1e05a",
-            "size": 25806,
+            "size": 28120,
             "repoCount": 3,
-            "progress": "1.00"
+            "progress": "1.02"
         },
         {
             "name": "Vue",
             "color": "#41b883",
-            "size": 18676,
+            "size": 19596,
             "repoCount": 1,
-            "progress": "0.73"
+            "progress": "0.71"
         },
         {
             "name": "CSS",
             "color": "#663399",
-            "size": 7897,
+            "size": 8919,
             "repoCount": 1,
-            "progress": "0.31"
+            "progress": "0.32"
         },
         {
             "name": "HTML",
@@ -65,6 +65,30 @@
         "totalCount": 0
     },
     "pullRequest": [
+        {
+            "number": 12,
+            "title": "feat: 展示请求账号与实时并发分布",
+            "url": "https://github.com/NoiseFan/magpie-concurrency/pull/12",
+            "state": "MERGED",
+            "changedFiles": 10,
+            "additions": 297,
+            "deletions": 59,
+            "totalCommentsCount": 0,
+            "createdAt": "2027-01-01T04:10:58Z",
+            "mergedAt": "2027-01-01T04:14:32Z",
+            "closedAt": "2027-01-01T04:14:32Z",
+            "repository": {
+                "name": "magpie-concurrency",
+                "nameWithOwner": "NoiseFan/magpie-concurrency",
+                "homepageUrl": "",
+                "description": "Magpie 实时并发监控插件，通过 SSE 展示处理中和排队中的请求、等待时间和实际耗时，并汇总今日平均 TTFT、TPOT 和 Token 用量。",
+                "owner": {
+                    "login": "NoiseFan",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
+                },
+                "url": "https://github.com/NoiseFan/magpie-concurrency"
+            }
+        },
         {
             "number": 11,
             "title": "feat: 新增账号并发上限设置",
@@ -280,38 +304,14 @@
                 },
                 "url": "https://github.com/NoiseFan/magpie-concurrency"
             }
-        },
-        {
-            "number": 2,
-            "title": "fix(plugin): 修复重建卡住并准备 npm 发布",
-            "url": "https://github.com/NoiseFan/magpie-concurrency/pull/2",
-            "state": "MERGED",
-            "changedFiles": 5,
-            "additions": 130,
-            "deletions": 79,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-31T03:30:30Z",
-            "mergedAt": "2026-12-31T03:35:15Z",
-            "closedAt": "2026-12-31T03:35:15Z",
-            "repository": {
-                "name": "magpie-concurrency",
-                "nameWithOwner": "NoiseFan/magpie-concurrency",
-                "homepageUrl": "",
-                "description": "Magpie 实时并发监控插件，通过 SSE 展示处理中和排队中的请求、等待时间和实际耗时，并汇总今日平均 TTFT、TPOT 和 Token 用量。",
-                "owner": {
-                    "login": "NoiseFan",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/59094614?u=99aebdaeb7c239561180954554566b2aadd1cf54&v=4"
-                },
-                "url": "https://github.com/NoiseFan/magpie-concurrency"
-            }
         }
     ],
     "contributions": {
-        "total": 0,
+        "total": 10,
         "contributions": [
             {
                 "date": "2027-01-01",
-                "count": 0
+                "count": 10
             },
             {
                 "date": "2027-01-02",

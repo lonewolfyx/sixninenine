@@ -13,23 +13,23 @@
         {
             "name": "Go",
             "color": "#00ADD8",
-            "size": 3735664,
+            "size": 3744092,
             "repoCount": 1,
-            "progress": "67.32"
+            "progress": "67.37"
         },
         {
             "name": "TypeScript",
             "color": "#3178c6",
             "size": 1055212,
             "repoCount": 9,
-            "progress": "19.02"
+            "progress": "18.99"
         },
         {
             "name": "Vue",
             "color": "#41b883",
             "size": 612216,
             "repoCount": 7,
-            "progress": "11.03"
+            "progress": "11.02"
         },
         {
             "name": "CSS",
@@ -87,17 +87,41 @@
     },
     "pullRequest": [
         {
+            "number": 212,
+            "title": "fix(ocr): recognize wide screenshot lines in overlapping sections",
+            "url": "https://github.com/doyuli/sotto/pull/212",
+            "state": "MERGED",
+            "changedFiles": 22,
+            "additions": 338,
+            "deletions": 97,
+            "totalCommentsCount": 0,
+            "createdAt": "2027-01-02T02:41:23Z",
+            "mergedAt": "2027-01-02T02:58:39Z",
+            "closedAt": "2027-01-02T02:58:39Z",
+            "repository": {
+                "name": "sotto",
+                "nameWithOwner": "doyuli/sotto",
+                "homepageUrl": "https://getsotto.pages.dev",
+                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
+                "owner": {
+                    "login": "doyuli",
+                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
+                },
+                "url": "https://github.com/doyuli/sotto"
+            }
+        },
+        {
             "number": 211,
             "title": "build: upgrade MyGo to v1.0.0-beta.20",
             "url": "https://github.com/doyuli/sotto/pull/211",
-            "state": "OPEN",
+            "state": "MERGED",
             "changedFiles": 7,
             "additions": 23,
             "deletions": 14,
             "totalCommentsCount": 0,
             "createdAt": "2027-01-01T16:55:30Z",
-            "mergedAt": null,
-            "closedAt": null,
+            "mergedAt": "2027-01-02T02:59:00Z",
+            "closedAt": "2027-01-02T02:59:00Z",
             "repository": {
                 "name": "sotto",
                 "nameWithOwner": "doyuli/sotto",
@@ -301,34 +325,10 @@
                 },
                 "url": "https://github.com/doyuli/sotto"
             }
-        },
-        {
-            "number": 198,
-            "title": "feat(speech): add voice previews, online synthesis and plugin support",
-            "url": "https://github.com/doyuli/sotto/pull/198",
-            "state": "MERGED",
-            "changedFiles": 100,
-            "additions": 5444,
-            "deletions": 407,
-            "totalCommentsCount": 0,
-            "createdAt": "2026-12-27T13:46:06Z",
-            "mergedAt": "2026-12-27T14:43:12Z",
-            "closedAt": "2026-12-27T14:43:12Z",
-            "repository": {
-                "name": "sotto",
-                "nameWithOwner": "doyuli/sotto",
-                "homepageUrl": "https://getsotto.pages.dev",
-                "description": "A lightweight native translator for Windows & macOS — selection, offline OCR & multi-engine comparison | 轻量原生桌面翻译助手：划词、离线 OCR 与多引擎同屏对比",
-                "owner": {
-                    "login": "doyuli",
-                    "avatarUrl": "https://avatars.githubusercontent.com/u/88418949?v=4"
-                },
-                "url": "https://github.com/doyuli/sotto"
-            }
         }
     ],
     "contributions": {
-        "total": 4,
+        "total": 7,
         "contributions": [
             {
                 "date": "2027-01-01",
@@ -336,7 +336,7 @@
             },
             {
                 "date": "2027-01-02",
-                "count": 4
+                "count": 7
             },
             {
                 "date": "2027-01-03",
